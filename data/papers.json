@@ -11606,5 +11606,126 @@
     "status": "unread",
     "notes": [],
     "created_at": "2026-12-05T08:15:08.686201"
+  },
+  {
+    "id": "2612.07905v1",
+    "title": "Neural Quantum States for Scalar Lattice Field Theories",
+    "authors": [
+      "Daniel Knüttel",
+      "Christoph Lehner",
+      "Simon Pfahler",
+      "Tilo Wettig"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.07905v1",
+    "published": "2026-12-04T18:10:17Z",
+    "abstract": "Lattice field theory allows for systematically improvable nonperturbative calculations in quantum field theories. However, its standard formulation as a Euclidean path integral suffers from a sign problem for real-time evolution and at nonzero baryon density. A Hamiltonian formulation with neural quantum states offers a way around this limitation, and we explore it here for a real scalar lattice field theory in $1+1$ dimensions with no, weak, and strong self-interaction. We first determine the low-lying spectrum by evolving the subspace spanned by several neural quantum states in imaginary time. The resulting energy levels, with bounds on their systematic errors, agree with exact results and with Euclidean-path-integral computations. We then evolve a superposition of the two lowest energy eigenstates in real time, where the known evolution allows us to test the a posteriori error bound of variational quantum dynamics. The bound holds but overestimates the actual error by approximately an order of magnitude, because the residual vector is largely orthogonal to the accumulated error vector.",
+    "summary": {
+      "raw": "## 一句话结论\n该论文证明神经量子态（NQS）结合变分蒙特卡洛方法，可以在1+1维实标量格点场论中准确计算低能谱并实现实时演化，为规避欧氏路径积分的符号问题提供了一条可行路径。\n\n## 研究问题\n标准格点场论以欧氏路径积分表述，在实时演化和非零重子密度下存在符号问题。作者想探索：能否用哈密顿量表述 + 神经量子态来绕过这一限制，并在一个可控的标量场论模型中验证其精度与可靠性。\n\n## 方法\n- **模型**：1+1维实标量格点场论，包含无自作用、弱自作用和强自作用三种情形。\n- **表示**：采用哈密顿量表述，用神经量子态（NQS）参数化波函数。\n- **算法**：\n  - 虚时间演化：将若干NQS张成的子空间在虚时间中演化，提取低能谱。\n  - 变分量子动力学（VQD）：对两个最低能本征态的叠加态做实时演化。\n  - 误差分析：检验变分量子动力学的后验误差界。\n- **对照**：与精确解及欧氏路径积分计算结果比较。\n\n## 主要结果\n1. 通过虚时间演化NQS子空间得到的低能能级与精确结果和欧氏路径积分计算一致，并给出了系统误差的界。\n2. 实时演化两个最低能本征态的叠加态，已知的精确演化允许检验变分量子动力学的后验误差界。\n3. 该误差界成立，但高估实际误差约一个数量级，原因是残差向量在很大程度上与累积误差向量正交。\n\n## 为什么值得关注\n- 符号问题是格点场论（尤其有限密度QCD和实时动力学）的核心障碍，NQS提供了一条不依赖欧氏路径积分的替代路线。\n- 该工作在可控的低维标量模型中系统验证了NQS的谱计算精度和实时演化误差行为，为向规范理论推广建立了基准。\n- 对误差界“成立但偏保守”的观察，对变分量子动力学在实际应用中的误差评估有直接指导意义。\n- 与量子模拟和机器学习交叉，属于格点场论方法学的前沿探索。\n\n## 方向标签\n- Machine Learning\n- Quantum simulation\n- Lattice field theory (scalar)\n- Variational methods\n\n## 阅读优先级\n★★★☆☆（3/5）\n理由：这是一项方法学验证工作，模型简单（1+1维标量场、无规范场），但问题定位清晰、结果扎实，对关注符号问题、NQS或变分量子动力学的读者有参考价值。若研究兴趣集中在格点QCD本身或高维规范理论，则直接相关性有限，可作为方法储备阅读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-07T08:45:48.349818"
+  },
+  {
+    "id": "2612.07855v1",
+    "title": "Lattice $φ^4$ theory from neural networks",
+    "authors": [
+      "Vishnu Jejjala",
+      "Brandon Robinson"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.07855v1",
+    "published": "2026-12-04T17:34:05Z",
+    "abstract": "We present the first numerical realization of periodic lattice $φ^4$ theory in neural network field theory, sampling the full Boltzmann measure in parameter space. In two dimensions, we build fields from fixed spatial patterns with random weights drawn according to the field energy, and prove that every one-to-one linear representation of the interacting theory requires statistically dependent weights. In four dimensions at $z=3$, where the characteristic field length is one-third of the box width, independent cosine waves sampled from the target spectrum reproduce the propagator exactly, yet give the box average a fourth moment above the Gaussian value at the same variance, while the interacting theory requires it to lie at or below that value. Changing the mix of wavelengths can correct this fourth moment, but still misses a correlation between the box average and the imbalance of upward and downward fluctuations around it. On the smallest lattice, the longest waves tend to be weaker when the box average is farther from zero, and matching the measured strength of this link requires about $70$ cosine waves per field. A second measurement on the same lattice gives extra weight to large box averages by raising each average to the fourth power, and matching it allows at most about $20$ waves per field, so no single wave count fits both measurements. Across four lattice sizes at matched $z=3$, the estimated upper limit from the fourth moment ranges from $28$ to $31$ for independent neurons drawn from a common distribution and from $21$ to $23$ for cosine waves. These limits grow only logarithmically with lattice refinement if the interaction weakens as predicted by perturbation theory.",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇论文首次在神经网络场论框架下数值实现了周期性格点 \\(\\phi^4\\) 理论，通过对完整 Boltzmann 测度在参数空间采样，系统检验了“用独立神经元/余弦波表示相互作用场”的可行性，并证明这种表示在原则上需要统计相关的权重，同时给出了各格点尺寸下波数上限的定量估计。\n\n## 研究问题\n\n作者想解决的核心问题是：**能否用神经网络（具体为固定空间模式 + 随机权重）精确表示格点 \\(\\phi^4\\) 理论的完整 Boltzmann 测度？** 具体分解为：\n\n1. 相互作用场论的一一线性表示是否可能用**统计独立**的权重实现？（理论层面）\n2. 在 2D 和 4D（\\(z=3\\)）中，用独立余弦波从目标谱采样能否复现传播子、四点矩（fourth moment）以及盒平均与涨落不对称性之间的关联？（数值层面）\n3. 若不能，需要多少波/神经元才能匹配测量？不同测量是否给出自洽的波数要求？\n4. 这些上限如何随格点细化标度？\n\n## 方法\n\n- **框架**：neural network field theory（神经网络场论），场由固定空间模式（余弦波或独立神经元）乘以按场能量分布的随机权重构成。\n- **模型**：周期性格点 \\(\\phi^4\\) 理论，2D 与 4D（\\(z=3\\)，特征场长为盒宽的三分之一）。\n- **采样**：在参数空间对完整 Boltzmann 测度采样（而非仅做变分近似）。\n- **数值技术**：\n  - 从目标谱采样独立余弦波，检验传播子、盒平均的四阶矩；\n  - 调节波长混合以修正四阶矩；\n  - 测量盒平均与上下涨落不平衡之间的关联；\n  - 在最小格点上做第二种测量（对盒平均取四次方加权），比较所需波数；\n  - 在四种格点尺寸、匹配 \\(z=3\\) 下估计波数上限，并检验其随格点细化的对数增长（与微扰论预测的相互作用减弱一致）。\n- **理论证明**：证明相互作用理论的每个一一线性表示都要求统计相关的权重。\n\n## 主要结果\n\n1. **理论结果**：任何相互作用 \\(\\phi^4\\) 理论的一一线性表示都**必须**使用统计相关的权重——独立权重在原则上不够。\n2. **4D \\(z=3\\) 数值结果**：独立余弦波从目标谱采样可**精确复现传播子**，但盒平均的四阶矩高于同方差的高斯值，而相互作用理论要求它**等于或低于**该值——出现定性偏差。\n3. **修正的局限**：改变波长混合可修正四阶矩，但仍遗漏盒平均与上下涨落不平衡之间的关联。\n4. **波数要求不自洽**：在最小格点上，匹配“长波随盒平均远离零而减弱”的关联约需 **70 个余弦波/场**；而匹配四次方加权测量最多允许约 **20 个波/场**——**没有单一波数能同时满足两种测量**。\n5. **标度行为**：四种格点尺寸、匹配 \\(z=3\\) 下，四阶矩给出的上限为：独立神经元（共同分布）约 **28–31**，余弦波约 **21–23**；若相互作用按微扰论预测减弱，这些上限仅随格点细化**对数增长**。\n\n## 为什么值得关注\n\n- **对神经网络场论的基础性检验**：明确了“独立神经元表示相互作用场”的固有局限，为 neural network field theory 能否作为格点场论的有效表示提供了原则性判据（统计相关性不可避免）。\n- **对生成模型/机器学习采样格点场论的警示**：许多基于独立潜变量的生成模型（如某些 normalizing flow、独立噪声驱动的网络）可能无法精确编码相互作用测度的全部关联，尤其是盒平均与涨落不对称性的高阶关联。\n- **可检验的定量基准**：给出了传播子、四阶矩、盒平均关联等具体观测量及波数上限，可作为后续神经网络表示的可复现基准。\n- **对标度行为的洞察**：上限仅对数增长，说明随格点细化问题不会爆炸式恶化，对向 4D 实用格点场论推广有指导意义。\n- **与 QCD/理论物理社区的关联**：涉及 Boltzmann 测度采样、传播子与高阶矩、微扰标度等格点场论核心工具，方法论可迁移至更复杂规范/标量理论的自举与表示研究。\n\n## 方向标签\n\n- Machine Learning\n- Lattice field theory（标量 \\(\\phi^4\\)）\n- Quantum simulation（弱相关，作为表示/采样方法）\n- 理论物理（场论表示与统计相关性）\n\n## 阅读优先级\n\n**★★★★☆（4/5）**\n\n理由：这是一篇概念清晰、结论明确的方法论论文，核心贡献（统计相关性的必要性证明 + 定量波数上限 + 对数标度）对神经网络场论与机器学习采样格点场论的研究者具有直接指导价值，且数值基准可复现。扣一星是因为目前限于标量 \\(\\phi^4\\)、格点尺寸较小，尚未涉及规范场或费米子，对主流 Lattice QCD 的直接冲击有限；但对 neural network field theory 这一新兴方向属于必读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-07T08:45:56.071901"
+  },
+  {
+    "id": "2612.07215v1",
+    "title": "Scaling of Symmetry-Informed Autoregressive Neural Networks for the Low-Temperature Doped Hubbard Model",
+    "authors": [
+      "Janik Kreit",
+      "Dominic Schuh",
+      "Lena Funcke"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.07215v1",
+    "published": "2026-12-04T10:16:36Z",
+    "abstract": "We construct an autoregressive neural network for the discrete auxiliary-field formulation of the doped Hubbard model that exploits the symmetries of the underlying action. For the first time with generative models, we compute the charge at inverse temperatures up to $β=100$ on lattices with $24\\,000$ spacetime sites. Although the symmetries improve the number of training steps from $\\mathcal{O}(N_x^{3.95(12)})$ to $\\mathcal{O}(N_x^{1.73(4)})$, the effective sample size saturates with the number of network parameters at low temperatures, which we identify as the principal obstacle to larger-scale simulations.",
+    "summary": {
+      "raw": "## 一句话结论\n\n作者构建了首个利用作用量对称性的自回归神经网络，用于离散辅助场表述的掺杂 Hubbard 模型，在 24 000 个时空格点上将电荷计算推进到 β=100，但发现低温下有效样本量随网络参数饱和，这是进一步扩大模拟规模的主要瓶颈。\n\n## 研究问题\n\n论文要解决的核心问题是：如何用生成式模型（自回归神经网络）高效模拟有限掺杂 Hubbard 模型的低温性质。具体而言，作者关注两个子问题：\n\n1. 能否利用模型作用量本身的对称性来显著降低自回归网络的训练代价（训练步数随空间格点数 N_x 的标度）？\n2. 在低温（大 β）下，生成式采样能否真正提供足够大的有效样本量，从而支撑大规模、大时空体积的模拟？\n\n这背后是一个更广泛的动机：Hubbard 模型是理解高温超导等强关联电子现象的最小模型，而传统量子蒙特卡洛在掺杂区受符号问题困扰，生成式模型被视为可能的替代路径。\n\n## 方法\n\n- **模型**：二维掺杂 Hubbard 模型，采用离散辅助场（discrete auxiliary-field）表述，即把 Hubbard-Stratonovich 变换后的连续辅助场离散化，得到可在格点上精确处理的构型空间。\n- **格点设置**：最大规模为 24 000 个时空格点，反温度推进到 β=100。\n- **算法/网络**：自回归神经网络（autoregressive neural network），逐点生成辅助场构型，从而可直接采样并计算归一化常数（配分函数）与可观测量。\n- **关键创新**：将作用量的对称性（symmetry-informed）嵌入网络结构/采样过程，使网络只需在对称性约化后的空间中学习，从而改善训练标度。\n- **数值技术**：通过训练步数随 N_x 的标度拟合来量化对称性带来的收益；通过有效样本量（effective sample size）随网络参数数量的行为来诊断低温下的采样效率瓶颈。\n\n## 主要结果\n\n1. **对称性显著改善训练标度**：训练步数从 O(N_x^{3.95(12)}) 降低到 O(N_x^{1.73(4)})，即从接近四次方标度降到接近平方根以下的次线性—近线性区间，这是相当可观的改进。\n2. **首次用生成式模型在如此大规模上计算电荷**：在 24 000 个时空格点、β 高达 100 的条件下计算了电荷，这是生成式模型在此类体系上的首次。\n3. **低温瓶颈被明确识别**：有效样本量随网络参数数量增加而饱和（saturate），即单纯增大网络并不能在低温下持续提升采样质量。作者将其认定为更大规模模拟的主要障碍。\n\n## 为什么值得关注\n\n- **对符号问题路线的意义**：掺杂 Hubbard 模型是符号问题的经典困难案例。该工作表明生成式模型可以推进到低温和大体积，但同时诚实地指出有效样本量饱和这一根本性限制，为社区划定了当前能力边界。\n- **对称性嵌入的范式价值**：把作用量对称性直接编码进自回归网络，并给出可量化的标度改进，这一思路可迁移到其他格点场论（包括格点 QCD 的生成式采样研究）。\n- **对机器学习 + 格点场论交叉领域的警示**：结果说明\"更大网络 = 更好采样\"在低温下不成立，提示未来需要从采样算法、对称性利用方式或网络架构层面而非单纯扩参入手。\n- **与 QCD/强关联物理的联系**：Hubbard 模型与格点 QCD 共享辅助场、符号问题、大 β 低温采样等结构性难题，其方法学经验对有限密度 QCD 的生成式模型研究有直接参考价值。\n\n## 方向标签\n\n- Machine Learning\n- Finite temperature\n- Quantum simulation（强关联电子/格点模型方向）\n- Tensor network（作为对比性生成式/采样方法邻域，可选）\n\n## 阅读优先级\n\n★★★★☆（4 星）\n\n理由：论文在方法上有明确创新（对称性嵌入自回归网络 + 可量化的标度改进），在结果上有首次性（大规模低温电荷计算），并且诚实报告了有效样本量饱和这一关键负面结果——这类\"能力边界\"报告对领域方向判断非常有价值。扣一星是因为体系是 Hubbard 模型而非 QCD 本身，且有效样本量饱和问题尚未给出解决方案，属于\"重要进展 + 明确开放问题\"型工作，适合作为生成式模型在格点场论中应用现状的重点阅读材料。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-07T08:46:04.051179"
+  },
+  {
+    "id": "2612.07172v1",
+    "title": "Finite-Temperature Gauge-Field Sampling from Zero-Temperature Configurations",
+    "authors": [
+      "Jian Liang",
+      "Long-cheng Gui",
+      "Jun Shi"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.07172v1",
+    "published": "2026-12-04T09:46:40Z",
+    "abstract": "We propose a novel approach to obtain gauge configurations at several finite temperatures from a single zero-temperature ensemble. We split the original lattice along the time direction into two shorter lattices, each periodic in time, and vary the split to obtain different pairs of temperatures. We develop a gauge-equivariant normalizing flow that combines staples computed separately on the original and split lattices to move the split configurations toward their target distributions. In $2+1$-dimensional $\\mathrm{SU}(2)$ gauge theory, we train a flow for an even split at $β=2$ and adapt it to other split ratios, temporal extents, and spatial volumes, as well as to $β=3$. We report the effective sample sizes, which indicate good overlap between the flowed and target distributions. We further compute the partition-function ratio and measure Polyakov-loop correlations and distributions, confirming that the split lattices exhibit the expected finite-temperature behavior. We also demonstrate the computational advantage of our approach over other methods. Our approach could potentially reshape the sampling procedure for finite-temperature lattice studies.",
+    "summary": {
+      "raw": "## 一句话结论\n作者提出用**零温规范场系综 + 规范等变归一化流**，通过沿时间方向“劈裂”格点来一次性生成多个有限温度系综，并在 2+1 维 SU(2) 规范理论中验证了该方法的有效性与计算优势。\n\n## 研究问题\n传统有限温度格点研究需要**对每个温度单独生成系综**，计算成本随温度点数量线性增长，且不同温度系综之间缺乏关联。作者想解决的核心问题是：**能否从单个零温系综出发，高效地获得多个有限温度下的规范场构型**，从而大幅降低有限温度格点采样的总成本。\n\n## 方法\n- **格点模型**：2+1 维 SU(2) 纯规范理论，Wilson 规范作用量。\n- **核心思想**：将原零温格点沿时间方向劈裂为两个较短的时间周期性格点（split lattices），通过改变劈裂比例获得不同的温度对；温度由时间延拓 $N_t$ 决定。\n- **采样算法**：开发了**规范等变归一化流（gauge-equivariant normalizing flow）**，其关键设计是**同时利用原格点和劈裂格点上分别计算的 staple（元胞）**，将劈裂后的构型推向目标分布。\n- **训练与迁移**：在 $\\beta=2$ 的均匀劈裂上训练流，然后适配到其他劈裂比、时间延拓、空间体积以及 $\\beta=3$。\n- **验证手段**：有效样本量（ESS）、配分函数比、Polyakov 圈关联与分布。\n\n## 主要结果\n1. **流化分布与目标分布重叠良好**：ESS 表明归一化流生成的系综与目标有限温度分布有良好重叠。\n2. **物理量验证正确**：配分函数比、Polyakov 圈关联和分布均显示出预期的有限温度行为（如退禁闭相变相关的 Polyakov 圈行为）。\n3. **可迁移性强**：单个在均匀劈裂、$\\beta=2$ 上训练的流可适配到不同劈裂比、$N_t$、空间体积乃至 $\\beta=3$。\n4. **计算优势**：与其他方法相比，该方案在获得多温度系综时具有明显计算优势。\n\n## 为什么值得关注\n- **范式转变**：把“每个温度单独采样”变为“一个零温系综 + 流变换生成多温度”，可能重塑有限温度格点研究的采样流程。\n- **成本大幅降低**：有限温度 QCD 相图、状态方程等研究通常需要扫描大量温度点，该方法有望显著减少总计算量。\n- **技术融合**：将**规范等变归一化流**与**时间劈裂构造**结合，为机器学习辅助格点采样提供了新思路，且等变结构保证了规范对称性的正确处理。\n- **可扩展潜力**：虽在 2+1 维 SU(2) 验证，但方法框架原则上可推广到 SU(3)、4 维 QCD，值得社区跟进。\n\n## 方向标签\n- Lattice QCD\n- Machine Learning\n- Finite temperature\n- Gauge theory (SU(2))\n\n## 阅读优先级\n★★★★☆（4/5）\n**理由**：方法新颖且概念清晰，直接针对有限温度格点采样的实际瓶颈，验证充分（ESS、配分函数比、Polyakov 圈多角度检验），对格点社区有较高潜在影响力。扣一星是因为目前仅在 2+1 维 SU(2) 上验证，向 4 维 SU(3) QCD 的推广难度和实际收益尚待检验；若读者关注真实 QCD 有限温度物理，需等待后续扩展工作。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-07T08:46:10.019377"
+  },
+  {
+    "id": "2612.07007v1",
+    "title": "Instanton effects and phase structure of a 1+1 dimensional two-component lattice Abelian Higgs model with fractional charges",
+    "authors": [
+      "M. N. Chernodub",
+      "N. V. Gerasimeniuk",
+      "V. A. Goy",
+      "A. V. Molochkov"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.07007v1",
+    "published": "2026-12-04T07:39:00Z",
+    "abstract": "Using hybrid Monte Carlo simulations, we study the phase structure of the $1+1$ dimensional lattice Abelian Higgs model with a non-compact gauge field coupled to two complex scalar fields that carry unequal electric charges. We identify a Coulomb-like regime and Higgs-like regimes in the phase diagram. We find that near transition lines, the peaks in the histograms of the temporal holonomy can be used to determine the dominant flux quanta of instantons.",
+    "summary": {
+      "raw": "## 一句话结论\n\n该论文用混合蒙特卡洛方法研究了1+1维非紧致规范场耦合两个不等电荷复标量场的格点Abelian Higgs模型，绘制了包含Coulomb型和Higgs型区域的相图，并发现时间holonomy直方图的峰可用于确定跃迁线附近瞬子的主导磁通量子数。\n\n## 研究问题\n\n作者想解决的问题包括：\n\n1. **相结构**：在1+1维格点Abelian Higgs模型中，当两个复标量场携带不等电荷（分数电荷）时，相图的结构如何？存在哪些不同的物理区域（Coulomb型、Higgs型）？\n2. **瞬子效应**：瞬子在相变附近扮演什么角色？如何从可观测量的分布中提取瞬子的信息？\n3. **分数电荷的影响**：不等电荷的标量场如何改变模型的真空结构和拓扑性质？\n\n## 方法\n\n- **模型**：1+1维格点Abelian Higgs模型，规范场为非紧致形式（non-compact），耦合两个复标量场，分别携带不同的电荷（分数电荷）。\n- **算法**：混合蒙特卡洛（Hybrid Monte Carlo, HMC）模拟。\n- **数值技术**：计算时间holonomy（Polyakov loop的类比量）的直方图，通过分析直方图中的峰结构来确定瞬子的主导磁通量子数。\n- **相图探测**：通过扫描参数空间（耦合常数、标量场质量等）识别Coulomb型和Higgs型区域及其跃迁线。\n\n## 主要结果\n\n1. **相图结构**：识别出Coulomb型区域和Higgs型区域，并确定了它们之间的跃迁线。\n2. **瞬子磁通量子化**：在跃迁线附近，时间holonomy直方图出现多峰结构，峰的间距和位置对应不同的瞬子磁通量子数。\n3. **分数电荷效应**：不等电荷导致瞬子的磁通量子数呈现分数化特征，直方图的峰结构反映了这一点。\n4. **方法学贡献**：提出了一种利用holonomy直方图峰结构来确定瞬子主导磁通量子数的实用方法。\n\n## 为什么值得关注\n\n1. **拓扑缺陷与相变**：瞬子作为拓扑缺陷，其量子化磁通与相变的关系是理解规范理论真空结构的重要课题。该工作提供了一个可控的低维模型来研究这一普适问题。\n2. **分数电荷物理**：不等电荷标量场的引入使得瞬子磁通分数化，这与凝聚态物理中的分数化激发和拓扑序有类比，也可能对超出标准模型（BSM）物理中分数电荷粒子的研究有启发。\n3. **方法可推广性**：利用holonomy直方图提取瞬子信息的技术可能推广到更高维或更复杂的规范理论中。\n4. **低维模型的理论价值**：1+1维模型虽然简单，但常作为理解高维规范理论非微扰性质的“实验室”，其结果可为4维QCD或电弱理论中的瞬子物理提供直觉。\n\n## 方向标签\n\n- Lattice Gauge Theory\n- BSM\n- Topological Defects\n- Phase Transitions\n- Abelian Higgs Model\n\n## 阅读优先级\n\n**★★★☆☆（3/5星）**\n\n**理由**：该论文在一个相对简单的1+1维模型中研究瞬子效应与相结构的关系，方法清晰、结果自洽，对理解分数电荷规范理论中的拓扑性质有一定参考价值。但由于维度较低且模型较为简化，其直接影响力有限，更适合作为方法论参考或作为更复杂模型研究的铺垫。对于专门研究瞬子物理、拓扑缺陷或分数电荷系统的读者，优先级可提高到4星；对于一般格点QCD研究者，3星较为合适。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-07T08:46:16.023446"
+  },
+  {
+    "id": "2612.06428v1",
+    "title": "Learning the real-space renormalisation group via the flow-improved Jarzynski equality",
+    "authors": [
+      "Elia Cellini",
+      "Gurtej Kanwar",
+      "Satria Widyanto"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.06428v1",
+    "published": "2026-12-03T19:03:34Z",
+    "abstract": "Real-space renormalisation group (RG) transformations can be implemented by stochastically blocking fine lattice configurations to produce coarse configurations with half the resolution. In this setting, we demonstrate that upscaling from coarse to fine lattices can be performed using conditional stochastic normalising flows, where an increasing number of annealing steps systematically gives better sample quality and reduces reweighting noise. Applying the Jarzynski equality then gives unbiased estimates for the coarse probability density, from which the coarse action can be determined by a simple regression. We show that this procedure accurately matches the RG-transformed coarse action in the CP$^1$, CP$^2$ and CP$^3$ models, even with an ultra-local ansatz with a $3 \\times 3$ footprint. Unbiased sampling of both coarse and fine degrees of freedom can be performed using reweighting factors derived from the same Jarzynski equality.",
+    "summary": {
+      "raw": "## 一句话结论\n本文提出用条件随机归一化流实现从粗到细格点的“上采样”，再借助 Jarzynski 等式得到无偏的粗格点概率密度并回归出粗作用量，从而在 CP¹、CP²、CP³ 模型中高精度复现实空间重整化群变换后的粗作用量。\n\n## 研究问题\n作者想解决实空间重整化群（RG）中“粗化容易、上采样难”的问题：细格点通过随机分块（stochastic blocking）可以产生粗格点，但反过来从粗格点生成细格点、并由此无偏地确定粗作用量（coarse action）一直缺乏系统、可控的方法。核心问题是：能否用机器学习（归一化流）实现粗→细的上采样，并利用非平衡统计力学中的 Jarzynski 等式消除重加权噪声，从而准确提取 RG 变换后的粗作用量？\n\n## 方法\n- **格点模型**：CP¹、CP²、CP³ 二维格点模型（作为 QCD 类非线性 sigma 模型的玩具模型）。\n- **RG 变换**：实空间随机分块，将细格点构型映射为分辨率减半的粗构型。\n- **上采样**：用条件随机归一化流（conditional stochastic normalising flows）从粗构型生成细构型，通过增加退火步数（annealing steps）提升样本质量、降低重加权噪声。\n- **无偏估计**：应用 Jarzynski 等式，从非平衡退火过程得到粗概率密度的无偏估计，再用简单回归确定粗作用量。\n- **作用量拟设**：采用超局域（ultra-local）拟设，footprint 仅为 3×3。\n- **采样**：粗、细自由度的无偏采样均由同一 Jarzynski 等式导出的重加权因子完成。\n\n## 主要结果\n- 该流程能准确匹配 CP¹、CP²、CP³ 模型中 RG 变换后的粗作用量，即使作用量拟设是超局域的 3×3 footprint。\n- 增加退火步数可系统性改善样本质量并降低重加权噪声。\n- Jarzynski 等式给出的粗概率密度估计是无偏的，回归得到的粗作用量与真实 RG 变换结果高度一致。\n- 同一套重加权因子可同时用于粗、细自由度的无偏采样。\n\n## 为什么值得关注\n- 为实空间 RG 的“逆问题”（粗→细、提取粗作用量）提供了可系统改进、可无偏化的机器学习框架，弥补了传统分块 RG 只能单向粗化的不足。\n- 将非平衡统计力学的 Jarzynski 等式引入格点 RG 与归一化流结合的工作流，为消除重加权偏差提供了严格途径，对格点 QCD 中多尺度模拟、粗化/细化、以及基于流的采样方法都有借鉴意义。\n- 在 QCD 类 sigma 模型上的验证为将来推广到规范场（如 SU(N) 规范理论）和更接近真实 QCD 的情形奠定了基础。\n\n## 方向标签\n- Machine Learning\n- Lattice QCD\n- Tensor network（相关：RG/粗化方法）\n- 理论物理（非平衡统计力学 / Jarzynski 等式）\n\n## 阅读优先级\n★★★★☆（4/5）\n理由：方法新颖且论证严谨（无偏估计 + 多模型验证），对格点场论与机器学习交叉领域有较高参考价值；但目前仅在二维 CP^{N-1} 玩具模型上验证，尚未涉及规范场或费米子，实际 QCD 推广仍需后续工作，因此不给满分。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-07T08:46:22.059883"
   }
 ]
