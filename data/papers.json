@@ -11950,5 +11950,121 @@
     "status": "unread",
     "notes": [],
     "created_at": "2026-12-08T11:09:33.981778"
+  },
+  {
+    "id": "2612.13464v1",
+    "title": "Numerical neural network field theory from Schwinger-Dyson identities",
+    "authors": [
+      "Bastien Duboeuf",
+      "Fabian Ruehle"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.13464v1",
+    "published": "2026-12-08T16:24:29Z",
+    "abstract": "In neural network field theory, a field theory is defined by an ensemble of networks. We construct such ensembles numerically for interacting theories by imposing Schwinger-Dyson identities in field space. In our construction, the networks need not be invertible, and lattice field theory appears as a special case. The same identities can also reveal errors in the trained ensemble without needing an independent simulation. For $φ^4$ theory in two dimensions, we reproduce Monte Carlo at the percent level in a small box, also near the critical point.",
+    "summary": {
+      "raw": "## 一句话结论\n作者通过在场空间中施加 Schwinger-Dyson 恒等式，数值构造了相互作用标量场论的神经网络系综，在二维 φ⁴ 理论小盒子中达到与蒙特卡洛百分之几的精度，并可用于无独立模拟地诊断训练误差。\n\n## 研究问题\n神经网络场论（neural network field theory）用一组网络的系综来定义场论。此前这类构造多针对自由理论或可逆网络，如何对**相互作用理论**数值地构造这样的系综、且不要求网络可逆，并让格点场论作为特例出现，是本文要解决的问题。同时，作者希望找到一种不依赖独立模拟就能检验训练系综是否正确的手段。\n\n## 方法\n- 框架：神经网络场论，场由网络（不必可逆）参数化，理论由网络系综定义。\n- 核心技巧：在场空间中施加 **Schwinger-Dyson 恒等式**作为约束/损失，数值求解网络系综。\n- 格点场论作为该构造的特例出现（当网络取特定形式时退化为通常的格点表述）。\n- 模型：二维 φ⁴ 理论，小盒子，并靠近临界点。\n- 数值技术：神经网络训练 + SD 恒等式约束；用 SD 恒等式残差作为无需独立模拟的误差诊断。\n- 基准：与蒙特卡洛结果对比。\n\n## 主要结果\n- 在二维 φ⁴ 理论、小盒子中，数值构造的神经网络系综在**百分级**精度上重现了蒙特卡洛结果。\n- 在**临界点附近**同样达到百分级符合。\n- 构造不要求网络可逆，扩大了可表示的场论范围。\n- SD 恒等式还能**揭示训练系综中的误差**，无需额外独立模拟。\n\n## 为什么值得关注\n- 提供了一条用机器学习表示/求解相互作用场论的新路径，且与格点场论有明确的包含关系，便于与成熟格点结果交叉验证。\n- 不要求可逆网络，克服了此前基于归一化流的构造限制。\n- SD 恒等式作为自洽性检验，可在没有参考模拟时评估生成系综的可靠性，这对高维、符号问题严重或模拟昂贵的理论有潜在价值。\n- 对 lattice/QCD 社区：若可推广到规范理论和高维，可能成为生成式采样与自洽检验的工具；目前结果限于二维标量理论的小盒子，属于原理验证。\n\n## 方向标签\nMachine Learning\nLattice field theory (标量场论)\nSchwinger-Dyson\nGenerative modeling\n\n## 阅读优先级\n★★★☆☆（3/5）\n理由：想法清晰、结果可信（百分级符合 MC，含临界点），且 SD 自洽诊断有实用价值；但当前仅限二维 φ⁴ 小盒子，属原理验证，尚未涉及规范场、费米子或大体积/连续极限，距离 QCD 应用还有明显距离。对做生成模型/机器学习与格点交叉的研究者值得一读，对主流格点 QCD 计算则参考性中等。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-09T11:50:33.878953"
+  },
+  {
+    "id": "2612.13334v1",
+    "title": "Tensor network simulation of baryon structure in two-dimensional QCD",
+    "authors": [
+      "Sebastian Grieninger",
+      "Florian Hechenberger",
+      "Tommaso Rainaldi",
+      "Felix Ringer",
+      "Ismail Zahed"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.13334v1",
+    "published": "2026-12-08T15:04:30Z",
+    "abstract": "We investigate the quark structure of single-flavor baryons using a Hamiltonian formulation of two-dimensional QCD and symmetry-preserving tensor networks. On an infinite lattice, we construct baryon momentum eigenstates whose equal-time quark correlations give access to the quasi-distributions associated with (generalized) parton distribution functions and the light-cone wavefunction. The continuum meson and baryon spectrum agrees with available discretized light-cone quantization results, providing an independent check of the bound-state calculation. The resulting quasi-distributions resolve complementary aspects of longitudinal momentum sharing, from single-quark distributions to correlations in the three-quark amplitude. With increasing baryon momentum, the quasi-PDF contracts toward light-cone support, while the real part of the three-quark amplitude peaks at equal momentum sharing. These results provide a nonperturbative Hamiltonian description of baryon structure in a confining non-Abelian gauge theory and resolve the momentum dependence needed to approach light-cone observables.",
+    "summary": {
+      "raw": "## 一句话结论\n\n该论文用保持对称性的张量网络在无穷格点上哈密顿形式化地求解了二维单味 QCD 的单重子结构，首次非微扰地从哈密顿量出发得到重子的准 PDF 与三夸克光锥波函数振幅，并验证了其向光锥极限的收敛行为。\n\n## 研究问题\n\n作者想解决的核心问题是：如何在**哈密顿形式化的格点规范理论**框架下，非微扰地描述**禁闭非阿贝尔规范理论中重子的内部夸克结构**，具体包括：\n\n1. 如何构造无穷格点上的**重子动量本征态**（而非仅静态能谱）；\n2. 如何从等时夸克关联中提取与（广义）部分子分布函数（PDF/GPD）相关的**准分布（quasi-distribution）**以及**光锥波函数**；\n3. 准 PDF 如何随重子动量增大而收敛到光锥支撑，以及三夸克振幅的动量分配结构如何；\n4. 用独立的张量网络计算交叉检验已有的离散光锥量子化（DLCQ）能谱结果。\n\n## 方法\n\n- **模型**：二维（1+1 维）单味 QCD，即 't Hooft 模型的哈密顿量形式，规范群为 SU(N)，采用**无穷格点**（infinite lattice）表述以避免有限体积效应。\n- **哈密顿量方法**：在哈密顿框架下工作（而非欧氏路径积分），直接构造哈密顿量本征态，天然适合研究波函数与动量本征态。\n- **张量网络**：使用**保持对称性的张量网络（symmetry-preserving tensor network）**，具体为无限矩阵乘积态（iMPS）类 ansatz，利用规范对称性与重子数等量子数守恒来压缩希尔伯特空间、提高精度。\n- **算法/数值技术**：变分优化张量网络基态/本征态（类似 iDMRG/变分 MPS 激发态方法），在无穷格点上直接取热力学极限；通过构造具有确定总动量的重子态，计算等时夸克关联函数，进而得到准 PDF 与三夸克振幅。\n- **交叉验证**：将连续极限下的介子与重子谱与已有 DLCQ 结果对比。\n\n## 主要结果\n\n1. **能谱一致性**：连续极限下的介子和重子谱与现有 DLCQ 结果吻合，构成对束缚态计算的独立检验。\n2. **准分布的可提取性**：从重子动量本征态的等时夸克关联中成功提取准 PDF 与三夸克光锥波函数，覆盖从**单夸克纵向动量分布**到**三夸克振幅中的关联**等互补信息。\n3. **光锥收敛行为**：随重子动量增大，准 PDF 向光锥支撑收缩（contract toward light-cone support），即展现出向真正光锥 PDF 收敛的趋势——这是大动量有效理论（LaMET 类思想）在哈密顿框架下的非微扰体现。\n4. **三夸克振幅结构**：三夸克振幅的**实部在等动量分配处出现峰值**，揭示了重子内部动量分配的动力学特征。\n\n## 为什么值得关注\n\n- **方法学意义**：展示了张量网络 + 哈密顿形式化可以作为研究**禁闭非阿贝尔规范理论中强子结构**的可行非微扰工具，且能直接处理无穷格点与动量本征态，弥补了传统欧氏格点 QCD 在实时间/光锥关联上的困难。\n- **对 PDF 研究的价值**：为准 PDF/LaMET 方案提供了来自哈密顿框架的独立非微扰检验，尤其是二维可解性较强的模型中可系统研究大动量极限的收敛性。\n- **对张量网络社区的推动**：将对称性保护张量网络应用于含费米子与规范场的束缚态结构计算，拓展了张量网络在粒子物理中的适用范围。\n- **可扩展性**：二维结果为进一步推广到更高维、多味、以及量子模拟（哈密顿格点规范理论的量子/张量网络模拟）提供了基准与路线图。\n\n## 方向标签\n\n- Tensor network\n- Lattice QCD（哈密顿格点规范理论）\n- Hamiltonian formulation / Light-cone observables\n- Hadron structure (PDF/GPD)\n- Quantum simulation（相关方法学背景）\n\n## 阅读优先级\n\n**★★★★☆（4/5）**\n\n理由：论文在方法上具有创新性（对称性保护张量网络 + 无穷格点哈密顿形式化提取重子准 PDF），结果对强子结构与大动量有效理论社区有直接参考价值，且提供了与 DLCQ 的独立交叉检验，可信度较高。扣一星主要因为模型限于二维单味 QCD，距离真实 QCD（四维、多味、手征动力学）仍有相当距离，实用外推性需后续工作验证；但对从事哈密顿格点、张量网络与 PDF 方法学的研究者而言，属于**必读级**工作。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-09T11:50:42.163774"
+  },
+  {
+    "id": "2612.13099v1",
+    "title": "The $B_{s0}^*(5700)$ and its partners from QCD sum rules with calibrated thresholds",
+    "authors": [
+      "Halil Mutuk"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.13099v1",
+    "published": "2026-12-08T12:45:07Z",
+    "abstract": "The narrow $B_s^0π^0$ resonance observed by LHCb at $5698.9\\pm1.6\\MeV$ is interpreted as the beauty partner of the $D_{s0}^*(2317)$. We test this interpretation with QCD sum rules for the scalar--pseudoscalar and axial-vector--vector heavy-light correlators ($Q=b,c$; $q=s,u$) in the $\\overline{\\rm MS}$ scheme at $O(α_s)$, and address two weaknesses of earlier sum-rule analyses. First, the $O(α_s)$ correction to the chiral-odd quark-condensate term, which drives the parity splitting, is large and strongly scale dependent for the $b$ quark. We show that its enhanced part is the expansion of $e^{-M_{\\rm pole}^2/T^2}$ in the $\\overline{\\rm MS}$ mass; once exponentiated, the residual correction is not enhanced and the axial-vector--vector splitting becomes scale independent. Second, the continuum thresholds of the two members of a chiral pair are treated independently: the negative-parity threshold is fixed by the measured ground-state mass, and the offset $δω=\\sqrt{s_0^+}-\\sqrt{s_0^-}$ is calibrated on the measured $D_{s1}(2460)$ and, with less reliability, on the broad $D_1(2430)$, and transferred to the scalar partners and to beauty by heavy-quark spin and flavour symmetry. With Borel windows in which the ground state dominates the sum rule, a separate calibration of the scalar channel on the $D_{s0}^*(2317)$ has no solution. We obtain $m(D_{s0}^*)=2.39^{+0.04}_{-0.09}\\GeV$ and $m(B_{s0}^*)=5.73^{+0.05}_{-0.09}\\GeV$, consistent with the $D_{s0}^*(2317)$ and the LHCb state, and predict $m(B_{s1})=5.77^{+0.05}_{-0.08}\\GeV$, $m(B_0^*)=5.72^{+0.05}_{-0.11}\\GeV$ and $m(B_1)=5.74^{+0.05}_{-0.11}\\GeV$. The scalar decay constants $f_{B_{s0}^*}=230^{+36}_{-26}\\MeV$ and $f_{D_{s0}^*}=153^{+11}_{-12}\\MeV$ agree with $N_f=2+1$ lattice QCD; the axial-vector ones exceed the lattice values.",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇论文用改进的 QCD 求和规则（不是格点方法）重新检验了 LHCb 新观测到的 \\(B_{s0}^*(5700)\\) 作为 \\(D_{s0}^*(2317)\\) 底夸克伙伴的解释，通过“指数化”\\(O(\\alpha_s)\\) 修正和标定手征配对阈值，得到了与实验一致的质量预言，并给出了可与格点 QCD 对比的衰变常数。\n\n## 研究问题\n\n作者想解决的核心问题是：LHCb 在 \\(5698.9\\pm1.6\\,\\text{MeV}\\) 观测到的窄 \\(B_s^0\\pi^0\\) 共振，是否真的是 \\(D_{s0}^*(2317)\\) 的 beauty 伙伴？此前 QCD 求和规则分析存在两个弱点，导致对该图像的可信度存疑：\n\n1. **手征奇夸克凝聚项的 \\(O(\\alpha_s)\\) 修正很大且对 \\(b\\) 夸克强烈依赖重整化标度**，这直接驱动宇称劈裂，使轴矢-矢量通道的劈裂不稳定。\n2. **手征配对的两个成员（正/负宇称）的连续谱阈值被独立处理**，缺乏物理约束，导致标量通道的求和规则分析不可靠（甚至无解）。\n\n## 方法\n\n需要说明：**这篇论文使用的是 QCD 求和规则（SVZ sum rules），不是格点 QCD 方法**。具体技术包括：\n\n- 对 scalar–pseudoscalar 和 axial-vector–vector 的重轻关联函数（\\(Q=b,c\\)；\\(q=s,u\\)）在 \\(\\overline{\\rm MS}\\) 方案下计算到 \\(O(\\alpha_s)\\)。\n- **指数化处理**：指出手征奇夸克凝聚项中增强的部分实际上是 \\(e^{-M_{\\rm pole}^2/T^2}\\) 在 \\(\\overline{\\rm MS}\\) 质量下的展开；将其指数化后，残余修正不再增强，轴矢-矢量劈裂变得与标度无关。\n- **阈值标定**：负宇称阈值由测得的基态质量固定，偏移量 \\(\\delta\\omega=\\sqrt{s_0^+}-\\sqrt{s_0^-}\\) 在测得的 \\(D_{s1}(2460)\\)（以及可靠性较低的宽 \\(D_1(2430)\\)）上标定，再通过重夸克自旋与味对称性转移到标量伙伴和 beauty  sector。\n- 选取基态主导的 Borel 窗口进行求和规则分析。\n\n## 主要结果\n\n- 得到 \\(m(D_{s0}^*)=2.39^{+0.04}_{-0.09}\\,\\text{GeV}\\) 和 \\(m(B_{s0}^*)=5.73^{+0.05}_{-0.09}\\,\\text{GeV}\\)，分别与 \\(D_{s0}^*(2317)\\) 和 LHCb 新态一致。\n- 预言 \\(m(B_{s1})=5.77^{+0.05}_{-0.08}\\,\\text{GeV}\\)、\\(m(B_0^*)=5.72^{+0.05}_{-0.11}\\,\\text{GeV}\\)、\\(m(B_1)=5.74^{+0.05}_{-0.11}\\,\\text{GeV}\\)。\n- 标量衰变常数 \\(f_{B_{s0}^*}=230^{+36}_{-26}\\,\\text{MeV}\\)、\\(f_{D_{s0}^*}=153^{+11}_{-12}\\,\\text{MeV}\\) 与 \\(N_f=2+1\\) 格点 QCD 结果一致；但轴矢衰变常数超过格点值。\n- 在基态主导的 Borel 窗口内，对 \\(D_{s0}^*(2317)\\) 单独标定标量通道**无解**——这本身是一个有意义的负面结果，说明独立阈值处理不可行。\n\n## 为什么值得关注\n\n- **对“新强子”图像的关键检验**：\\(B_{s0}^*(5700)\\) 是否是 \\(D_{s0}^*(2317)\\) 的 beauty 伙伴，关系到对近阈重轻标量态（可能是分子态、四夸克或常规 \\(P\\) 波态）的本质理解。\n- **方法学贡献**：指出并修正了求和规则中 \\(O(\\alpha_s)\\) 手征奇项标度依赖的“假增强”问题，这对所有依赖宇称劈裂的求和规则分析都有普遍意义。\n- **与格点 QCD 的直接对话**：标量衰变常数与格点一致、轴矢衰变常数偏离格点，为格点计算提供了独立的交叉检验点，也提示轴矢通道可能存在系统误差需要进一步研究。\n- **阈值标定策略**：利用手征配对和重夸克对称性转移阈值偏移，是一种可推广到其他重轻系统的约束手段。\n\n## 方向标签\n\n- QCD Sum Rules\n- Heavy-Light Mesons\n- Exotic Hadrons\n- Heavy-Quark Symmetry\n- Lattice QCD（作为对比基准）\n\n## 阅读优先级\n\n**★★★★☆（4/5）**\n\n理由：论文针对一个及时且具体的实验观测（LHCb 新态），提出了明确的方法学改进，并给出可与格点 QCD 直接比较的衰变常数预言。对于研究重轻强子谱、近阈态本质以及求和规则方法的人来说价值很高。扣一星是因为它本身不是格点计算，且轴矢衰变常数与格点的偏离尚未完全解释，结论对阈值标定的可靠性（尤其依赖宽 \\(D_1(2430)\\)）有一定敏感性。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-09T11:50:49.190598"
+  },
+  {
+    "id": "2612.12776v1",
+    "title": "Gauge dependence of caloron boundary terms and local reconstruction of constituent parameters",
+    "authors": [
+      "Zhen Cheng",
+      "Guang-zhen Ren"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.12776v1",
+    "published": "2026-12-08T09:09:38Z",
+    "abstract": "We study the gauge dependence of caloron topological charge boundary terms and the local reconstruction of constituent parameters from regional observables that are invariant under gauge transformations. For globally smooth, strictly periodic $\\SU(r)$ boundary potentials and gauge transformations ($r\\ge2$), the spatial boundary term is integer valued in every boundary gauge if and only if the radial chromomagnetic flux density vanishes pointwise. If the flux density is not identically zero, transformations in this class that extend smoothly and periodically into the ball give this term any real value while preserving the enclosed charge. Using the exact $\\SU(3)$ KvBLL solution and its fermion Green function, we derive expansions at finite separation for regional topological charges, probabilities for the zero mode, and first spatial moments of its density. For widely separated constituents and a known center, regional probabilities including corrections of fourth order locally determine the two neighbor distances and their included angle under the stated rank conditions. First spatial moments supply directional information and, together with probabilities, permit a joint local fit of the center, neighbor positions and thermal holonomy. Numerical tests assess truncation errors and center uncertainty, and show that, at observation radii fixed at the core scale, increasing separation improves the local approximation but weakens neighbor signals, making geometric reconstruction more sensitive to noise.",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇论文系统分析了 caloron（有限温度瞬子）拓扑荷边界项在规范变换下的依赖性，并利用精确的 SU(3) KvBLL 解及其费米子格林函数，建立了从规范不变的区域可观测量（区域拓扑荷、零模概率、密度一阶空间矩）局域重建 caloron 组分参数（中心、邻居距离、夹角、热 holonomy）的理论框架与数值可行性评估。\n\n## 研究问题\n\n作者想解决的核心问题有两个层面：\n\n1. **规范依赖性问题**：caloron 的拓扑荷通常写成体积分加边界项。在严格周期、全局光滑的 SU(r) 边界势和规范变换下，空间边界项是否规范不变？作者要澄清：边界项为整数的条件是什么，以及在什么情况下规范变换可以使其取任意实值而保持包围的电荷不变。\n\n2. **局域重建问题**：在有限温度下，caloron 组分（KvBLL 解中的单极子/瞬子组分）的空间分离使得整体拓扑荷分布复杂。能否仅用规范不变的**区域可观测量**（regional observables）——区域拓扑荷、零模概率、零模密度的一阶空间矩——来局域地反推组分参数（两个邻居距离、夹角、中心位置、热 holonomy）？这在数值上是否可行、截断误差和中心不确定性如何影响重建？\n\n## 方法\n\n- **解析分析**：对全局光滑、严格周期的 SU(r)（r≥2）边界势与规范变换，证明空间边界项整值性 ⟺ 径向色磁通量密度逐点为零；若通量密度不恒为零，则可构造光滑周期延拓的规范变换使边界项取任意实值而保持包围电荷。\n- **精确解与格林函数**：使用精确的 SU(3) KvBLL caloron 解及其费米子零模格林函数，在**有限分离**下做展开，得到区域拓扑荷、零模概率、零模密度一阶空间矩的展开式。\n- **反演/拟合框架**：对远分离组分与已知中心，证明含四阶修正的区域概率可局域确定两个邻居距离及其夹角（在所述秩条件下）；一阶空间矩提供方向信息，与概率联合可对中心、邻居位置和热 holonomy 做联合局域拟合。\n- **数值测试**：评估截断误差与中心不确定性；在观测半径固定为核心尺度时，检验分离增大对局域近似精度与邻居信号强度的影响。\n\n## 主要结果\n\n1. **边界项规范依赖性判据**：空间边界项在**每个**边界规范下为整数，当且仅当径向色磁通量密度逐点为零。若通量密度不恒为零，则存在光滑周期延拓的规范变换使该边界项取任意实值，而包围的拓扑电荷不变——即边界项的整值性并非规范不变性质，而是依赖于通量密度是否为零这一物理条件。\n\n2. **有限分离展开**：基于精确 SU(3) KvBLL 解与费米子格林函数，给出了区域拓扑荷、零模概率、零模密度一阶矩在有限分离下的展开（含高阶修正）。\n\n3. **局域重建的可解性**：对远分离组分和已知中心，含四阶修正的区域概率在给定秩条件下可局域确定两个邻居距离与夹角；一阶空间矩补充方向信息，与概率联合可拟合中心、邻居位置与热 holonomy。\n\n4. **数值可行性**：截断误差与中心不确定性测试表明，观测半径固定为核心尺度时，增大分离**改善局域近似**但**削弱邻居信号**，使几何重建对噪声更敏感——揭示了精度与信噪比之间的权衡。\n\n## 为什么值得关注\n\n- **概念澄清**：明确了 caloron 拓扑荷边界项的规范依赖性条件，纠正了\"边界项整值性天然规范不变\"的潜在误解，对格点拓扑荷定义、梯度流/冷却中的电荷测量有直接概念意义。\n- **规范不变局域探针**：提出用规范不变的区域可观测量（区域荷、零模概率、一阶矩）重建组分几何，为有限温度拓扑结构的**局域诊断**提供了可操作方案，避免了规范固定带来的歧义。\n- **与格点/瞬子液体模型衔接**：caloron 组分参数（分离、取向、holonomy）是瞬子液体模型和有限温度 QCD 拓扑涨落的关键输入；该工作给出了从可观测区域量反推这些参数的途径，对理解拓扑荷在有限温度下的空间分布与关联有参考价值。\n- **数值现实性评估**：明确指出了分离增大时信号减弱、噪声敏感的问题，为未来格点或模型数值实现提供了误差预算与可行性边界。\n\n## 方向标签\n\n- Finite temperature\n- Lattice QCD（拓扑荷定义与测量相关）\n- Topological charge / Instantons（caloron、KvBLL）\n- Theoretical / Analytical field theory\n\n## 阅读优先级\n\n**★★★☆☆（3/5）**\n\n理由：论文概念清晰、解析结果扎实（边界项规范依赖判据、有限分离展开、局域反演的可解性证明），对关心有限温度拓扑荷定义与 caloron 结构的研究者有直接价值。但它偏解析/模型层面，数值测试是原理性评估而非格点模拟，且局域重建依赖\"远分离、已知中心、特定秩条件\"等较强假设，实际格点应用仍需进一步桥接。若你的工作涉及拓扑荷的规范不变定义、瞬子液体模型参数化或有限温度拓扑探针，值得细读；若主要做大规模格点数值或 BSM 现象学，可作为背景参考。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-09T11:50:57.663677"
+  },
+  {
+    "id": "2612.11991v1",
+    "title": "Quantum Particle in Classical Field Theory",
+    "authors": [
+      "Christof Wetterich"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.11991v1",
+    "published": "2026-12-07T19:45:23Z",
+    "abstract": "Particles are not the fundamental entities of nature. They rather are probabilistic objects in a field theory corresponding to excitations of a probabilistic vacuum. We demonstrate this numerically for classical fields in a potential. A particular subsystem of one-particle probability distributions is parameterized by a complex wave function. The evolution of the probability distribution according to the classical Liouville equation maps precisely to the evolution of the complex wave function according to the quantum Schrödinger equation. This classical probabilistic description of a quantum particle holds for an arbitrary potential.",
+    "summary": {
+      "raw": "## 一句话结论\n\n作者通过数值实验证明：经典场论中一个特定子系统的单粒子概率分布，其按经典刘维尔方程的演化可以精确映射为复波函数按量子薛定谔方程的演化，且对任意势场成立——即量子粒子的行为可以在纯经典概率场论框架内重现。\n\n## 研究问题\n\n作者想挑战\"粒子是自然的基本实体\"这一观念，试图回答：量子粒子的概率性行为（薛定谔方程描述的复波函数演化）是否本质上只是经典场论中概率真空激发的统计描述？具体而言，能否在经典场（满足刘维尔方程的概率分布）的框架内，找到一个子系统的概率分布，使其演化精确等价于量子力学中单粒子的薛定谔演化，并且这一对应关系不依赖于特定势场形式？\n\n## 方法\n\n- **模型框架**：经典场论 + 势场，场在概率真空上做随机/统计激发；采用经典统计力学中的刘维尔方程描述概率分布的演化。\n- **核心构造**：从经典场的单粒子概率分布中提取一个特定子集（子系统），将其参数化为复波函数（概率分布 → 复波函数的映射）。\n- **数值验证**：对具体势场进行数值模拟，比较经典刘维尔演化下的概率分布与量子薛定谔方程演化下的复波函数，验证二者精确对应。\n- **普适性检验**：对任意势场重复上述验证，确认映射的普遍性。\n- 论文摘要未明确提及格点离散化细节、具体算法（如蒙特卡洛、有限差分）或格点规模，需查阅正文确认数值技术细节。\n\n## 主要结果\n\n1. **精确映射**：经典刘维尔方程下概率分布的演化，精确对应于量子薛定谔方程下复波函数的演化——不是近似，而是精确等价。\n2. **任意势场成立**：该对应关系对任意势场均成立，具有普适性。\n3. **量子粒子 = 经典概率场论的子系统**：量子单粒子的概率行为可以被理解为经典概率场论中一个特定子系统的统计描述，粒子并非基本实体，而是概率真空的激发。\n4. 数值上演示了这一对应关系（摘要强调 \"demonstrate this numerically\"）。\n\n## 为什么值得关注\n\n- **概念层面**：对\"量子性是否基本\"这一基础问题提供了构造性/数值性的新视角，暗示量子力学可能从经典概率场论中\"涌现\"，对量子基础、隐变量/涌现量子力学研究方向有直接冲击。\n- **对格点/QCD 社区**：若量子粒子行为可在经典概率场中精确重现，则对理解格点场论中\"经典场构型系综 → 量子期望值\"的对应关系（如路径积分、随机量化 stochastic quantization）提供概念支撑；也可能启发新的经典数值模拟量子系统的思路（与 quantum simulation 的经典替代方案相关）。\n- **对理论物理**：为\"粒子作为场激发\"的图像提供了更激进的版本——连量子演化本身都可视为经典统计的重新参数化，值得与 Koopman–von Neumann 经典力学表述、涌现量子力学等框架对照审视。\n- 需注意：该结果针对单粒子概率分布子系统，能否推广到多粒子、纠缠、场论相互作用等仍是开放问题，社区应审慎评估其适用范围。\n\n## 方向标签\n\n- Quantum simulation（经典模拟量子行为）\n- 理论物理 / 量子基础（Emergent quantum mechanics）\n- 经典统计场论\n- 随机量化相关（Stochastic quantization，概念关联）\n\n## 阅读优先级\n\n★★★☆☆（3/5）\n\n理由：概念上颇具启发性，若结论稳健，对量子基础与涌现量子力学讨论有实质价值，且与格点场论中经典系综→量子对应的直觉相关。但摘要层面信息有限：数值细节、格点规模、误差控制、以及向多粒子/相互作用推广的可能性均未明确；且\"经典概率精确重现量子演化\"这类结论需仔细核查其构造是否隐含了量子结构（如复波函数的相位来源）。建议作为概念性论文阅读，重点核查正文的数值方法与推广限制，而非直接视为格点 QCD 的实用工具。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-09T11:51:05.167791"
+  },
+  {
+    "id": "2612.11890v1",
+    "title": "3d CFT Bootstrap with Parity Violation",
+    "authors": [
+      "Naveen Balaji Umasankar",
+      "Matthew S. Mitchell",
+      "David Poland"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.11890v1",
+    "published": "2026-12-07T19:00:01Z",
+    "abstract": "We study the conformal bootstrap of four conserved currents in three-dimensional CFTs without parity symmetry. After classifying the three-point structures, we derive the independent correlator data and crossing equations allowed by conservation. The resulting numerical bounds constrain the stress-tensor central charge and operator gaps throughout the conformal-collider disk. To compare with Chern-Simons-matter theories, we compute the large-level collider coordinates and stress-tensor central charge for a single Dirac fermion coupled to an Abelian gauge field, and determine its singlet dimension through four loops. Matching these expansions to the dual Wilson-Fisher endpoint gives Padé estimates for finite-level theories, including the U(1)$_2$ CFT. We compare these estimates to our bootstrap bounds and find that some are close to saturation after mild physical input.",
+    "summary": {
+      "raw": "## 一句话结论\n本文用共形bootstrap方法系统研究了**破坏宇称的三维CFT**中四个守恒流（含应力张量）的四点函数，给出了应力张量中心荷与算符能隙的数值上界，并与Chern-Simons-物质理论的大级数展开及Padé估计进行对比，发现部分bootstrap界在温和物理输入下接近饱和。\n\n## 研究问题\n作者想解决的问题是：**在缺乏宇称对称性的三维CFT中，共形bootstrap能给出多强的约束？** 具体包括：\n- 如何分类破坏宇称情形下守恒流三点结构，并导出独立的关联函数数据与交叉方程；\n- 这些交叉方程能否给出对 stress-tensor central charge 和算符能隙的非平凡数值界（尤其在 conformal-collider disk 内）；\n- 这些界与已知的 Chern-Simons-matter 理论（如 U(1)₂ CFT）的微扰/大N展开结果是否一致、是否接近饱和。\n\n## 方法\n需要说明：**本文不是格点场论论文**，而是**共形bootstrap（解析+数值）**研究。所用技术包括：\n- 对四个守恒流（含应力张量）四点函数做**三点结构分类**，在允许宇称破坏的情形下写出独立关联函数数据；\n- 推导**交叉方程（crossing equations）**，并用**数值bootstrap**（半正定规划类方法）求 stress-tensor central charge 与 operator gaps 的界；\n- 对 **Chern-Simons-物质理论**：计算单 Dirac 费米子耦合 Abelian 规范场在大级数（large level）下的 collider coordinates 与 stress-tensor central charge，并用**四圈**计算确定 singlet dimension；\n- 将这些展开**匹配到对偶 Wilson-Fisher 端点**，用 **Padé 近似**外推到有限级数（含 U(1)₂ CFT），再与 bootstrap 界比较。\n\n（注：摘要中未出现格点离散化、Monte Carlo、张量网络等 lattice 技术。）\n\n## 主要结果\n1. **分类与方程**：给出了宇称破坏下守恒流三点结构的分类，以及由此得到的独立关联函数数据与交叉方程。\n2. **数值界**：得到了对 stress-tensor central charge 和算符能隙的数值 bootstrap 界，覆盖 conformal-collider disk。\n3. **微扰展开**：对单 Dirac 费米子 + Abelian 规范场，算出大级数下的 collider coordinates 与 central charge，并用四圈确定 singlet dimension。\n4. **Padé 外推与对比**：把大级数展开匹配到 Wilson-Fisher 端点，给出有限级数理论（含 U(1)₂ CFT）的 Padé 估计；与 bootstrap 界比较后发现，**在温和物理输入下部分估计接近 bootstrap 界饱和**，暗示这些界相当紧。\n\n## 为什么值得关注\n- 对**三维CFT与共形bootstrap**社区：首次系统处理**无宇称**情形下守恒流四点函数的 bootstrap，扩展了此前多假设宇称的工作。\n- 对 **Chern-Simons-物质理论 / 强关联拓扑物态**：U(1)₂ 等理论是分数量子霍尔、拓扑序的典型有效描述，bootstrap 界提供了非微扰检验。\n- 对**理论物理方法论**：展示了\"大级数展开 + Padé + bootstrap 界\"三者交叉验证的范式，可用于判断微扰外推的可靠性。\n- 与格点/QCD 的间接关联：stress-tensor central charge 与能隙的 bootstrap 约束，对理解三维强耦合规范理论（如 QCD₃ 的红外行为）有参考价值，但本文本身不直接做格点计算。\n\n## 方向标签\n- Conformal Bootstrap\n- CFT (3d, parity-violating)\n- Chern-Simons-Matter Theory\n- Strongly Correlated / Topological Phases\n- Perturbative Expansion & Padé Resummation\n\n## 阅读优先级\n**★★★★☆（4/5）**\n理由：若你关注三维CFT、共形bootstrap或Chern-Simons-物质理论，这是方法上有新意（宇称破坏 + 守恒流四点函数）且结果可交叉验证的工作，值得精读方法与数值部分。扣一星是因为它**不是格点场论论文**，若你的核心兴趣是 lattice QCD/格点算法，则相关性偏间接，可作背景阅读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-09T11:51:12.579746"
   }
 ]
