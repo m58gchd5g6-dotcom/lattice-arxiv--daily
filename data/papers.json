@@ -12066,5 +12066,84 @@
     "status": "unread",
     "notes": [],
     "created_at": "2026-12-09T11:51:12.579746"
+  },
+  {
+    "id": "2612.15406v1",
+    "title": "Screened massive expansion of Yang-Mills theory in first-order form",
+    "authors": [
+      "S. Martins-Filho",
+      "G. Krein"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.15406v1",
+    "published": "2026-12-09T18:13:47Z",
+    "abstract": "Yang-Mills theory has long served as a laboratory for exploring gravity. In its first-order formulation, this analogy becomes particularly structural: in both theories, the introduction of an auxiliary field reduces all self-interactions to a single momentum-independent cubic vertex. Here, we consider Yang-Mills theory, whose infrared behavior is known from lattice simulations, to test in this formulation the screened massive expansion, a nonperturbative approach that uses only perturbative tools. First, we show that renormalizing the gauge field, the ghosts and the coupling as in the second-order theory makes all Green's functions of the gauge field finite to all orders, while the auxiliary field needs no renormalization. In the screened massive expansion at one loop order, the divergent mass terms cancel, so that no mass counterterm is needed, and the gluon propagator is finite and nonzero at zero momentum, a behavior usually interpreted as the dynamical generation of a gluon mass. Moreover, we show that graphs with external auxiliary-field legs do not contribute to this screened mass, to all orders. With the mass scale $m$ fixed by the lattice data for $\\mathrm{SU}(3)$, the gluon and ghost dressing functions are well reproduced. This allows us to compute, without further parameters, the Taylor coupling and the Schwinger function, both in agreement with the lattice in the infrared. The latter shows that the gluon propagator violates reflection positivity, changing sign at $t \\simeq 1.2$ fm. Although the mass parameter $m$ differs considerably between the first- and second-order formulations, the gauge-independent poles of the gluon propagator remain close.",
+    "summary": {
+      "raw": "## 一句话结论\n\n本文在一阶形式的 Yang-Mills 理论中验证了\"屏蔽质量展开\"（screened massive expansion）这一纯微扰型非微扰方法：一圈阶下质量发散项自动抵消、无需质量抵消项，胶子传播子在零动量处有限非零，且以格点数据定标后能同时重现胶子/鬼场 dressing 函数、Taylor 耦合与 Schwinger 函数，包括胶子传播子违反反射正定性（在 t≈1.2 fm 处变号）。\n\n## 研究问题\n\n作者想解决的问题有两个层次：\n\n1. **结构性类比问题**：Yang-Mills 理论的一阶形式（引入辅助场，把所有自相互作用归约为一个动量无关的三次顶点）与引力的表述结构高度相似。作者想检验：在这个一阶表述下，原本在二阶理论中发展起来的\"屏蔽质量展开\"是否仍然成立、是否给出与格点一致的红外物理。\n\n2. **技术性问题**：屏蔽质量展开是一种只用微扰工具的非微扰方法，此前主要在二阶形式中应用。本文要回答：在一阶形式中，(a) 重整化是否自洽（规范场、鬼场、耦合按二阶理论重整化是否足以使所有格林函数有限，辅助场是否需要重整化）；(b) 一圈阶的质量发散项是否抵消、是否需要质量抵消项；(c) 带外腿辅助场的图是否对屏蔽质量有贡献；(d) 用格点 SU(3) 数据定标质量参数 m 后，能否无额外参数地重现红外可观测量。\n\n## 方法\n\n需要说明：本文**不是**格点计算论文，而是解析/微扰场论计算，格点数据仅用作定标与比对基准。具体方法包括：\n\n- **一阶形式化**：将 Yang-Mills 理论写成一阶形式，引入辅助场，使所有自相互作用化为单一动量无关的三次顶点。\n- **屏蔽质量展开**：一种非微扰近似方案，通过重排微扰级数（对被屏蔽的传播子做质量重求和）来组织微扰图，只用标准费曼图工具即可得到非微扰式的红外行为。\n- **一圈阶计算**：计算胶子、鬼场、辅助场的自能与格林函数，检验质量发散项的抵消与重整化自洽性。\n- **重整化分析（所有阶）**：证明按二阶理论的方式重整化规范场、鬼场与耦合，即可使胶子格林函数在所有阶有限，辅助场无需重整化；并证明带外腿辅助场的图对所有阶都不贡献屏蔽质量。\n- **格点数据定标**：用 SU(3) 格点数据固定质量标度 m（单一参数），随后无额外参数地计算胶子/鬼场 dressing 函数、Taylor 耦合、Schwinger 函数，并与格点结果比对。\n- **解析延拓/反射正定性检验**：由 Schwinger 函数（传播子的时间关联）判断反射正定性是否被违反。\n\n## 主要结果\n\n1. **重整化自洽性（所有阶）**：按二阶理论重整化规范场、鬼场和耦合，胶子所有格林函数在所有阶有限；辅助场不需要重整化。\n\n2. **一圈阶无质量抵消项**：屏蔽质量展开在一圈阶下，发散质量项相互抵消，因此不需要质量抵消项；胶子传播子在零动量处有限且非零——这通常被解释为胶子质量的动力学产生。\n\n3. **辅助场图的非贡献定理**：带外腿辅助场的图对所有阶都不贡献于该屏蔽质量。\n\n4. **与格点定量符合**：以 SU(3) 格点数据固定单一质量标度 m 后，胶子与鬼场 dressing 函数被很好重现；无需额外参数即可计算 Taylor 耦合与 Schwinger 函数，二者在红外均与格点一致。\n\n5. **反射正定性违反**：Schwinger 函数显示胶子传播子违反反射正定性，在 t ≈ 1.2 fm 处变号。\n\n6. **两种表述的比较**：一阶与二阶形式中的质量参数 m 数值差别相当大，但胶子传播子的规范无关极点位置仍然接近——说明物理极点对表述选择不敏感。\n\n## 为什么值得关注\n\n- **对\"质量动力学产生\"的独立检验**：胶子在红外获得有效质量、传播子在零动量有限，是格点 QCD 的红外标志性现象。本文用一个纯解析、只用微扰工具的方案在一阶形式中重现它，为这一图像提供了不依赖格点截断的独立支持。\n- **方法学价值**：屏蔽质量展开若在一阶形式中同样自洽，说明该方案对表述选择具有稳健性（尽管 m 的数值随表述变化），这对把该方法推广到其他理论（尤其是与引力结构类比的理论）有直接意义。\n- **与引力的结构类比**：一阶形式把自相互作用统一为单一三次顶点，与引力的表述结构相似。本文验证该框架在规范理论中可行，为后续把类似非微扰重求和技术用于引力相关模型提供了概念性铺垫。\n- **反射正定性与准粒子图像**：t≈1.2 fm 处变号是胶子传播子非正定性的直接体现，对\"胶子是否为可观测准粒子\"的讨论（以及相关的谱函数、禁闭机制研究）有参考价值。\n- **规范无关极点的表述稳健性**：两种表述下 m 差别大而极点接近，提示极点位置是更可靠的物理量，这对用解析方法提取胶子谱有实践意义。\n\n## 方向标签\n\n- Lattice QCD（作为定标与比对基准）\n- 非微扰解析方法 / 屏蔽质量展开\n- Yang-Mills 红外行为与胶子质量生成\n- 反射正定性 / Schwinger 函数\n- 一阶形式与引力类比（理论物理交叉）\n\n## 阅读优先级\n\n**★★★☆☆（3/5）**\n\n理由：这是一篇方法学导向的、扎实但专门的工作。对以下读者价值较高：研究胶子红外传播子、胶子质量生成、反射正定性的格点或解析研究者；关注屏蔽质量展开方法及其表述依赖性的理论物理学者；以及对规范理论—引力结构类比感兴趣的人。对一般格点 QCD 从业者（如做有限温度、BSM、算法开发）相关性有限。它不引入新格点算法或大规模数值技术，主要贡献是解析自洽性证明与与已有格点数据的比对，因此不是\"必读\"，但对特定子领域是值得一读的参考。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-10T14:43:24.578435"
+  },
+  {
+    "id": "2612.15173v1",
+    "title": "Convergence of nucleation rate calculations for first-order phase transitions",
+    "authors": [
+      "Oliver Gould",
+      "Anna Kormu",
+      "David J. Weir"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.15173v1",
+    "published": "2026-12-09T15:41:28Z",
+    "abstract": "We study bubble nucleation in the real singlet scalar theory - a $φ^3+φ^4$ theory with a tree-level potential barrier. We perform lattice simulations to determine the bubble nucleation rate and present the full calculation of the thermodynamic phase transition parameters from lattice simulations at the time of phase transition completion. Comparing our lattice results to perturbation theory, we find extremely good agreement on homogeneous thermodynamic observables already at one-loop order. At fixed temperature, the bubble nucleation rate shows a significantly larger disagreement between methods, though this is reduced at one-loop compared to tree-level. Further, investigating different parameter points with successively weaker couplings, we find that perturbative predictions of the nucleation rate do converge broadly as expected towards the lattice result.",
+    "summary": {
+      "raw": "## 一句话结论\n该论文通过格点模拟研究了实标量单态理论中的气泡成核，发现均匀热力学量在单圈微扰论下与格点结果吻合极好，而成核率在固定温度下偏差较大但随耦合减弱趋于收敛。\n\n## 研究问题\n作者想解决一阶相变中气泡成核率的微扰论计算与格点模拟结果之间的收敛性问题。具体而言：微扰论（树级和单圈）对成核率的预测在多大程度上可靠？随着耦合常数减小，微扰结果是否如预期般收敛到格点结果？均匀热力学量（如相变温度、潜热等）与成核率的行为是否有差异？\n\n## 方法\n- **模型**：实标量单态理论，势能为 φ³+φ⁴ 形式，具有树级势垒，属于最简单的一阶相变模型之一。\n- **格点模拟**：在格点上模拟气泡成核过程，确定成核率。\n- **热力学量计算**：从格点模拟中提取相变完成时刻的完整热力学相变参数（相变温度、序参量跳跃、潜热等）。\n- **微扰论对比**：将格点结果与树级和单圈微扰论预测进行系统比较。\n- **参数扫描**：选取多个 successively weaker coupling 的参数点，检验微扰收敛性。\n\n## 主要结果\n1. **均匀热力学量**：格点结果与单圈微扰论吻合极好，即使在单圈阶就已达到很高精度。\n2. **成核率**：在固定温度下，格点与微扰论之间的偏差显著大于热力学量；单圈相比树级有所改善但仍不可忽略。\n3. **收敛性**：随着耦合常数逐步减弱，微扰论对成核率的预测如预期般广泛趋向格点结果，验证了微扰收敛性的定性预期。\n\n## 为什么值得关注\n- 一阶相变气泡成核率是早期宇宙相变（电弱相变、QCD 相变）、引力波产生等天体粒子物理场景的核心输入量。微扰论计算的可靠性长期存在争议。\n- 该工作首次在可控的简单模型中系统检验了成核率微扰计算的收敛性，为 BSM 相变研究中微扰论误差评估提供了基准。\n- 对格点场论社区而言，展示了成核率格点计算的可行性与精度，为更复杂模型（如标准模型希格斯部分）的格点研究铺路。\n- 结果暗示：热力学量的一圈微扰论足够好，但成核率需要更高阶或非微扰处理——这对依赖微扰论做相变预测的文献有重要警示意义。\n\n## 方向标签\n- BSM\n- Finite temperature\n- Lattice field theory\n- First-order phase transition\n\n## 阅读优先级\n★★★★☆（4 星）\n\n理由：该论文针对一阶相变成核率微扰收敛性这一关键且争议性问题，在简单可控模型中给出了系统性定量答案，方法清晰、结论具有普适指导意义。对于从事早期宇宙相变、BSM 新物理、格点热场论的研究者属于必读级别。扣一星是因为模型较简单（实标量单态），向标准模型或更复杂 BSM 模型的推广仍需后续工作。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-10T14:43:29.291277"
+  },
+  {
+    "id": "2612.14785v1",
+    "title": "Extending large $N$ twisted volume reduction to the Veneziano limit, $\\mathcal{N}=4$ super Yang-Mills and other theories",
+    "authors": [
+      "Antonio González-Arroyo"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.14785v1",
+    "published": "2026-12-09T11:07:00Z",
+    "abstract": "We show how to couple matter fields to the twisted Eguchi-Kawai model. These matter fields can be fermionic or bosonic and transform in any representation of the gauge group SU(N). The construction involves a generalization of the familiar Bloch momentum. We show that correlation functions of any number of fermion bilinears carrying arbitrary momenta can be computed in the reduced model, with spatial momentum entering through insertions of twist-eater matrices. This gives access, directly at $N=\\infty$, to dispersion relations, form factors, couplings among mesons and resonance widths. We also construct a reduced model for QCD in the Veneziano limit, with $N_f/N$ fixed. Its fermion determinant coincides exactly with that of quarks propagating in a box of size $(\\sqrt{N})^4$. When $N_f$ is a multiple of $N$, it can be interpreted as a one-point model with a combined colour-flavour twist. The same construction applies to two-index representations, opening the way to a test of orientifold planar equivalence. Finally, we show how to apply twisted reduction to the supersymmetric lattice formulation of $\\mathcal{N}=4$ super Yang-Mills theory on the $A_4^*$ lattice, preserving its exact lattice supersymmetry. Our work extends previous ones regarding non-dynamical quarks in the fundamental representation and dynamical ones in the adjoint.",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇论文把“扭曲体积约化”（twisted volume reduction）从纯规范理论/伴随表示费米子推广到任意表示的物质场，并进一步构造了 Veneziano 极限（N_f/N 固定）的约化 QCD 模型以及保持精确格点超对称的 N=4 SYM 约化模型，使得在 N=∞ 下直接计算介子谱学量（色散关系、形状因子、耦合、共振宽度）成为可能。\n\n## 研究问题\n\n作者想解决的问题是：扭曲 Eguchi-Kawai 约化（TEK）此前主要处理纯 SU(N) 规范场，以及非动力学的基本表示夸克或伴随表示动力学费米子。核心障碍在于：如何把**任意表示**（基本、两指标、伴随等）的**动力学**物质场耦合进约化模型，并且仍然能从中提取携带任意空间动量的物理量（如介子关联函数、色散关系、形状因子）。此外，作者希望把该框架推广到两个重要场景：(1) Veneziano 极限下的 QCD（N_f/N 固定），(2) A_4^* 格点上的 N=4 SYM，且不破坏其精确格点超对称。\n\n## 方法\n\n- **扭曲 Eguchi-Kawai 约化（TEK）**：用 SU(N) 的 twist-eater 矩阵（'t Hooft 扭曲）把大 N 格点规范理论约化到单点（或小体积）模型，同时保持大 N 下的体积独立性。\n- **Bloch 动量推广**：构造物质场在约化模型中的“广义 Bloch 动量”，使动量通过 twist-eater 矩阵的插入进入关联函数。\n- **费米子双线性关联函数**：证明任意数目、携带任意动量的费米子双线性算符关联函数可在约化模型中计算。\n- **Veneziano 极限构造**：当 N_f 是 N 的整数倍时，把模型解释为带“颜色-味道联合扭曲”的单点模型；其费米子行列式精确等于在体积 (√N)^4 盒子中传播的夸克行列式。\n- **两指标表示**：同一构造适用于两指标表示，用于检验 orientifold planar equivalence。\n- **N=4 SYM on A_4^* 格点**：把扭曲约化应用到保持精确格点超对称的 A_4^* 格点形式。\n\n（这是一篇以解析构造为主的论文，不涉及大规模数值模拟或机器学习等技术。）\n\n## 主要结果\n\n1. **任意表示物质场的耦合**：给出了把费米子/玻色子物质场（任意 SU(N) 表示）耦合到 TEK 模型的系统构造，核心是广义 Bloch 动量与 twist-eater 矩阵插入。\n2. **动量分辨的关联函数**：任意数目、任意动量的费米子双线性关联函数可在约化模型中计算，从而在 N=∞ 直接获得色散关系、形状因子、介子间耦合与共振宽度。\n3. **Veneziano 极限 QCD 约化模型**：构造了 N_f/N 固定的约化 QCD；其费米子行列式精确等于 (√N)^4 盒子中夸克的行列式；N_f 为 N 的倍数时可视为带颜色-味道联合扭曲的单点模型。\n4. **两指标表示与 orientifold 平面等价**：同一构造适用于两指标表示，为检验 orientifold planar equivalence 提供了途径。\n5. **N=4 SYM 的约化**：把扭曲约化应用到 A_4^* 格点上 N=4 SYM 的超对称格点形式，且保持精确格点超对称。\n\n## 为什么值得关注\n\n- **突破表示限制**：此前 TEK 约化对动力学物质场基本局限于伴随表示；本文把适用范围扩展到任意表示和 Veneziano 极限，显著拓宽了约化方法能处理的物理。\n- **大 N 下直接算谱学**：在 N=∞ 直接获得介子色散关系、形状因子、耦合和共振宽度，这对理解大 N QCD 的介子物理和共振性质有直接价值，且避开了大 N 格点模拟的体积/成本问题。\n- **Veneziano 极限的可计算框架**：N_f/N 固定的约化模型为研究大 N_f 区域的 QCD 相结构（如共形窗口）提供了新工具。\n- **精确超对称**：在 A_4^* 格点上保持精确超对称的 N=4 SYM 约化，对格点超对称和规范/引力对偶的非微扰研究有意义。\n- **orientifold 平面等价检验**：两指标表示的构造为这一长期悬而未决的理论问题提供了格点检验路径。\n\n## 方向标签\n\n- Lattice Field Theory（大 N 约化）\n- Large N / Veneziano Limit QCD\n- Supersymmetric Lattice Gauge Theory（N=4 SYM）\n- Matrix/Twisted Eguchi-Kawai Models\n- Orientifold Planar Equivalence\n\n## 阅读优先级\n\n★★★★☆（4/5）\n\n理由：对做大 N 约化、Veneziano 极限和大 N 介子谱学的研究者，这是方法上的重要推进，构造清晰且覆盖面广（任意表示、Veneziano、N=4 SYM），值得精读。扣一星是因为它主要是解析构造，尚未给出数值验证或具体物理结果（如实际介子谱），对纯数值 Lattice QCD 社区的直接吸引力有限；若你关注的是有限温度、算法或机器学习方向，相关性较低。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-10T14:43:36.294338"
+  },
+  {
+    "id": "2612.14556v1",
+    "title": "Pseudoscalar Systems below 2.6 GeV from Lattice QCD with $N_f=1$ Strange Quarks",
+    "authors": [
+      "Qingyang Liu",
+      "Ying Chen",
+      "Long-Cheng Gui",
+      "Ming Gong",
+      "Wei Sun"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.14556v1",
+    "published": "2026-12-09T08:28:07Z",
+    "abstract": "The spectrum of pseudoscalar systems below 2.6 GeV is investigated in lattice QCD with one flavor of dynamical strange quarks. We introduce interpolating operators resembling $s\\bar{s}$ mesons, glueballs, and the two- or three-meson systems permitted in the pseudoscalar channel, from which the energy eigenstates and their operator couplings are derived. A state $X$ of a mass about 2.6 GeV couples almost exclusively to the pseudoscalar gluonic operator, but couples little to $s\\bar{s}$ and multi-meson operators. In this sense, the state $X$ is dominated by the lowest pseudoscalar glueball and has little $s\\bar{s}$ component. If $X(2370)$ observed by BESIII corresponds to the $X$ state, its isolated appearance and its decay properties can be understood. Its much larger production rate than that of the pure pseudoscalar glueball is attributed to the glueball-charmonium mixing. This work serves as a proof-of-concept study and the systematic uncertainties need to be under control by more sophisticated lattice setups.",
+    "summary": {
+      "raw": "## 一句话结论\n在 $N_f=1$ 动力学奇异夸克的格点 QCD 中，约 2.6 GeV 的赝标量态 $X$ 几乎只与胶子算符耦合，本质上是最低赝标量胶球，可解释 BESIII 的 $X(2370)$ 的孤立出现与衰变性质。\n\n## 研究问题\n作者想解决两个问题：(1) 在只含一个动力学奇异夸克的简化 QCD 中，2.6 GeV 以下的赝标量谱（包括 $s\\bar{s}$ 介子、胶球、多介子态）如何组织，各能级的算符耦合结构如何；(2) 若 BESIII 观测到的 $X(2370)$ 对应格点上的 $X$ 态，能否解释它\"孤立出现、衰变性质特殊、产生率远高于纯胶球\"这些现象。\n\n## 方法\n- 格点 QCD 数值模拟，$N_f=1$ 动力学奇异夸克（部分淬火/简化设置），属于 proof-of-concept 级别。\n- 构造三类插值算符：$s\\bar{s}$ 介子型、胶球型（纯胶子）、以及赝标量道允许的两介子/三介子多体算符。\n- 通过关联矩阵（correlation matrix）对角化提取能量本征态及其与各算符的耦合（即谱分解/变分法），从而判断每个态的组分构成。\n- 对 $X(2370)$ 的产生率问题，引入胶球–粲偶素混合（glueball-charmonium mixing）的唯象论证。\n\n## 主要结果\n- 在 2.6 GeV 附近找到一个态 $X$，它几乎只与赝标量胶子算符耦合，与 $s\\bar{s}$ 及多介子算符耦合很弱。\n- 因此 $X$ 由最低赝标量胶球主导，$s\\bar{s}$ 成分很小。\n- 若 $X(2370)$ 即此 $X$ 态，则其\"孤立出现\"和衰变性质可由胶球主导解释；其远高于纯胶球的产生率则归因于胶球–粲偶素混合。\n- 作者明确声明这是 proof-of-concept，系统误差尚未控制，需更精细的格点设置。\n\n## 为什么值得关注\n- 为 $X(2370)$ 的胶球解释提供了格点 QCD 第一性原理层面的支持，直接关联 BESIII 实验。\n- 展示了用算符耦合结构（而非仅质量）鉴别胶球与常规介子/多介子态的方法论。\n- 胶球–粲偶素混合机制为理解胶球产生率提供了可检验的唯象思路。\n- 同时暴露了 $N_f=1$ 简化设置的局限，为后续全动力学格点计算指明改进方向。\n\n## 方向标签\nLattice QCD；Hadron spectroscopy；Glueballs；Exotic hadrons；QCD phenomenology\n\n## 阅读优先级\n★★★☆☆（3/5）\n理由：选题重要且与实验（BESIII $X(2370)$）直接相关，算符耦合分析思路有参考价值；但 $N_f=1$ 简化设置、proof-of-concept 定位、系统误差未控，结论需谨慎对待，适合作为方向性参考而非决定性证据。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-10T14:43:40.509906"
   }
 ]
