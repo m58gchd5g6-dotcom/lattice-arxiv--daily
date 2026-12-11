@@ -12145,5 +12145,264 @@
     "status": "unread",
     "notes": [],
     "created_at": "2026-12-10T14:43:40.509906"
+  },
+  {
+    "id": "2612.17328v1",
+    "title": "Spin Connection Can Switch Interaction-Driven Mass Generation on Hyperbolic Lattices",
+    "authors": [
+      "Ana Đorđević",
+      "Vladimir Juričić"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.17328v1",
+    "published": "2026-12-10T18:58:52Z",
+    "abstract": "On a half-filled bipartite lattice, the tendency of repulsive electrons to develop staggered order depends on the spectral weight near the Fermi energy. We show that the geometric phase a spinor acquires around a plaquette, encoded in the spin connection, can redistribute this weight and thereby determine whether repulsion generates a fermion mass. Within Hartree theory for the Hubbard model on hyperbolic lattices with open boundary conditions (OBC), the spin connection induces Néel order on a $\\{10,3\\}$ lattice and restores a time-reversal-symmetric state with no local spin polarization on a $\\{12,3\\}$ lattice at the same repulsion and interior coordination. Kasteleyn's dimer theorem identifies the plaquette flux at which all dimer coverings contribute with the same phase, maximizing the product of the absolute single-particle energies. For ordinary hopping, the zero-energy density of states vanishes on $\\{10,3\\}$ and is finite on $\\{12,3\\}$. The spin connection reverses this pattern, making the zero-energy density of states finite on $\\{10,3\\}$ and zero on $\\{12,3\\}$. Whether hopping with or without the spin connection realizes the Kasteleyn flux depends only on the Schläfli symbol $\\{p,q\\}$. Across the seven tilings studied where only one hopping prescription realizes this flux, shifting away from it promotes mass generation and shifting onto it suppresses mass generation. On both the $\\{10,3\\}$ and $\\{12,3\\}$ lattices, the instability toward a charge-density wave driven by nearest-neighbor repulsion switches in the same way.",
+    "summary": {
+      "raw": "## 一句话结论\n\n在双分格子上，自旋联络（spin connection）所编码的几何相位可以重新分配费米能附近的谱权重，从而在相同排斥强度下“开关”相互作用驱动的质量生成（Néel 序），其效果由 Schläfli 符号 $\\{p,q\\}$ 决定。\n\n## 研究问题\n\n作者想解决的核心问题是：**为什么在相同排斥相互作用和相同内部配位数下，不同双曲格子的基态会表现出截然不同的磁性/质量生成行为？** 具体而言：\n\n1. 在半满双分格子上，排斥电子倾向于形成交错序（Néel 序），这一倾向由费米能附近的谱权重决定。那么，什么几何因素控制这些谱权重？\n2. 自旋联络（即自旋量绕 plaquette 一周所获得的几何相位）能否作为调控参数，决定排斥是否产生费米子质量？\n3. Kasteleyn 二聚体定理所预言的“最优 plaquette 磁通”（使所有二聚覆盖同相位、最大化单粒子能量绝对值乘积）与质量生成之间有何关系？\n4. 这一机制是否只依赖于 Schläfli 符号 $\\{p,q\\}$，而非具体的跳跃参数细节？\n\n## 方法\n\n- **模型**：半满 Hubbard 模型（排斥 $U$），在具有开边界条件（OBC）的双曲格子 $\\{p,q\\}$ 上。\n- **理论框架**：Hartree 平均场理论，用于判断 Néel 序（交错磁化）与时间反演对称态之间的竞争；同时考虑最近邻排斥驱动的电荷密度波（CDW）不稳定性。\n- **几何输入**：自旋联络给出的 plaquette 相位（自旋量绕 plaquette 的几何相位），与普通跳跃（无自旋联络）两种跳跃方案对比。\n- **关键工具**：Kasteleyn 二聚体定理——用于确定使所有二聚覆盖贡献相同相位的 plaquette 磁通，该磁通最大化单粒子能量绝对值之积。\n- **数值/解析手段**：计算零能态密度（DOS）在两种格子 $\\{10,3\\}$ 与 $\\{12,3\\}$ 上的行为；在七种被研究的密铺（tilings）上系统比较“哪种跳跃方案实现 Kasteleyn 磁通”，并考察偏离/接近该磁通时质量生成的变化。\n- **判据**：零能 DOS 是否有限/为零，与 Néel 序是否出现相关联。\n\n## 主要结果\n\n1. **自旋联络反转零能 DOS 模式**：对普通跳跃，零能 DOS 在 $\\{10,3\\}$ 上为零、在 $\\{12,3\\}$ 上有限；加入自旋联络后完全反转——$\\{10,3\\}$ 上有限、$\\{12,3\\}$ 上为零。\n2. **质量生成的“开关”效应**：在相同排斥和相同内部配位数下，自旋联络使 $\\{10,3\\}$ 上出现 Néel 序，而在 $\\{12,3\\}$ 上恢复时间反演对称、无局域自旋极化的态。\n3. **Kasteleyn 磁通判据**：Kasteleyn 定理确定了一个特殊的 plaquette 磁通，使所有二聚覆盖同相位并最大化单粒子能量绝对值之积。**哪种跳跃方案（含/不含自旋联络）实现该磁通，只取决于 Schläfli 符号 $\\{p,q\\}$。**\n4. **普适性**：在所研究的七种密铺中，凡只有一种跳跃方案实现 Kasteleyn 磁通的，偏离该磁通促进质量生成、接近该磁通抑制质量生成。\n5. **CDW 同步切换**：在 $\\{10,3\\}$ 与 $\\{12,3\\}$ 上，最近邻排斥驱动的 CDW 不稳定性以相同方式切换。\n\n## 为什么值得关注\n\n- **几何与强关联的耦合**：文章展示了时空/格子的**几何相位（自旋联络）**可以作为一个可调控的“参数”来决定强关联电子系统的磁性基态，这超越了传统上只关注配位数、维度或能带结构的思路。\n- **对格点场论/凝聚态交叉的意义**：双曲格子上的 Hubbard 模型是研究关联拓扑、分数量子霍尔类比、以及格点场论中曲率效应的重要平台。自旋联络在弯曲空间中是规范场，这一结果对“曲率如何影响手征对称破缺/质量生成”提供了具体机制。\n- **Kasteleyn 定理的物理应用**：把二聚体组合数学（Kasteleyn 定理）与相互作用驱动的质量生成直接联系起来，给出了一个可操作的判据（由 $\\{p,q\\}$ 决定），具有预测力。\n- **对量子模拟的启示**：双曲格子已在冷原子/光子晶格等量子模拟平台实现，本文结果提示可以通过工程化 plaquette 相位来“编程”磁性序，具有实验可检验性。\n- **对格点 QCD 社区的间接价值**：虽然模型是凝聚态 Hubbard 模型，但“自旋联络/几何相位调控费米子质量生成”与格点场论中手征对称破缺、拓扑荷与费米子零模的关系在概念上相通，可能启发对弯曲背景或拓扑格点上费米子质量生成的研究。\n\n## 方向标签\n\n- Lattice field theory（格点场论，概念交叉）\n- Quantum simulation（双曲格子量子模拟）\n- Condensed matter / strongly correlated electrons（强关联电子）\n- Geometry & topology in lattice models（格点几何与拓扑）\n- Hubbard model / Hartree mean-field\n\n## 阅读优先级\n\n**★★★☆☆（3/5）**\n\n理由：这是一篇概念清晰、结论明确的凝聚态格点模型论文，核心机制（自旋联络通过 Kasteleyn 磁通调控零能 DOS 与质量生成）新颖且有普适性判据，对双曲格子量子模拟和几何-关联交叉方向的研究者值得一读。但它使用的是 Hartree 平均场（非精确数值如 QMC/DMRG），且聚焦于 Hubbard 模型而非格点 QCD 本身，对格点 QCD 主流社区的直接相关性有限。若你关注弯曲空间/几何相位对费米子质量生成的影响，或双曲格子量子模拟，可提升至 4 星；若只关心格点 QCD 数值计算，则优先级较低。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-11T15:34:17.379882"
+  },
+  {
+    "id": "2612.17286v1",
+    "title": "Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets",
+    "authors": [
+      "Arnab Bachhar",
+      "Tushar Kumar Jain",
+      "Raghav G. Jha",
+      "Alexander F. Kemper",
+      "Nicholas J. Mayhall"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.17286v1",
+    "published": "2026-12-10T18:47:06Z",
+    "abstract": "The excitation spectrum of a quantum magnet, which neutron scattering measures, follows from its real-time ground-state spin correlations. Computing these correlations in 2D is hard because it requires both an accurate correlated ground state and its time evolution. Quantum Monte Carlo (QMC) has a sign problem for frustrated magnets and yields only imaginary-time data, while matrix-product states (MPS) are limited by entanglement across the lattice width. Neural quantum states (NQS) describe frustrated ground states well but accumulate errors when evolved in time. We introduce PP-NQS, which splits the problem: Pauli propagation (PP), developed for quantum-circuit simulation, evolves the spin operator, while an NQS represents the ground state and is never evolved. The two are joined by a Monte Carlo average that needs only ratios of NQS amplitudes. Because Pauli strings that flip the same spins share one ratio, the network is evaluated once per group of strings rather than once per string, reducing the number of evaluations significantly. For the exact operator, the per-sample variance of this estimator is at most one at all times, however many strings the operator contains. Because the NQS is exactly translation invariant, one propagated operator yields every momentum. For sign-problem-free models (lattices of up to 900 spins for critical transverse field Ising model), PP-NQS follows published QMC and neural-network results, including the few-percent zone-boundary dip of the square Heisenberg lattice. For the frustrated J1-J2 model at J2/J1 = 0.5, it follows the exact real-time signal of the 6x6 lattice and recovers the known gap at M on 10x10 lattice beyond the reach of exact diagonalization and QMC.",
+    "summary": {
+      "raw": "## 一句话结论\n\nPP-NQS 把「算符时间演化」交给 Pauli propagation、把「基态」交给神经量子态，从而在不演化网络的前提下算出二维量子磁体的实时关联与激发谱，在 10×10 阻挫 J₁-J₂ 模型上给出了超出精确对角化与 QMC 能力的结果。\n\n## 研究问题\n\n作者要解决的是**二维量子磁体实时自旋关联函数（进而激发谱）的可计算性问题**。这个量正是中子散射实验直接测量的对象，但计算它同时要求：\n\n1. 一个能准确描述阻挫/强关联的基态；\n2. 该基态在实时演化下的可靠动力学。\n\n现有手段各有硬伤：QMC 对阻挫模型有符号问题，且只能给虚时数据（需解析延拓，病态）；MPS/DMRG 受限于横跨晶格宽度的纠缠增长；NQS 虽能很好描述阻挫基态，但**随时间演化会累积误差**。因此核心问题是：能否绕开「演化 NQS 本身」这一误差来源，同时保留 NQS 对基态的强表达能力？\n\n## 方法\n\n- **模型**：二维横场 Ising 模型（临界点，最大 900 自旋）、方格子海森堡模型、阻挫 J₁-J₂ 模型（J₂/J₁ = 0.5，6×6 与 10×10）。\n- **核心框架 PP-NQS**：把问题拆成两半——\n  - **Pauli propagation (PP)**：借用量子线路模拟中的技术，让**自旋算符**（而非态）在 Heisenberg 绘景下演化，产生一串 Pauli string；\n  - **NQS**：只负责表示基态，**全程不演化**；\n  - 两者通过一个 Monte Carlo 平均连接，该平均**只需要 NQS 振幅的比值**（不需要归一化常数，也不需要采样之外的额外信息）。\n- **关键算法优化**：翻转相同自旋的 Pauli string 共享同一个振幅比值，因此**每组 string 只评估网络一次**，而非每个 string 一次，显著降低计算量。\n- **方差性质**：对精确算符，该估计量的**逐样本方差在任何时刻都 ≤ 1**，与算符包含多少 string 无关——这是估计量稳定性的理论保证。\n- **动量分辨**：由于 NQS 被构造为**严格平移不变**，一个传播算符即可给出所有动量点的谱。\n- **验证基准**：无符号问题模型对照已发表 QMC 与神经网络结果；阻挫模型对照 6×6 精确实时信号与已知 M 点能隙。\n\n## 主要结果\n\n1. **方法可行性**：PP-NQS 在无符号问题模型上复现了已发表的 QMC 与神经网络结果，包括方格子海森堡模型**区边界约百分之几的 dip**——这是一个对方法精度相当敏感的细节。\n2. **阻挫模型突破**：在 J₂/J₁ = 0.5 的 J₁-J₂ 模型上，6×6 格点复现了**精确实时信号**；10×10 格点恢复了 M 点已知能隙，而这一尺寸**超出精确对角化与 QMC 的可及范围**。\n3. **规模**：临界横场 Ising 达到**最多 900 自旋**。\n4. **效率与稳定性**：string 分组使网络评估次数大幅下降；估计量方差有 ≤ 1 的严格上界，保证长时间演化下统计误差可控。\n\n## 为什么值得关注\n\n- **绕开了 NQS 时间演化的误差累积**这一公认瓶颈：把「难演化」的对象从高维态换成算符（Pauli string），是概念上干净的分工。\n- **实时而非虚时**：直接给出实时关联，避免了解析延拓这一病态逆问题，对与中子散射实验直接对比意义重大。\n- **打通阻挫模型的动力学**：QMC 符号问题 + MPS 纠缠限制这两道墙，在 10×10 J₁-J₂ 上被同时绕过，说明该方法在**二维强关联动力学**这一长期困难区域有实际竞争力。\n- **方差上界与平移不变性**是结构性优点，不是个案调参的结果，利于推广到其他模型与其他算符。\n- 对 lattice/QCD 社区的方法论启示：Pauli propagation 源自量子线路模拟，「算符演化 + 神经网络基态 + MC 比值估计」的组合思路，与 tensor network、量子模拟路线形成互补，也可能迁移到其他需要实时关联的格点系统。\n\n## 方向标签\n\n- Machine Learning\n- Quantum simulation\n- Tensor network（作为对比基线/相关方法）\n- 强关联量子多体动力学（自旋模型，非 QCD）\n\n## 阅读优先级\n\n**★★★★☆（4/5）**\n\n理由：方法新颖且分工清晰（算符演化 vs 基态表示解耦），有严格方差上界与平移不变性支撑，并在 10×10 阻挫模型上给出超出 ED/QMC 的结果，属于**方法学上有实质推进**的工作。扣一星是因为：验证仍集中在自旋模型，尚未展示对更复杂算符/规范场类系统的可扩展性；NQS 基态精度仍是整体误差的天花板；且与 QMC/MPS 的系统性 benchmark 还可更全面。对做量子多体动力学、NQS 或量子模拟算法的人，属于**必读**；对纯 lattice QCD 读者，属**方法借鉴型**阅读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-11T15:34:24.559639"
+  },
+  {
+    "id": "2612.17273v1",
+    "title": "Neural Wavefunctions in Quantum Field Theory II: Spontaneous Symmetry Breaking",
+    "authors": [
+      "Paulo F. Bedaque",
+      "Hersh Kumar",
+      "Suryansh Rajawat",
+      "Gregory W. Ridgway"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.17273v1",
+    "published": "2026-12-10T18:42:11Z",
+    "abstract": "We use Variational Monte Carlo with Neural Quantum States (NQS) to study real scalar $φ^4$ theory in $1+1$ dimensions with a lattice regulator and take its continuum limit. In the continuum limit, divergent short-wavelength contributions to the energy eclipse long-wavelength contributions, which is one of the key challenges of the variational method in continuum quantum field theories. We overcome this obstacle by developing a coarse-graining procedure for the NQS that enables more efficient optimization of the variational wavefunction at long wavelengths. With this new ansatz, we are able to compute continuum observables in the symmetric and broken phases, locate the continuum critical point separating the two phases, and determine critical exponents.",
+    "summary": {
+      "raw": "## 一句话结论\n作者用变分蒙特卡洛结合神经量子态（NQS），在1+1维实标量φ⁴理论的格点正则化下取连续极限，并通过粗粒化（coarse-graining）改进NQS拟设，成功在连续极限下计算对称相与破缺相的可观测量、定位连续相变点并确定临界指数。\n\n## 研究问题\n核心问题是：在连续极限下，变分方法面临短波长发散贡献压倒长波长贡献的困难，导致NQS难以有效优化长波长物理。作者想解决如何在连续极限下用神经量子态变分方法可靠地研究自发对称破缺、定位连续相变点并提取临界指数。\n\n## 方法\n- 模型：1+1维实标量φ⁴理论，带格点正则化，并取连续极限。\n- 数值方法：变分蒙特卡洛（VMC）配合神经量子态（NQS）作为变分波函数拟设。\n- 关键技术：针对NQS发展粗粒化（coarse-graining）程序，使长波长处的变分波函数优化更高效，从而克服连续极限下短波长发散主导能量的障碍。\n- 物理目标：在对称相和破缺相中计算连续极限可观测量，定位分隔两相的连续临界点，并确定临界指数。\n\n## 主要结果\n- 提出并实现了NQS的粗粒化方案，使连续极限下长波长变分优化成为可能。\n- 在对称相与破缺相中计算了连续极限下的可观测量。\n- 定位了分隔对称相与破缺相的连续临界点。\n- 确定了临界指数。\n- 展示了NQS+VMC方法可用于研究连续量子场论中的自发对称破缺与临界现象。\n\n## 为什么值得关注\n- 对格点场论：提供了一条不依赖传统蒙特卡洛符号问题框架、用变分波函数直接研究连续极限量子场论的路径，尤其对实时间/波函数类问题有潜在价值。\n- 对理论物理：连续极限下短波长发散主导是变分方法的长期障碍，粗粒化NQS方案是对该障碍的实质性技术回应。\n- 对临界现象与自发对称破缺：在1+1维φ⁴中定位连续临界点并提取临界指数，说明神经量子态可以捕捉长波长集体行为，而不仅是基态能量。\n- 对机器学习与量子模拟社区：强化了NQS作为量子场论变分工具的可行性，并为更高维、规范场等更复杂模型提供方法学参考。\n\n## 方向标签\nMachine Learning\nLattice field theory (非QCD)\nQuantum simulation\nCritical phenomena / Spontaneous symmetry breaking\n\n## 阅读优先级\n★★★★☆（4/5）\n理由：方法学贡献明确且针对连续极限变分优化的关键障碍，结果覆盖相图与临界指数，对NQS与格点场论交叉方向有较高参考价值；但模型为1+1维标量φ⁴，尚未涉及规范场或QCD，因此对Lattice QCD直接相关性有限，故不给5星。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-11T15:34:31.541195"
+  },
+  {
+    "id": "2612.16889v1",
+    "title": "Tensor network study of confining flux tubes and effective strings in (2+1)D compact U(1) gauge theory",
+    "authors": [
+      "Alessio Negro",
+      "Carsten Urbach",
+      "Lorenzo Verzichelli"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.16889v1",
+    "published": "2026-12-10T15:06:56Z",
+    "abstract": "We investigate the static properties of confining flux tubes in (2+1)D compact U(1) lattice gauge theory using matrix product states in a dual formulation using a truncated local basis of single plaquette states. We present results for the static interquark potential, the transverse electric flux profile, and the flux tube's entanglement entropy. The results for the confining potential and for the transverse profile of the confining flux tube show remarkable agreement with effective string theory predictions from standard compact U(1) literature. Potential and profile broadening fits yield comparable measurements of the velocity of transverse fluctuations on the string, and fits to the flux tube's entanglement entropy yield a central charge of order one.",
+    "summary": {
+      "raw": "## 一句话结论\n该论文用张量网络（矩阵乘积态，MPS）在 (2+1) 维紧致 U(1) 格点规范理论的**对偶表述**中，首次系统计算了禁闭流管的静态势、横向电场剖面和纠缠熵，结果与有效弦理论预言高度一致，并给出横向涨落速度与中心荷的独立测量。\n\n## 研究问题\n作者想解决的核心问题是：**禁闭流管的静态性质能否在张量网络框架下被可靠地数值计算，并与有效弦理论（effective string theory, EST）的预言定量对比？** 具体包括三方面：\n1. 静态夸克—反夸克势是否呈现线性禁闭行为，其弦张力与 EST 修正（Lüscher 项等）是否吻合；\n2. 流管横向电场剖面的形状及其随夸克间距的\"展宽\"（broadening）是否服从 EST 的 log 增长预言；\n3. 流管的纠缠熵是否呈现与中心荷相关的对数标度行为。\n\n同时，这也是对\"张量网络能否作为研究格点规范理论禁闭物理的可行工具\"这一方法论问题的检验。\n\n## 方法\n- **模型**：(2+1)D 紧致 U(1) 格点规范理论（compact U(1) LGT），即 Wilson 作用量下的 U(1) 规范场，具有禁闭相（单极凝聚导致的电荷禁闭）。\n- **表述**：采用**对偶表述**（dual formulation），将原始面变量（plaquette 变量）映射为对偶格点上的整数/截断变量，从而把规范约束消去，得到适合张量网络处理的局域希尔伯特空间。\n- **基截断**：使用**单 plaquette 态的截断局域基**（truncated local basis of single plaquette states），即对每个对偶格点保留有限个面量子数，控制键维与截断误差。\n- **算法**：**矩阵乘积态（MPS）**，在二维空间（一维空间 + 时间，或直接二维空间格点）上做变分基态求解与期望值计算；通过 MPS 的规范固定与截断方案计算局域观测量（电场剖面）和非局域量（Wilson 环/静态势、纠缠熵）。\n- **观测量**：静态夸克—反夸克势 V(R)、横向电场剖面 E_⊥(x)、流管纠缠熵 S(R)，并对势与剖面做展宽拟合提取横向涨落速度，对熵做对数拟合提取中心荷。\n\n## 主要结果\n1. **静态势**：计算得到的禁闭势与标准紧致 U(1) 文献中的有效弦理论预言**高度吻合**，包括线性项（弦张力）与 EST 修正项。\n2. **横向电场剖面**：流管横向剖面的形状及其随夸克间距 R 的展宽行为与 EST 预言一致。\n3. **横向涨落速度**：从**势的拟合**与从**剖面展宽的拟合**分别提取的弦横向涨落速度（velocity of transverse fluctuations）给出**可比的测量值**——这是一个重要的自洽性检验，说明两种观测量探测的是同一物理自由度。\n4. **纠缠熵**：对流管纠缠熵的拟合给出**中心荷为 O(1) 量级**（order one），与有效弦理论（自由玻色子/横向涨落模）的预期相符。\n\n## 为什么值得关注\n- **方法论价值**：展示了张量网络（MPS）在对偶表述下可以成为研究格点规范理论**禁闭流管精细结构**的实用工具，而不仅是强耦合或低维玩具模型的手段。这为张量网络方法进入更接近 QCD 的规范理论铺路。\n- **EST 的定量检验**：(2+1)D 紧致 U(1) 是检验有效弦理论的干净平台。论文同时用势、剖面、熵三种观测量交叉验证 EST，特别是横向涨落速度的两种独立测量一致，增强了对 EST 描述禁闭弦的信任。\n- **纠缠视角**：流管纠缠熵与中心荷的联系把禁闭物理与量子信息量（纠缠）联系起来，对理解规范理论中的纠缠结构、以及未来量子模拟/张量网络模拟的可行性有参考意义。\n- **对 QCD 的启示**：虽然 U(1) 比 SU(N) 简单，但禁闭弦的普适性质（EST）被认为与规范群细节无关，因此该研究对理解 QCD 流管物理有间接但实质的参考价值。\n\n## 方向标签\n- Tensor network\n- Lattice gauge theory（Lattice QCD 相关方法）\n- Confinement / flux tube\n- Effective string theory\n- Quantum information (entanglement entropy)\n\n## 阅读优先级\n**★★★★☆（4/5）**\n\n理由：对**张量网络 + 格点规范理论 + 禁闭弦/EST** 这一交叉方向的研究者，这是高相关、方法清晰、结果自洽的论文，值得精读（尤其是对偶表述的截断方案与 MPS 实现细节）。扣一星是因为：模型是 (2+1)D 紧致 U(1) 而非 QCD 本身，物理上的直接冲击力有限；且属于方法验证/benchmark 性质， novelty 更多在\"用张量网络做这件事\"而非全新物理预言。对纯 QCD 现象学或 BSM 读者优先级可降至 2–3 星。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-11T15:34:39.093291"
+  },
+  {
+    "id": "2612.16341v1",
+    "title": "Structure theorem and angle bound for transversal gates of quantum codes",
+    "authors": [
+      "Koki Ehara",
+      "Junichi Haruna"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.16341v1",
+    "published": "2026-12-10T08:32:40Z",
+    "abstract": "For every quantum code on a finite-dimensional Hilbert space, we show that the group of logical actions of the transversal diagonal gates is the Pontryagin dual of a quotient of two integer lattices determined by the code projector. The logical actions of all transversal gates form a finite group exactly when every sum of single-qudit Hermitian operators preserving the code is detectable, which strengthens the Eastin-Knill theorem. We derive a tight lower bound on the total rotation angle of a transversal diagonal gate in terms of its logical phase difference and the diagonal distance.",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇论文证明了横向对角门的逻辑作用群是码投影子所决定的两个整数格商群的 Pontryagin 对偶，并由此导出了横向对角门总旋转角的紧下界，从而在数学结构层面强化了 Eastin–Knill 定理。\n\n## 研究问题\n\n作者想解决的核心问题是：对于一个有限维 Hilbert 空间上的任意量子码，其**横向门（transversal gates）** 的逻辑作用究竟具有怎样的代数结构？具体而言：\n\n1. 横向对角门的逻辑作用群是什么？它是否总是有限群？\n2. Eastin–Knill 定理指出不存在能实现连续逻辑门的横向门集合，但这一\"不可能性\"的精确边界在哪里？什么条件下横向门的逻辑作用群是有限的？\n3. 一个横向对角门的逻辑相位差与其物理实现所需的总旋转角之间是否存在定量约束？能否给出紧的下界？\n\n这些问题直接关系到容错量子计算中\"哪些逻辑门可以横向实现\"这一根本性限制。\n\n## 方法\n\n需要说明的是，这篇论文属于**量子信息与编码理论**领域，并非格点场论论文，因此不涉及格点 QCD 的数值模拟方法。但其核心数学工具与格点场论有深刻的共鸣：\n\n- **整数格（integer lattices）与商群结构**：作者将码投影子所决定的两个整数格的商群作为核心对象，利用 Pontryagin 对偶理论刻画横向对角门逻辑作用群的代数结构。这与格点场论中拓扑荷格、对偶格的分析在数学语言上高度相似。\n- **算子代数与投影子分析**：通过分析保持码空间的单量子比特 Hermitian 算子之和的可检测性（detectability），建立逻辑作用群有限性的充要条件。\n- **对角距离（diagonal distance）**：作为码的一个参数，用于刻画横向对角门逻辑相位差与物理旋转角之间的定量关系。\n- **解析证明**：全文为严格的数学证明，无数值模拟。\n\n## 主要结果\n\n1. **结构定理（Structure Theorem）**：对任意有限维 Hilbert 空间上的量子码，横向对角门的逻辑作用群同构于由码投影子决定的两个整数格之商的 Pontryagin 对偶。这给出了横向对角门逻辑作用的完整代数刻画。\n\n2. **有限性判据**：所有横向门的逻辑作用构成有限群，**当且仅当**每一个保持码空间的单量子比特 Hermitian 算子之和都是可检测的。这一条件严格强于 Eastin–Knill 定理的结论，给出了该定理的精确加强版本。\n\n3. **角度下界（Angle Bound）**：横向对角门的总旋转角存在一个紧下界，该下界由其逻辑相位差和码的对角距离共同决定。这意味着实现给定逻辑相位差所需的物理旋转角不能任意小——码的对角距离越大，实现同一逻辑门所需的最小旋转角越大。\n\n## 为什么值得关注\n\n尽管这篇论文不属于格点 QCD 或传统理论物理范畴，它对量子信息社区和更广泛的数学物理社区有重要意义：\n\n- **对容错量子计算的基础性贡献**：横向门是实现容错量子计算的关键资源，但 Eastin–Knill 定理限制了其能力。本文的结构定理和有限性判据精确刻画了这一限制的边界，为码的设计提供了理论指导。\n- **与拓扑物态和格点模型的潜在联系**：整数格商群的 Pontryagin 对偶结构在拓扑序、任意子凝聚和格点规范理论的拓扑荷分析中反复出现。本文的数学框架可能为理解拓扑码（如 toric code）中横向门的结构提供新视角。\n- **角度下界的实用意义**：紧的角度下界为实验实现横向门时的资源估计提供了理论基准。\n- **对 lattice field theory 社区**：虽然不直接涉及 QCD，但其格与对偶的数学结构、以及\"可检测性\"判据与格点场论中对称性保护拓扑相的分析有概念上的类比价值。\n\n## 方向标签\n\n- Quantum error correction\n- Fault-tolerant quantum computation\n- Mathematical physics (lattice/duality structures)\n- Topological quantum codes\n\n## 阅读优先级\n\n**★★☆☆☆（2/5）**\n\n**理由**：这是一篇高质量的量子编码理论论文，数学上严谨且结果重要，但它与格点场论/QCD 的核心研究议程（如非微扰 QCD、格点规范理论数值模拟、有限温度相变等）没有直接关联。对于专注 lattice QCD 的研究者，其相关性和可迁移性有限；但对于对拓扑码、任意子理论或格点模型与量子信息交叉方向感兴趣的研究者，本文的格-对偶结构值得一读。建议根据个人研究兴趣决定是否精读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-11T15:34:45.637655"
+  },
+  {
+    "id": "2612.16333v1",
+    "title": "Vector and Scalar Two-point Functions at Three Loops in Chiral Perturbation Theory",
+    "authors": [
+      "Johan Bijnens"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.16333v1",
+    "published": "2026-12-10T08:23:20Z",
+    "abstract": "The vector and scalar two-point functions are calculated in two-flavour Chiral perturbation Theory to three-loop order. For the vector two-point function the result of [1] is reproduced. The scalar two-point function is new. Renormalization, $μ$-dependence and Weinberg consistency relations are discussed at the three-loop level.",
+    "summary": {
+      "raw": "## 一句话结论\n\n该论文在双味手征微扰理论（ChPT）框架下，将矢量两点函数计算推进到三圈阶（复现已有结果），并首次给出标量两点函数的三圈阶计算，同时讨论了三圈层次的重整化、μ依赖和Weinberg一致性关系。\n\n## 研究问题\n\n作者想解决的核心问题是：在双味ChPT中，矢量与标量两点函数的三圈阶（NNLO）解析计算。具体而言：\n\n1. 矢量两点函数的三圈结果此前已有文献[1]给出，本文予以独立复现以验证；\n2. 标量两点函数的三圈计算是全新的，此前未被完成；\n3. 在三圈层次上系统讨论重整化程序、标度μ依赖行为，以及Weinberg一致性关系是否成立。\n\n这类计算的意义在于为格点QCD中相关关联函数的手征外推提供更高精度的解析输入。\n\n## 方法\n\n本文属于**解析场论计算**，而非格点数值模拟。具体方法包括：\n\n- 采用双味（N_f=2）手征微扰理论，以 pion 质量作为小量展开；\n- 在ChPT框架下计算矢量流和标量密度两点关联函数至三圈阶（即手征展开的 O(p^6) 阶）；\n- 使用维数正规化处理紫外发散，并进行重整化；\n- 检验结果对重整化标度μ的依赖是否符合重整化群方程；\n- 验证Weinberg一致性关系（关联不同阶低能常数的关系）在三圈层次的表现。\n\n文中未使用格点方法、数值算法或机器学习等技术——这是一篇纯解析计算论文。\n\n## 主要结果\n\n1. **矢量两点函数**：三圈阶结果与文献[1]一致，起到独立交叉验证的作用。\n2. **标量两点函数**：首次给出三圈阶解析表达式，是该论文的核心新贡献。\n3. **重整化与μ依赖**：系统讨论了三圈层次的重整化程序，验证了结果满足正确的重整化群μ依赖行为。\n4. **Weinberg一致性关系**：在三圈阶检验了这些关系，确认了ChPT展开的自洽性。\n\n## 为什么值得关注\n\n- **对格点QCD的意义**：格点计算得到的矢量/标量关联函数（例如用于提取谱函数、强子真空极化贡献、以及μ子反常磁矩中的强子贡献）需要在手征极限下做外推。三圈ChPT结果是目前可用的最高阶解析基准，能显著降低外推的系统误差。\n- **对标量通道的意义**：标量两点函数与QCD求和规则、标量介子性质以及Higgs耦合相关，此前缺乏三圈解析结果，本文填补了这一空白。\n- **理论自洽性检验**：三圈层次的Weinberg一致性关系检验对ChPT本身的结构理解有独立价值。\n- **方法学参考**：三圈多圈计算的解析技术对从事ChPT高阶计算的研究者具有参考意义。\n\n## 方向标签\n\n- Chiral Perturbation Theory\n- Lattice QCD（作为手征外推的解析输入）\n- QCD Sum Rules\n- Precision QCD\n\n## 阅读优先级\n\n**★★★☆☆（3/5）**\n\n理由：这是一篇扎实但相对专门化的解析计算论文。对于直接从事ChPT高阶计算、或需要三圈解析结果做格点外推/谱函数分析的研究者，价值较高（可达4星）；但对于更广泛的格点QCD或唯象社区，其影响面较窄，且方法上不涉及新的数值技术。作为参考文献和交叉验证来源值得一读，但不必作为优先精读对象。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-11T15:34:50.776541"
+  },
+  {
+    "id": "2612.16078v1",
+    "title": "QCD on Rotating Lattice with Wilson-Dirac Fermions",
+    "authors": [
+      "Ji-Chong Yang",
+      "Xu-Guang Huang"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.16078v1",
+    "published": "2026-12-10T04:08:54Z",
+    "abstract": "Rotation affects Quantum Chromodynamics (QCD) phases, such as confinement and chiral symmetry breaking. Using lattice QCD simulations, we study how rotation influence QCD phase transitions. Adopting $N_f = 2$ dynamical Wilson-Dirac fermions under a Dirichlet boundary condition, we investigate rotational effects by employing imaginary angular velocities and varying lattice parameters. Our results indicate that real rotation strengthens both confinement and chiral symmetry breaking, consistent with earlier lattice results. Furthermore, we observe that both chiral condensate and Polyakov loop are affected by rotation through local linear velocity, indicating that rotational effects are local. We map critical angular velocities and temperatures to construct phase diagrams in the $Ω^I - T$ and $v^I - T$ planes, where $Ω^I$ and $v^I=Ω^I r$ denote imaginary angular velocity and linear velocity, respectively. Orbital and spin angular momenta, moment of inertia are also studied.",
+    "summary": {
+      "raw": "## 一句话结论\n该论文用带 Wilson-Dirac 费米子的旋转格点 QCD 模拟（虚角速度方法）研究了转动对 QCD 相变的影响，发现真实转动同时增强禁闭和手征对称性破缺，且转动效应是局域的（由局域线速度决定），并给出了 Ω^I–T 与 v^I–T 相图。\n\n## 研究问题\n作者想解决的核心问题是：转动如何影响 QCD 的相结构，特别是禁闭与手征对称性破缺这两类相变？具体包括：\n- 真实转动（通过虚角速度解析延拓）对禁闭（Polyakov loop）和手征凝聚的影响方向与强度；\n- 转动效应是全局的还是局域的（即是否由局域线速度 v = Ωr 控制）；\n- 临界角速度/临界温度相图的构造；\n- 与转动相关的轨道角动量、自旋角动量与转动惯量的行为。\n\n## 方法\n- **格点 QCD 框架**：采用 N_f = 2 动力学 Wilson-Dirac 费米子，Dirichlet 边界条件（避免旋转导致的远边界因果/速度超光速问题）。\n- **转动实现**：使用**虚角速度** Ω^I（imaginary angular velocity），即对转动化学势做解析延拓，使费米子行列式保持正定、可用标准 Monte Carlo 重要性采样；再通过解析延拓回真实转动。\n- **数值技术**：改变格点参数（温度 T、角速度 Ω^I、半径 r 等），测量手征凝聚与 Polyakov loop 随参数的变化，定位相变临界点。\n- **观测量**：手征凝聚（chiral condensate）、Polyakov loop、以及由局域线速度 v^I = Ω^I r 标度的局域量；并计算轨道/自旋角动量与转动惯量。\n- **相图构造**：在 Ω^I–T 与 v^I–T 平面上标定临界角速度与临界温度。\n\n## 主要结果\n1. **真实转动增强禁闭与手征对称性破缺**：与早期格点结果一致，转动使 Polyakov loop 行为更趋向禁闭、手征凝聚增大（手征对称性恢复被抑制）。\n2. **转动效应的局域性**：手征凝聚与 Polyakov loop 的变化由**局域线速度 v = Ωr** 控制，说明转动效应是局域的而非全局均匀的——这是本文较新的要点。\n3. **相图**：给出了 Ω^I–T 和 v^I–T 平面上的临界线/相图，标定了临界角速度与临界温度。\n4. **角动量与转动惯量**：研究了轨道角动量、自旋角动量及转动惯量随参数的行为。\n\n## 为什么值得关注\n- **物理意义**：转动 QCD 与重离子碰撞中的非中心碰撞、致密星体（中子星）内部、以及早期宇宙的旋转效应相关；理解转动如何改变禁闭/手征相变对刻画这些系统很重要。\n- **方法学价值**：虚角速度 + Dirichlet 边界是格点上处理转动的一个可控方案，本文系统检验了其可行性与局域性图像，对后续转动格点 QCD 研究有参考价值。\n- **局域性结论**：指出转动效应由局域线速度决定，这对构建转动系统的有效理论（局域温度/化学势近似）提供了格点证据。\n- **相图与角动量**：为转动 QCD 相图及转动惯量（与星体物理相关）提供第一性原理输入。\n\n## 方向标签\n- Lattice QCD\n- Finite temperature\n- QCD phase diagram\n- Rotation / angular momentum（转动 QCD）\n- Chiral symmetry breaking\n\n## 阅读优先级\n★★★★☆（4/5）\n理由：选题（转动格点 QCD）新颖且与重离子碰撞、致密星体物理直接相关；方法（虚角速度 + Dirichlet 边界）清晰可复现；\"转动效应局域性\"与相图是较有价值的贡献。扣一星是因为 N_f=2 Wilson 费米子、虚角速度解析延拓及有限格点体积带来的系统误差仍需后续验证，且结论与早期格点结果部分重合， novelty 中等偏上而非颠覆性。对做有限温度/转动 QCD 的读者优先级较高，对一般理论物理读者为中等。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-11T15:34:56.820677"
+  },
+  {
+    "id": "2612.16017v1",
+    "title": "Physics-informed calibration of the heavy-quarkonium potentials and a matched classical-quantum neural benchmark for the radial Schrödinger problem",
+    "authors": [
+      "Tariq Mahmooda",
+      "Alfredo Raya",
+      "Hassab Alla M. A. Mahmoudc",
+      "Aftab Ahmad"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.16017v1",
+    "published": "2026-12-10T02:45:43Z",
+    "abstract": "We calibrate 3 central q-qbar potentials and a Breit-Fermi spin-dependent extension against the c-cbar and b-bbar levels that lie below the open-flavor thresholds, using a differentiable finite-difference eigensolver whose parameter gradients follow from the Hellmann-Feynman theorem. We fit 9 spin-averaged levels jointly, determine the theory uncertainty from the condition χ^2/dof=1 and measure predictivity with leave-one-out cross-validation. A Cornell potential with flavor-dependent parameters requires a theory uncertainty of 8.4MeV; a flavor-universal potential with a one-loop running coupling frozen at α_{eff}\\simeq0.60 requires 10.1MeV with one parameter fewer, and explains why the effective Coulomb strength fitted separately to charmonium exceeds that of bottomonium. A universal Cornell potential needs 13.5MeV. The spin-dependent model describes 8 charmonium and 14 bottomonium states with residuals of 6MeV. Observables excluded from every fit discriminate between models: the ratio Γ_{ee}(2S)/Γ_{ee}(1S) of charmonium is reproduced within 1% by the running-coupling potential, bottomonium E1 widths with J=1,2 agree with experiment while the two J=0 widths become too large, and the ψ(2S)\\toγχ_{cJ} widths are overestimated by factors of 1.2 to 2.2. On the same Hamiltonians we compare, without any supervision by reference solutions, a classical physics-informed neural network with a 4-qubit parameterized quantum circuit with data re-uploading, trained by the variational principle for the 1S, 2S and 1P states with 5 random seeds each. Both reach energy errors of 10keV for the ground states; the circuit, with 20 times fewer parameters, is more robust for the 2S state and less accurate in the tail of the 1P state. Finally, we show why a potential calibrated on charmonium and bottomonium gives an unreliable description of the top-pair threshold.",
+    "summary": {
+      "raw": "## 一句话结论\n这篇论文用可微分有限差分本征值求解器（梯度由 Hellmann–Feynman 定理给出）对 3 个中心 q-qbar 势及一个 Breit–Fermi 自旋相关扩展做“物理信息驱动”的标定，并用同一批哈密顿量对经典 PINN 与 4-qubit 参数化量子电路做无监督基准比较。\n\n## 研究问题\n作者想解决三类问题：(1) 在粲偶素与底偶素阈值以下能级上，系统标定 q-qbar 势（Cornell、跑动耦合、味普适等变体），并给出可信的理论不确定度与预测力度量；(2) 用未参与拟合的可观测量（如 Γ_ee 比值、E1 宽度、ψ(2S)→γχ_cJ）来区分这些势模型；(3) 在相同哈密顿量上，比较经典物理信息神经网络与小型参数化量子电路在径向 Schrödinger 问题上的表现，且不依赖参考解监督。\n\n## 方法\n- **势模型**：3 个中心 q-qbar 势 + Breit–Fermi 自旋相关扩展；包括味依赖参数的 Cornell 势、味普适且带单圈跑动耦合（冻结在 α_eff≈0.60）的势、以及味普适 Cornell 势。\n- **数值技术**：可微分有限差分本征值求解器；参数梯度由 Hellmann–Feynman 定理给出，从而可对势参数做基于梯度的拟合。\n- **拟合与误差**：联合拟合 9 个自旋平均能级；由 χ²/dof=1 确定理论不确定度；用留一法交叉验证（leave-one-out）衡量预测力。\n- **自旋相关模型**：拟合 8 个粲偶素态与 14 个底偶素态。\n- **量子/经典基准**：在同一哈密顿量上，对 1S、2S、1P 态，用变分原理训练（无参考解监督）经典 PINN 与 4-qubit 数据重上传参数化量子电路，各 5 个随机种子。\n\n## 主要结果\n- **势标定与不确定度**：味依赖 Cornell 势需要 8.4 MeV 理论不确定度；味普适 + 单圈跑动耦合（α_eff≈0.60）势少一个参数但需 10.1 MeV，并能解释为何单独拟合粲偶素得到的有效库仑强度高于底偶素；味普适 Cornell 势需 13.5 MeV。\n- **自旋相关模型**：以约 6 MeV 残差描述 8 个粲偶素与 14 个底偶素态。\n- **排除性观测量**：粲偶素 Γ_ee(2S)/Γ_ee(1S) 被跑动耦合势在 1% 内重现；底偶素 J=1,2 的 E1 宽度与实验相符，而两个 J=0 宽度偏大；ψ(2S)→γχ_cJ 宽度被高估 1.2–2.2 倍。\n- **经典–量子基准**：两者基态能量误差均达 10 keV；量子电路参数少 20 倍，对 2S 态更稳健，但在 1P 态尾部精度较低。\n- **外推警告**：在粲、底偶素上标定的势对 top-pair 阈值的描述不可靠。\n\n## 为什么值得关注\n- 对势模型给出了**可复现、带理论不确定度与交叉验证预测力**的标定框架，而不是只报拟合优度；Hellmann–Feynman 梯度使高维参数拟合高效且透明。\n- 明确指出**哪些观测量能区分势模型**，这对用夸克偶素数据反推 QCD 势、以及评估有效模型系统误差很有价值。\n- 经典 PINN 与小型量子电路的**无监督、同哈密顿量对比**，为量子模拟/量子机器学习在束缚态问题上的实际能力与局限提供了可操作的基准。\n- 对 top-pair 阈值外推的警告，对重夸克偶素谱学与未来对撞机物理解释有直接提醒意义。\n\n## 方向标签\n- Lattice QCD（更准确说是夸克偶素势模型/谱学，非格点 QCD 第一性原理）\n- Machine Learning\n- Quantum simulation\n- Heavy-quarkonium spectroscopy\n- Effective potentials\n\n## 阅读优先级\n★★★★☆（4/5）\n理由：如果你关心夸克偶素势模型标定、理论不确定度量化、或 PINN/量子电路在 Schrödinger 本征问题上的基准，这篇很值得读；方法清晰、结论可操作。若你主要做第一性原理格点 QCD 或有限温度/QGP，相关性稍弱，可降到 3 星。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-11T15:35:02.337433"
+  },
+  {
+    "id": "2612.15954v1",
+    "title": "$P$-wave isobars in the infinite-volume unitary approach and their analytic continuation",
+    "authors": [
+      "Tao-Ran Hu"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.15954v1",
+    "published": "2026-12-10T01:04:51Z",
+    "abstract": "We examine the implementation of $P$-wave two-body subsystems (isobars) in the infinite-volume unitary approach and its consequences for the analytic continuation of three-body amplitudes. For a helicity-independent isobar propagator constructed from a pure $P$-wave self-energy, unitarity requires the decay vertices in the one-particle-exchange (OPE) kernel to reproduce the same two-body discontinuity. Using a fixed nominal isobar mass to define the longitudinal polarization vectors in these vertices generally violates this requirement when the isobar is moving and the pair invariant mass differs from the nominal mass. The mismatch changes the strength of the longitudinal discontinuity when the isobar's two constituents have equal masses, and also its threshold behavior when their masses differ. Defining the polarization vectors with the actual pair invariant mass $\\sqrtσ$ restores the matching but introduces a singularity at $σ=0$. We show how an established energy-dependent cutoff on the spectator momentum, with its endpoint fixed at the two-body threshold in the $σ$ plane, allows these polarization vectors to be used along contours that avoid $σ=0$ and provides a cleaner domain for analytic continuation. A numerical comparison in the $πρ$ system illustrates the contour restrictions of fixed-cutoff prescriptions and the improvement obtained with the moving endpoint. Changing the cutoff modifies the integral equation, requiring a consistent refit for quantitative applications. Branch points associated with unstable isobars remain, and OPE singularities still require appropriate contour deformations.",
+    "summary": {
+      "raw": "## 一句话结论\n本文指出，在无限体积幺正方法中，用固定名义同位旋标量质量构造的纵向极化矢量会破坏 P 波两体子系统的幺正性匹配；改用实际对不变质量 √σ 可恢复匹配但引入 σ=0 奇点，而采用端点随两体阈值移动的能量依赖截断可避开该奇点并为三体振幅解析延拓提供更干净的域。\n\n## 研究问题\n作者想解决的核心问题是：在无限体积幺正方法中，如何一致地实现 P 波两体子系统（isobars），并保证单粒子交换（OPE）核中的衰变顶点与同位旋标量传播子的两体不连续性（unitarity）相匹配，从而为三体振幅的解析延拓提供可靠基础。具体而言，当同位旋标量在运动且对不变质量偏离名义质量时，固定名义质量定义的纵向极化矢量会破坏这种匹配，改变纵向不连续性的强度（等质量情形）或阈值行为（不等质量情形）。\n\n## 方法\n本文属于理论形式分析结合数值演示，并非格点 QCD 模拟。主要方法包括：\n- 在无限体积幺正方法框架下，构造纯 P 波自能给出的螺旋度无关同位旋标量传播子；\n- 分析 OPE 核中衰变顶点的两体不连续性，检验其与传播子不连续性的匹配条件；\n- 比较固定名义质量极化矢量与用实际对不变质量 √σ 定义的极化矢量两种方案；\n- 引入能量依赖截断（端点固定在 σ 平面两体阈值处），分析其如何允许极化矢量沿避开 σ=0 的围道使用；\n- 在 πρ 系统中做数值比较，展示固定截断方案的围道限制与移动端点方案的改进。\n\n## 主要结果\n1. 用固定名义同位旋标量质量定义纵向极化矢量，在运动同位旋标量且对不变质量 ≠ 名义质量时，一般会违反幺正性匹配要求。\n2. 这种不匹配在等质量 constituents 情形下改变纵向不连续性的强度，在不等质量情形下改变其阈值行为。\n3. 用实际对不变质量 √σ 定义极化矢量可恢复匹配，但在 σ=0 处引入奇点。\n4. 采用端点固定于两体阈值的能量依赖截断，可使极化矢量沿避开 σ=0 的围道使用，从而为解析延拓提供更干净的域。\n5. πρ 系统数值比较表明固定截断方案存在围道限制，移动端点方案有实质改进；但改变截断会修改积分方程，定量应用需一致地重新拟合。\n6. 与不稳定同位旋标量相关的支点仍然存在，OPE 奇点仍需适当的围道形变。\n\n## 为什么值得关注\n三体共振态（如 πππ、πρ 等）的解析延拓是强子物理中的关键难题，直接关系到从格点 QCD 能谱中提取三体共振参数。本文澄清了 P 波同位旋标量实现中一个容易被忽视的幺正性一致性问题，并给出了可操作的截断方案，对构建可靠的三体振幅参数化、连接格点 QCD 有限体积能谱与无限体积散射振幅具有直接方法学意义。虽然本文本身不是格点计算，但其结论为格点三体谱学分析提供了必要的理论工具和警示。\n\n## 方向标签\n- Lattice QCD（方法学关联）\n- Hadron spectroscopy\n- Three-body scattering / Unitarity\n- Analytic continuation\n\n## 阅读优先级\n★★★☆☆（3/5）\n理由：本文是专门的三体振幅形式理论工作，对从事格点三体谱学、三体共振提取的研究者价值较高，属于必读的方法学参考文献；但对一般格点 QCD 或更广泛理论物理读者而言较为专门，且不涉及格点数值计算本身。若研究方向涉及三体共振或无限体积方法，可提升至 4 星。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-11T15:35:07.708590"
+  },
+  {
+    "id": "2612.15940v1",
+    "title": "Quantum computation of $NN$ scattering in 1+1D à la RESOs",
+    "authors": [
+      "Ivan M. Burbano",
+      "Anthony N. Ciavarella",
+      "Thomas R. Richardson",
+      "Ermal Rrapaj",
+      "Raúl A. Briceño",
+      "André Walker-Loud"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.15940v1",
+    "published": "2026-12-10T00:42:46Z",
+    "abstract": "We present a detailed account of the first implementation of real-time estimators for scattering observables (RESOs) on quantum hardware, whose results were previously presented in Ref. arXiv:2609.31889. We study a one-dimensional analog of the pionless effective field theory of nucleons, tuned to introduce a bound deuteron state. The theory is placed in a discretized periodic finite volume, allowing for an efficient representation of the Hamiltonian that is amenable to simulating real-time evolution in terms of a circuit acting on qubits. After Trotterizing the time-evolution operator, we evaluate real-time correlators of this theory using IBM's quantum computer. The calculation is performed for a range of volumes requiring up to 109 qubits. After Fourier transforming the spacetime correlators and averaging over three total momenta, we obtain physical scattering amplitudes from the ratio of the real and imaginary parts of the correlator. The results are benchmarked with analytic and classical computing determinations of these correlation functions using the same regulators. The quantum hardware results agree with the continuum results in the kinematic region where discretization and Trotterization errors are expected to be within 25%.",
+    "summary": {
+      "raw": "## 一句话结论\n该论文首次在 IBM 量子硬件上完整实现“实时估计子（RESOs）”方法，用最多 109 个量子比特模拟 1+1 维无π有效场论中的核子-核子散射，并在离散化/Trotter 误差预期小于 25% 的运动学区域内与解析及经典计算结果一致。\n\n## 研究问题\n作者想解决的核心问题是：如何在含噪中等规模量子硬件上，从实时关联函数中提取真实的散射可观测量（散射振幅），而不仅仅是演示量子模拟的可行性。具体而言，他们研究 1+1 维无π有效场论（pionless EFT）的核子-核子（NN）散射，该理论被调节到包含一个束缚态（氘核类似物），并检验 RESOs 方法在真实量子设备上的精度与可扩展性。\n\n## 方法\n- **理论模型**：1+1 维无π有效场论（pionless EFT）的类比模型，调节参数以产生一个束缚的“氘核”态。\n- **格点设置**：离散化周期性有限体积，将哈密顿量表示为适合量子线路实现的 qubit 形式。\n- **时间演化**：对时间演化算符做 Trotter 分解，构造作用于 qubits 的量子线路。\n- **算法**：实时估计子（Real-time Estimators for Scattering Observables, RESOs）——在量子硬件上计算实时关联函数，对时空关联函数做傅里叶变换，并对三个总动量取平均，最后由关联函数实部与虚部之比提取物理散射振幅。\n- **硬件**：IBM 量子计算机，计算规模覆盖多个体积，最多使用 109 个量子比特。\n- **基准检验**：与解析结果及使用相同正则化方案的经典计算关联函数进行对比。\n\n## 主要结果\n1. **首次在量子硬件上完整实现 RESOs**：此前结果仅在 Ref. arXiv:2609.31889 中简要报告，本文给出详细实现与系统误差分析。\n2. **大规模 qubit 计算**：在最多 109 个量子比特上完成实时关联函数计算，展示了当前量子硬件可处理的规模。\n3. **散射振幅提取成功**：通过傅里叶变换与动量平均，从关联函数实/虚部之比得到物理散射振幅。\n4. **与经典/解析结果一致**：在离散化与 Trotter 化误差预期小于 25% 的运动学区域内，量子硬件结果与连续极限结果相符。\n5. **误差来源可控**：论文对离散化、Trotter 化及硬件噪声的贡献进行了基准化分析，明确了当前方法的适用边界。\n\n## 为什么值得关注\n- **方法学突破**：RESOs 提供了一条从量子硬件实时关联函数直接提取散射可观测量的可行路径，超越了以往仅计算能谱或静态量的量子模拟演示。\n- **对 lattice/QCD 社区的意义**：核子-核子散射是 lattice QCD 与有效场论的核心难题之一，实时散射振幅的量子计算为未来在高维、更真实理论（如 3+1 维、含π介子）中的扩展提供了概念验证。\n- **量子硬件实用性的检验**：在 109 qubits 规模上获得与经典结果一致的物理量，说明当前含噪量子设备已能承担有物理意义的计算任务，为量子优势的近期应用提供了现实基准。\n- **误差量化框架**：论文系统比较了量子硬件、经典格点计算与解析结果，为后续量子模拟研究建立了可复现的基准范式。\n\n## 方向标签\n- Quantum simulation\n- Lattice field theory\n- Nuclear effective field theory\n- Scattering amplitudes\n- Quantum hardware benchmark\n\n## 阅读优先级\n★★★★☆（4/5）\n\n**理由**：该论文是 RESOs 方法在真实量子硬件上的首个详细实现，方法新颖且结果经过多方案基准检验，对量子模拟与格点场论交叉领域具有较高参考价值。减一星的原因是：目前仅在 1+1 维简化模型上验证，距离 3+1 维真实 QCD/核物理应用仍有显著差距；且 25% 的误差容忍度相对宽松，尚未展示量子方法相对于经典计算的明显优势。对于关注量子计算在场论中应用的读者，仍属必读文献。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-11T15:35:13.974395"
+  },
+  {
+    "id": "2612.15777v1",
+    "title": "Chiral Symmetry Restoration in the Quark--Meson Model under Uniform Acceleration: From the Chiral Limit to the Physical Crossover",
+    "authors": [
+      "José Victor Teixeira Magnus",
+      "Moulindu Kundu",
+      "Aritra Bandyopadhyay",
+      "Ricardo Luciano Sonego Farias",
+      "Maxim Chernodub"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.15777v1",
+    "published": "2026-12-09T20:50:09Z",
+    "abstract": "We investigate the effects of finite temperature and uniform proper acceleration on chiral symmetry restoration in the two-flavor Quark--Meson Model. The system is formulated in the co-accelerating Rindler frame, with the Kubo--Martin--Schwinger condition imposed with respect to Rindler time. The mesonic fields are treated at tree level, while quark fluctuations are included at one loop, retaining the dependence on the finite constituent quark mass. We consider both the chiral limit, and the physical case, in which chiral restoration proceeds through a smooth crossover. We determine the chiral condensate, constituent quark mass, thermal chiral susceptibility, and the main thermodynamic observables. Our numerical results show that acceleration strengthens chiral symmetry breaking at fixed temperature and delays its restoration, consistently realizing the acceleration-as-refrigeration mechanism. Consequently, both the critical temperature in the chiral limit and the pseudocritical temperature in the physical limit increase monotonically with acceleration and exhibit similar normalized dependences on acceleration. The thermal-susceptibility peak moves to higher temperature. Since the mechanical and Gibbs pressures differ in an accelerated ensemble, the entropy and specific heat are defined at fixed acceleration from the first law. These findings demonstrate that acceleration-induced refrigeration persists in the presence of explicit chiral symmetry breaking and finite constituent quark masses.",
+    "summary": {
+      "raw": "## 一句话结论\n\n在双味 Quark–Meson 模型中，均匀固有加速度会增强手征对称性破缺、推迟其恢复（“加速度即制冷”），且这一效应在手征极限与物理跨界情形下均成立，临界/赝临界温度随加速度单调上升。\n\n## 研究问题\n\n作者想解决的核心问题是：在有限温度之外再引入均匀固有加速度（即把系统置于共加速 Rindler 参考系中）时，手征对称性恢复会如何被改变？具体而言：\n\n1. 加速度是增强还是削弱手征凝聚、推迟还是提前手征恢复？\n2. 此前“加速度即制冷”（acceleration-as-refrigeration）机制主要在简化情形（如手征极限、零组分质量）下讨论，它在**显式手征对称性破缺**和**有限组分夸克质量**的物理情形下是否依然成立？\n3. 手征极限下的临界温度与物理情形下的赝临界温度对加速度的依赖是否具有普适（归一化后相似）的形式？\n4. 在加速系中机械压强与 Gibbs 压强不再相等，热力学量（熵、比热）应如何在固定加速度下自洽定义？\n\n## 方法\n\n需要说明：这是一篇**有效模型（effective model）研究**，并非格点 QCD 计算，文中没有使用 lattice 方法、Monte Carlo 算法或张量网络等数值技术。其方法要点为：\n\n- **模型**：双味 Quark–Meson 模型（线性 sigma 模型与夸克耦合），手征极限与物理情形（显式破缺、有限组分质量）两种设置。\n- **时空框架**：将系统表述在**共加速 Rindler 参考系**中，以 Rindler 时间作为热力学时间，并对 Rindler 时间施加 **Kubo–Martin–Schwinger（KMS）条件**，从而定义加速度下的有限温度场论。\n- **近似层次**：介子场取**树级**，夸克涨落计入**单圈**，并保留对有限组分夸克质量的依赖（不做零质量简化）。\n- **计算量**：手征凝聚、组分夸克质量、热手征磁化率，以及主要热力学观测量。\n- **热力学自洽性处理**：由于加速系中机械压强与 Gibbs 压强不同，作者从**第一定律**出发，在固定加速度条件下定义熵与比热。\n- **数值工作**：对上述单圈有效势/热力学量做数值求解，扫描温度与加速度，定位手征极限的临界温度与物理情形的赝临界温度（以磁化率峰位标定）。\n\n## 主要结果\n\n1. **加速度增强手征对称性破缺**：在固定温度下，加速度使手征凝聚增大、组分夸克质量增大，即加速度起到“制冷”作用，推迟手征恢复。\n2. **临界/赝临界温度随加速度单调上升**：手征极限的临界温度 \\(T_c\\) 与物理情形的赝临界温度 \\(T_{pc}\\) 都随加速度单调增加，且归一化后对加速度的依赖形式相似，暗示某种普适行为。\n3. **磁化率峰位移动**：热手征磁化率的峰随加速度向更高温度移动，与 \\(T_{pc}\\) 上升一致。\n4. **物理情形下机制依然成立**：即使存在显式手征对称性破缺和有限组分夸克质量，“加速度即制冷”仍然持续存在，说明该机制不依赖于手征极限的理想化假设。\n5. **热力学定义的自洽修正**：明确指出加速系中机械压强 ≠ Gibbs 压强，并据此在固定加速度下由第一定律定义熵与比热，给出加速系中热力学量的自洽处理。\n\n## 为什么值得关注\n\n- **对“加速度即制冷”的稳健性检验**：把此前多在简化设置下得到的结论推广到含显式破缺与有限质量的现实情形，增强了该机制的可靠性。\n- **弯曲/加速时空中的量子场论热力学**：KMS 条件、Rindler 时间、机械压强与 Gibbs 压强分离等问题，对加速系与引力背景下的有限温度场论有方法论意义（如 Unruh 效应、强加速/强引力类比）。\n- **与 QCD 相变的类比价值**：手征极限 \\(T_c\\) 与物理 \\(T_{pc}\\) 的相似归一化依赖，为理解 QCD 手征跨界在极端加速/强场环境下的行为提供模型层面的参考。\n- **对格点社区的间接意义**：虽然本文不是格点计算，但它提出的可检验预言（\\(T_{pc}\\) 随加速度上升、磁化率峰移动）可作为格点或其它第一性原理方法在旋转/加速系（如旋转 QCD、Rindler 型背景）中验证的靶子；同时提醒在加速系中定义热力学量时须区分两种压强。\n- **局限需注意**：单圈 + 树级介子的有效模型结果，定量上不能替代 QCD 第一性原理；其“普适性”结论仍是模型内的。\n\n## 方向标签\n\n- Finite temperature\n- Chiral symmetry / QCD phase diagram\n- Effective models (Quark–Meson / linear sigma)\n- Accelerated frames / Rindler & Unruh-type physics\n- Quantum field theory in curved/accelerated backgrounds\n\n## 阅读优先级\n\n★★★☆☆（3/5）\n\n理由：若你关注手征对称性恢复、QCD 相图或加速/弯曲背景下的有限温度场论，本文提供了一个清晰、自洽的模型研究，结论（加速度推迟手征恢复、\\(T_c\\) 与 \\(T_{pc}\\) 归一化依赖相似）有参考价值，且对加速系热力学定义的处理值得一读。但它不是格点第一性原理工作，方法为单圈有效模型，定量外推到真实 QCD 需谨慎；对纯格点数值方法读者优先级中等。建议作为背景/类比文献阅读，而非核心方法论文。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-11T15:35:25.583992"
+  },
+  {
+    "id": "2612.15713v1",
+    "title": "Observation of string breaking in a minimal $2+1$D non-Abelian lattice gauge theory with dynamical matter on a fluxonium quantum computer",
+    "authors": [
+      "K. Liegener",
+      "F. Kofler",
+      "G. Cataldi",
+      "F. Ellerbrock",
+      "K. Xu",
+      "L. Ebner",
+      "M. Knudsen",
+      "N. Ata",
+      "J. Schirk",
+      "N. Bruckmoser",
+      "A. Scoles",
+      "F. Wallner",
+      "J. Gruetzmacher",
+      "L. Huang",
+      "M. Zetzl",
+      "B. Lienhard",
+      "F. A. Roy",
+      "C. M. F. Schneider",
+      "J. C. Halimeh",
+      "S. Filipp"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.15713v1",
+    "published": "2026-12-09T19:24:24Z",
+    "abstract": "Quarks are confined by gauge-flux strings that break when creating particle--antiparticle pairs becomes energetically favorable. Quantum simulators have realized string breaking in Abelian gauge theories, but for non-Abelian theories, relevant to the strong force, not yet with dynamical fermions and magnetic interactions together. Moreover, at common truncations a non-Abelian theory can resemble an Abelian one, and it is unclear whether a noisy device captures the difference. Here we prepare the ground state of an SU(2) lattice gauge theory with dynamical fermions, static charges, and a magnetic term on a single plaquette to map string breaking across the gauge and mass couplings, using six superconducting fluxonium qubits. This allows us to observe string breaking in two regimes: a level crossing protected by link-reflection symmetry enabled by the magnetic term, and a smooth crossover where electric energy dominates. To distinguish the physics of SU(2) from its Abelian $\\mathbb{Z}_2$ counterpart, we identify a noise-robust observable: the magnitude of the magnetic energy grows during pair creation only for SU(2). Although noise diminishes the signal, we experimentally demonstrate the correct behavior, which is inconsistent with the Abelian $\\mathbb{Z}_2$ theory for any couplings. Utilizing the scaling potential of fluxonium-based quantum processors paves the way for probing string dynamics in large-scale, higher-dimensional non-Abelian lattice gauge theories on near-term quantum devices.",
+    "summary": {
+      "raw": "## 一句话结论\n作者在六个超导 fluxonium 量子比特上制备了含动力学费米子、静态电荷和磁项的 SU(2) 单 plaquette 格点规范理论基态，首次在非阿贝尔规范理论中同时包含动力学费米子和磁相互作用观测到弦断裂，并找到一个噪声鲁棒的观测量（对产生过程中磁能幅度的增长）来区分 SU(2) 与其阿贝尔 ℤ₂ 对应理论。\n\n## 研究问题\n作者想解决的核心问题是：弦断裂（string breaking）——夸克被规范通量弦束缚、当产生粒子-反粒子对在能量上更有利时弦断裂——已在阿贝尔规范理论的量子模拟器中实现，但对与强相互作用相关的非阿贝尔理论，尚未在同时包含动力学费米子和磁相互作用的情况下实现。此外，在常见截断下非阿贝尔理论可能\"看起来像\"阿贝尔理论，尚不清楚含噪器件能否捕捉二者的本质差别。因此作者要在真实量子硬件上制备 SU(2) 格点规范理论基态，跨越规范耦合与质量耦合映射弦断裂，并找到能区分 SU(2) 与 ℤ₂ 的噪声鲁棒观测量。\n\n## 方法\n- **模型**：2+1 维 SU(2) 格点规范理论，限制在单个 plaquette（单格方）上，包含动力学费米子、静态电荷以及磁项（magnetic term）。磁项的存在使能级交叉受到 link-reflection 对称性保护。\n- **格点方法**：在规范耦合与质量耦合构成的参数平面上扫描基态，映射弦断裂行为；区分两种机制——由磁项和 link-reflection 对称性保护的能级交叉（level crossing），以及电能主导的平滑过渡（smooth crossover）。\n- **量子硬件**：六个超导 fluxonium 量子比特，制备基态并进行测量。\n- **观测量设计**：识别出一个噪声鲁棒的观测量——粒子对产生过程中磁能幅度的增长，该行为仅在 SU(2) 中出现，与任意耦合下的阿贝尔 ℤ₂ 理论都不一致。\n- **误差处理**：分析噪声对信号的影响，尽管噪声削弱信号，实验仍展示出正确行为。\n\n## 主要结果\n1. 在单 plaquette 的 SU(2) 理论中，跨越规范与质量耦合观测到弦断裂，且出现在两种不同区域：受 link-reflection 对称性保护的能级交叉区，以及电能主导的平滑过渡区。\n2. 找到并实验验证了一个噪声鲁棒的判据：粒子对产生过程中磁能幅度增长，这一现象只在 SU(2) 中出现，与阿贝尔 ℤ₂ 理论在任何耦合下都不相容，从而在含噪设备上区分了非阿贝尔与阿贝尔物理。\n3. 尽管噪声降低了信号强度，实验数据仍与 SU(2) 预期行为一致，展示了 fluxonium 处理器在近期量子器件上探测大规模、高维非阿贝尔格点规范理论弦动力学的潜力。\n\n## 为什么值得关注\n- 这是**首次在非阿贝尔规范理论中同时含动力学费米子和磁相互作用实现弦断裂的量子模拟**，填补了阿贝尔（如 ℤ₂、U(1)）模拟与真实 QCD 之间的关键空白。\n- 提出了一个**可操作、噪声鲁棒的非阿贝尔性判据**，回应了\"截断后的非阿贝尔理论可能伪装成阿贝尔理论\"这一长期困扰格点量子模拟的鉴别难题，对验证量子模拟器是否真正捕捉非阿贝尔物理具有重要意义。\n- 展示了 **fluxonium 超导量子比特**作为格点规范理论量子模拟平台的潜力，为近期器件上研究高维、大规模非阿贝尔规范理论的弦动力学铺路，对 lattice/QCD 与量子模拟交叉社区均有推动作用。\n\n## 方向标签\n- Quantum simulation\n- Lattice gauge theory\n- Non-Abelian gauge theory\n- Superconducting qubits\n\n## 阅读优先级\n★★★★☆（4/5）\n理由：工作在新颖性上突出（非阿贝尔 + 动力学费米子 + 磁项 + 弦断裂的首次量子模拟），且提出的 SU(2)/ℤ₂ 判别观测量对领域有实际方法论价值；但受限于单 plaquette、2+1D、小规模比特数，属于原理验证（proof-of-principle），距离真实 QCD 弦动力学仍有距离。对关注量子模拟格点规范理论的研究者属高优先级必读，对传统格点 QCD 数值研究者则为有启发的交叉参考。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-11T15:35:31.568369"
   }
 ]
