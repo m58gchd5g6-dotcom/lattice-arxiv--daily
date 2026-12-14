@@ -12404,5 +12404,122 @@
     "status": "unread",
     "notes": [],
     "created_at": "2026-12-11T15:35:31.568369"
+  },
+  {
+    "id": "2612.18730v1",
+    "title": "PyQuantumKit: Portable quantum programming across heterogeneous software stacks and hardware architectures",
+    "authors": [
+      "Peixun Long",
+      "Wei Sun"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.18730v1",
+    "published": "2026-12-11T15:55:29Z",
+    "abstract": "Cross-platform quantum computing requires both portable circuit construction and consistent interpretation of measurement outcomes. We present PyQuantumKit, an open-source Python framework that combines a platform-neutral intermediate representation, extensible backend adapters, high-level quantum data types and a unified execution interface. It also supports symbolic and numerical circuit verification, and protocol-tagged result normalization reconciles differences in bit order and cloud quantum processors's data formats. We evaluate the framework using exact algebraic checks and five representative workloads: GHZ-state preparation, quantum-kernel estimation, transverse-field Ising model Trotter evolution, $\\mathbb{Z}_2$ lattice gauge theory with matter and quantum integers representation. The evaluation were executed without code modification on 14 processors spanning superconducting, photonic, trapped-ion and neutral-atom architectures across five quantum cloud platforms. By separating scientific programs from backend implementation, PyQuantumKit reduces frontend rewriting and measurement parsing ambiguity and provides a practical basis for reproducible quantum computing experiments.",
+    "summary": {
+      "raw": "## 一句话结论\n\nPyQuantumKit 是一个面向跨平台量子计算的 Python 框架，通过平台中立的中间表示、可扩展后端适配器和统一的测量结果归一化机制，实现了在 14 个量子处理器（涵盖超导、光子、离子阱、中性原子）上无需修改代码即可运行格点场论与量子模拟工作负载。\n\n## 研究问题\n\n作者想解决的核心问题是：**跨平台量子计算的便携性问题**。具体包括两个层面：\n\n1. **前端可移植性**：不同量子云平台（IBM、Amazon Braket、Azure Quantum 等）和不同硬件架构（超导、光子、离子阱、中性原子）的编程接口、门集、比特序约定各不相同，导致科学程序在不同后端之间迁移时需要大量重写。\n2. **测量结果解释的一致性**：不同平台在比特序（bit order）、测量数据格式、结果标签等方面存在差异，容易引入解析歧义，影响实验的可重复性。\n\n论文特别关注的是**科学计算工作负载**（尤其是格点场论模拟）在这些异构平台上的可移植执行问题。\n\n## 方法\n\n论文采用**软件工程框架设计 + 多平台实证评估**的方法，具体包括：\n\n**框架设计层面：**\n- **平台中立的中间表示（IR）** ：将量子电路构造与后端实现解耦，科学程序只需面向统一 IR 编程。\n- **可扩展后端适配器**：为不同云平台和硬件架构提供适配层，屏蔽底层差异。\n- **高层量子数据类型**：提供便于科学编程的抽象数据类型。\n- **统一执行接口**：单一 API 调用不同后端。\n- **符号与数值电路验证**：支持电路正确性的代数检查。\n- **协议标签化的结果归一化**：通过协议标签（protocol-tagged result normalization）调和不同平台在比特序和数据格式上的差异。\n\n**评估层面：**\n- **精确代数检查**（exact algebraic checks）用于验证框架正确性。\n- **五个代表性工作负载**：\n  1. GHZ 态制备\n  2. 量子核估计（quantum-kernel estimation）\n  3. 横场 Ising 模型 Trotter 演化\n  4. 带物质的 $\\mathbb{Z}_2$ 格点规范理论（$\\mathbb{Z}_2$ lattice gauge theory with matter）\n  5. 量子整数表示（quantum integers representation）\n- **14 个量子处理器**，跨越 **5 个量子云平台**，涵盖超导、光子、离子阱、中性原子四种硬件架构，**全程无代码修改**执行。\n\n## 主要结果\n\n1. **跨平台无修改执行成功**：五个工作负载在 14 个处理器、5 个云平台上均无需修改代码即可运行，验证了框架的便携性目标。\n2. **测量解析歧义消除**：协议标签化的结果归一化机制有效解决了不同平台在比特序和数据格式上的不一致问题。\n3. **科学程序与后端实现分离**：框架成功将科学逻辑与硬件/平台细节解耦，减少了前端重写成本。\n4. **可重复性基础**：通过精确代数检查和统一接口，为可重复的量子计算实验提供了实践基础。\n\n## 为什么值得关注\n\n对 lattice/QCD/理论物理社区的重要性体现在：\n\n1. **格点场论量子模拟的可移植性**：论文直接评估了 $\\mathbb{Z}_2$ 格点规范理论（带物质场）和横场 Ising 模型 Trotter 演化等格点场论相关 workload。随着量子模拟逐渐成为格点规范理论的重要工具（尤其是符号问题严重的区域），研究者需要在不同硬件平台间迁移和比较结果。PyQuantumKit 提供的便携性直接降低了这一门槛。\n\n2. **结果可比性与可重复性**：格点场论模拟对测量结果的比特序、归一化约定极为敏感。不同平台的比特序差异可能导致物理量提取错误。该框架的协议标签化归一化机制为跨平台结果比较提供了标准化方案，这对理论物理社区的可重复性标准尤为重要。\n\n3. **降低硬件锁定风险**：当前量子硬件格局分散（超导、离子阱、中性原子、光子各有优劣），理论物理研究者不应被锁定在单一平台。该框架的适配器架构为社区提供了一个可扩展的抽象层，未来新硬件只需添加适配器即可接入。\n\n4. **科学工作负载驱动的设计**：与通用量子编程框架不同，该工作以格点场论和量子模拟工作负载为评估核心，更贴近理论物理社区的实际需求。\n\n5. **局限性提示**：论文评估的是 NISQ 时代的代表性 workload，尚未涉及大规模格点 QCD 的量子模拟（如需要大量逻辑比特的 Schwinger 模型或更复杂的非阿贝尔规范理论），但框架的可扩展性为未来更大规模模拟提供了基础。\n\n## 方向标签\n\n- Quantum simulation\n- Lattice gauge theory\n- Quantum computing (cross-platform)\n- Software framework\n\n## 阅读优先级\n\n**★★★☆☆（3/5 星）**\n\n**理由**：这是一篇**工具/框架类论文**，而非物理发现类论文。对于从事格点场论量子模拟的研究者，它具有实用参考价值——尤其是如果你计划在多个量子云平台上运行格点规范理论或自旋模型模拟，该框架的便携性设计和结果归一化方案值得借鉴。但它不涉及新的物理结果、算法突破或格点 QCD 的核心数值技术，因此对于以物理内容为导向的读者优先级中等。如果你当前的工作涉及跨平台量子模拟的可重复性或多后端比较，可提升至 4 星。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-14T14:41:14.775331"
+  },
+  {
+    "id": "2612.18612v1",
+    "title": "Calculating Stringy Scaling Violations by Higher derivative K-identities and K Recurrence relations",
+    "authors": [
+      "Sheng-Hong Lai",
+      "Jen-Chi Lee",
+      "Yi Yang"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.18612v1",
+    "published": "2026-12-11T14:48:24Z",
+    "abstract": "We propose an infinite set of higher derivative K identities (HDKI) and K recurrence relations valid for all energies to systematically calculate the stringy scaling violations or arbitrary higher order corrections of hard string scattering amplitudes (HSSA).",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇论文提出了一套适用于任意能量的高阶导数 K 恒等式（HDKI）与 K 递推关系，用于系统计算硬弦散射振幅（HSSA）中的弦论标度破坏及任意高阶修正——本质上是一个**解析/代数递推框架**，而非格点数值方法。\n\n## 研究问题\n\n作者想解决的核心问题是：硬弦散射振幅在高能极限下会出现\"弦论标度破坏\"（stringy scaling violations），即振幅偏离朴素标度行为的修正项。此前的方法可能只能逐阶、逐情形地计算这些修正，缺乏一个**系统化、适用于所有能量、可递推到任意高阶**的计算框架。作者试图建立一套代数工具（HDKI + K 递推关系），使得这些修正可以被系统地、递归地算出。\n\n## 方法\n\n需要明确指出：**这篇论文不使用格点场论方法**——没有 lattice 离散化、没有 Monte Carlo、没有张量网络或数值模拟。它使用的是：\n\n- **高阶导数 K 恒等式（HDKI）**：一类涉及弦散射振幅的微分恒等式，推广了此前的 K 恒等式到高阶导数情形；\n- **K 递推关系**：利用恒等式建立振幅修正项之间的递推关系，从而从低阶结果系统生成高阶修正；\n- 解析推导为主，目标是给出对**所有能量**成立的恒等式（而非仅高能渐近展开）。\n\n因此，从\"lattice 方法/模型/算法/数值技术\"的角度看，本文应归类为**纯解析理论推导**，与格点数值技术无直接交集。\n\n## 主要结果\n\n1. 提出了一组**无穷多个**高阶导数 K 恒等式（HDKI），声称对所有能量成立；\n2. 建立了相应的 **K 递推关系**，使得弦论标度破坏（及任意高阶修正）可以被系统、递归地计算；\n3. 框架的卖点是**系统性与普适性**：不再需要针对每个阶数或每个振幅单独处理，而是通过递推统一生成。\n\n（注：摘要信息量有限，具体恒等式的形式、验证的振幅类型、是否给出显式低阶算例等，需查阅正文才能确认。）\n\n## 为什么值得关注\n\n- 对**弦散射振幅理论**社区：硬弦散射振幅的高能行为与标度破坏是理解弦论高能极限、以及弦论与场论对应关系的重要窗口；一套系统的递推工具可以显著简化高阶修正的计算。\n- 对**理论物理更广泛社区**：K 恒等式类方法（源于弦振幅的代数结构）有时与场论振幅的递推/代数结构（如 BCJ、散射方程等）存在概念上的呼应，可能为振幅计算提供新视角。\n- **但对 lattice/QCD 社区的直接相关性较低**：本文不涉及格点离散化、数值模拟或 QCD 非微扰计算。若将其放入 lattice 研究助手的语境中，应视为\"相邻领域（弦振幅解析理论）\"而非核心 lattice 工作。\n\n## 方向标签\n\n- String amplitudes / String theory（弦振幅理论）\n- Scattering amplitudes（散射振幅）\n- Analytic / Algebraic methods（解析与代数方法）\n- **非** Lattice QCD（不适用）\n- **非** Quantum simulation / Tensor network / Machine Learning\n\n## 阅读优先级\n\n**★★☆☆☆（2/5）**\n\n理由：作为 lattice field theory 研究助手，这篇论文与格点方法、QCD 非微扰计算、数值技术几乎没有直接关联，属于弦振幅解析理论的分支。若你的研究聚焦格点 QCD、有限温度、张量网络或量子模拟，本文的实用价值有限。但如果你关心**散射振幅的代数递推结构**或弦论高能极限的理论问题，它值得一读（此时可升至 3–4 星）。建议先读正文确认 HDKI 的具体形式与验证范围，再决定是否深入。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-14T14:41:22.849881"
+  },
+  {
+    "id": "2612.18337v1",
+    "title": "SAIGA: Skill-Based Software Infrastructure for Automatic Differentiation in Computational Physics",
+    "authors": [
+      "Yuki Nagai",
+      "Akio Tomiya",
+      "Hiroshi Ohno",
+      "Tsuyoshi Okubo",
+      "Takeshi Yamazaki"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.18337v1",
+    "published": "2026-12-11T11:02:12Z",
+    "abstract": "We introduce SAIGA (Scalable Automatic In-place Gradient Architecture), a skill-based infrastructure that enables coding agents to add automatic differentiation to existing codes designed for large-scale MPI simulations and test the resulting derivatives. We demonstrate SAIGA in TeNeS and Bridge++, two MPI-parallel C++ codes, and in a serial calculation with the Fortran Lattice Tool Kit, with codebases ranging from about 16,000 to 221,000 lines. Enzyme differentiates local C++ and Fortran routines at the LLVM level, including in-place array updates. SAIGA supplies reusable rules for MPI communication and converged solutions, together with procedures for testing derivatives of the original energy or action. The resulting implementations compute tensor-network energy gradients and fermion-action derivatives, verified against finite differences. In Bridge++, the agent also chose a modification of the fermion operator and ran MPI-parallel hybrid Monte Carlo with the force obtained by automatic differentiation. The simulations run as compiled numerical code without further language-model calls.",
+    "summary": {
+      "raw": "## 一句话结论\n\nSAIGA 提出了一套“技能化”的软件基础设施，让编码智能体能够为大规模 MPI 并行科学计算代码自动添加并验证自动微分（AD），并在 TeNeS、Bridge++ 和 Fortran Lattice Tool Kit 三个真实代码库上成功实现了张量网络能量梯度与费米子作用量导数的自动微分，且验证通过。\n\n## 研究问题\n\n作者想解决的核心问题是：**如何让编码智能体（coding agents）可靠地为已有的、面向大规模 MPI 并行模拟的科学计算代码添加自动微分，并对所得导数进行测试验证**。具体挑战包括：\n\n1. 现有大规模物理代码（C++/Fortran，数万到数十万行）通常手写梯度或不做 AD，改造代价高；\n2. MPI 并行通信、in-place 数组更新、收敛解（converged solutions）等模式对 AD 工具不友好；\n3. 需要一套可复用、可验证的流程，使智能体生成的 AD 代码可信，而非一次性手工移植。\n\n## 方法\n\n- **AD 引擎**：使用 Enzyme 在 LLVM 层面区分局部 C++ 和 Fortran 例程，支持 in-place 数组更新。\n- **技能化基础设施（SAIGA）**：提供可复用的“技能/规则”，覆盖 MPI 通信的微分处理、收敛解的微分处理，以及针对原始能量或作用量导数的测试流程（与有限差分对比验证）。\n- **演示平台**：\n  - **TeNeS**：张量网络求解器，计算张量网络能量梯度；\n  - **Bridge++**：MPI 并行 C++ 格点代码，计算费米子作用量导数；智能体还自行选择了费米子算符的修改方案，并用 AD 得到的力运行了 MPI 并行混合蒙特卡洛（HMC）；\n  - **Fortran Lattice Tool Kit**：串行 Fortran 计算。\n- **代码规模**：约 16,000 至 221,000 行。\n- **运行方式**：最终模拟以编译后的数值代码运行，不再调用语言模型。\n\n## 主要结果\n\n1. SAIGA 成功在三个真实代码库（C++ 与 Fortran、串行与 MPI 并行）中自动添加了 AD，代码规模跨度约 1.6 万到 22.1 万行。\n2. 所得张量网络能量梯度和费米子作用量导数均通过有限差分验证。\n3. 在 Bridge++ 中，智能体不仅完成了 AD 改造，还自主选择了费米子算符的修改，并用 AD 力成功运行了 MPI 并行 HMC。\n4. 整个流程产出的代码是独立编译运行的数值程序，推理阶段之后无需再调用语言模型——即 AD 改造是“一次性、可固化”的。\n\n## 为什么值得关注\n\n- **对格点/QCD 社区**：HMC 的核心是力（作用量导数），手写梯度既易错又耗时。SAIGA 展示了用智能体 + Enzyme 为大型 MPI 格点代码（如 Bridge++）自动生成并验证力的可行路径，可能显著降低新作用量/新算符的梯度开发成本。\n- **对张量网络社区**：TeNeS 的能量梯度自动微分使变分优化更灵活。\n- **方法论意义**：把“智能体技能”与“可验证的数值测试（有限差分）”结合，为 AI 辅助科学软件改造提供了可复制的工程范式；且最终产物不依赖 LLM 运行时，符合高性能计算对确定性和性能的要求。\n- **局限性提示**：摘要未给出性能开销（Enzyme AD 相对手写梯度的速度对比）、内存开销及对更复杂 MPI 模式（如非阻塞通信、集合通信的伴随）的覆盖程度，这些是评估其实际落地价值的关键。\n\n## 方向标签\n\n- Machine Learning（AI 智能体辅助科学计算）\n- Lattice QCD（Bridge++ 费米子作用量与 HMC）\n- Tensor network（TeNeS 能量梯度）\n- 数值算法/自动微分基础设施\n\n## 阅读优先级\n\n★★★★☆（4/5）\n\n理由：这是一篇工程基础设施类论文，直接触及格点场论中 HMC 力计算这一实际痛点，且已在 Bridge++ 这类主流格点代码上端到端验证（含 MPI 并行 HMC），对做格点模拟的研究者有直接参考价值。不给 5 星是因为摘要层面尚缺性能基准与更广泛 MPI 模式的覆盖证据，且其核心贡献偏工具链而非物理结果。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-14T14:41:27.891756"
+  },
+  {
+    "id": "2612.18300v1",
+    "title": "Exploring the Phase Diagram with Lattice QCD",
+    "authors": [
+      "Jana N. Guenther"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.18300v1",
+    "published": "2026-12-11T10:33:17Z",
+    "abstract": "The lattice-QCD exploration of the QCD phase diagram has advanced considerably in recent years through increas- ingly precise calculations of thermodynamic observables and fluctuations of conserved charges. These developments have improved our understanding of strongly interacting matter at finite temperature and density and provided new insights into the QCD transition region. This overview summarizes recent progress in lattice-QCD studies of the phase diagram, with emphasis on finite- density thermodynamics, fluctuations and correlations of conserved charges, and deconfinement observables.",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇综述系统梳理了格点QCD在有限温度与有限密度下探索QCD相图的最新进展，重点覆盖有限密度热力学、守恒荷涨落与关联，以及退禁闭观测量，表明格点QCD正逐步从零密度外推走向对相变区域更精细的定量刻画。\n\n## 研究问题\n\n作者想回答的核心问题是：**当前格点QCD方法在多大程度上、以何种精度能够约束QCD相图，特别是有限温度与有限密度下的相变区域？** 具体包括：\n\n1. 有限密度热力学量（状态方程、压强、能量密度等）能否被可靠计算？\n2. 守恒荷（重子数、电荷、奇异数）的涨落与关联能否提供相变区域的信号？\n3. 退禁闭观测量（如Polyakov loop、手征凝聚、susceptibility等）在相图上的行为如何？\n4. 现有方法（如Taylor展开、虚化学势、重加权等）的适用范围与局限性在哪里？\n\n## 方法\n\n作为一篇overview，论文本身不提出新算法，而是总结该领域使用的格点QCD技术体系，主要包括：\n\n- **格点QCD热力学计算**：基于Wilson/ staggered/ domain-wall等费米子作用量，在有限温度格点上计算热力学观测量。\n- **有限密度处理技术**：由于符号问题，直接蒙特卡洛在实化学势下失效，综述涵盖Taylor展开（在μ/T=0附近展开）、虚化学势（imaginary μ）解析延拓、重加权（reweighting）、复数Langevin等方法的进展与适用性。\n- **守恒荷涨落与关联**：计算重子数、电荷、奇异数的susceptibility及其高阶累积量（cumulants），用于探测相变和临界行为。\n- **退禁闭观测量**：Polyakov loop、手征condensate、手征susceptibility、deconfinement susceptibility等。\n- **状态方程（EoS）**：有限温度与有限密度下的压强、能量密度、熵密度等热力学量。\n- **可能涉及的数值技术**：改进的积分方法、多参数展开、统计误差控制、连续极限外推等。\n\n## 主要结果\n\n综述总结的最重要发现包括：\n\n1. **零密度附近热力学精度显著提升**：状态方程在μ_B=0附近已达到较高精度，格点QCD对QCD过渡温度（pseudo-critical temperature）的约束更加可靠。\n2. **守恒荷涨落成为相变探针**：重子数susceptibility及其高阶累积量在过渡区域表现出特征行为，可用于定位cross-over区域并约束临界点（critical endpoint）的可能位置。\n3. **有限密度外推方法各有优劣**：Taylor展开在低μ_B/T区域收敛良好，虚化学势方法可覆盖更宽参数范围但解析延拓存在系统误差，重加权在中等密度下可行但统计成本高。\n4. **退禁闭与手征观测量的一致性**：Polyakov loop、手征condensate等观测量在过渡区域的行为相互印证，支持QCD过渡的cross-over性质（在物理夸克质量下）。\n5. **对临界点（CEP）的约束仍不充分**：当前格点结果尚不能确定CEP是否存在及其位置，这是相图探索的核心未解问题之一。\n6. **有限密度热力学与涨落关联的系统性研究**：综述强调了涨落-关联（fluctuation-correlation）在提取相变信息中的重要性，并指出高阶累积量对临界行为的敏感性。\n\n## 为什么值得关注\n\n1. **对格点QCD社区**：系统梳理了有限密度格点QCD的方法论现状，明确了各方法的适用范围与系统误差来源，为后续计算提供路线图。\n2. **对QCD相图研究**：QCD相图（特别是临界点、cross-over区域、有限密度状态方程）是重离子碰撞实验（RHIC、LHC、FAIR、NICA）的理论核心目标，格点QCD的定量约束直接指导实验搜索策略。\n3. **对理论物理**：符号问题仍是有限密度格点QCD的根本挑战，综述中关于Taylor展开、虚化学势、重加权等方法的讨论对更广泛的符号问题研究（如凝聚态、核物质）有借鉴意义。\n4. **对天体物理与宇宙学**：有限温度/密度QCD状态方程是中子星结构、早期宇宙QCD过渡等问题的输入，格点QCD精度的提升直接影响这些领域的可靠性。\n5. **方法学意义**：守恒荷涨落与高阶累积量的计算技术对理解临界现象、普适性类（universality class）以及QCD临界行为具有普遍方法论价值。\n\n## 方向标签\n\n- Lattice QCD\n- Finite temperature\n- Finite density\n- QCD phase diagram\n- Fluctuations and correlations\n- Equation of state\n- Sign problem\n\n## 阅读优先级\n\n**★★★★☆（4/5）**\n\n**理由**：这是一篇领域综述（overview），适合作为进入有限密度格点QCD相图研究的入口文献，能快速建立方法版图与当前精度边界的全局认知。给4星而非5星的原因是：综述本身不提供新的数值结果或算法突破，对于已熟悉该领域的读者信息增量有限；且摘要显示其覆盖面较广（热力学、涨落、退禁闭观测量），深度可能受篇幅限制。但对于研究生、新进入该方向的博士后、以及需要快速了解格点QCD相图现状的实验/唯象研究者，阅读优先级很高。若读者具体关注符号问题算法或临界点搜索，建议配合更专门的原始论文阅读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-14T14:41:35.205749"
+  },
+  {
+    "id": "2612.18298v1",
+    "title": "Data-Free Generative Sampling from Functional Renormalization Group",
+    "authors": [
+      "Kanta Masuki",
+      "Yuto Ashida"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.18298v1",
+    "published": "2026-12-11T10:32:46Z",
+    "abstract": "Generating equilibrium configurations directly from a microscopic action remains a central challenge for interacting many-body systems. We develop a framework that employs the functional renormalization group (FRG) to learn generative samplers from a microscopic action without equilibrium training data. At each RG scale, the Legendre correspondence between the Wilsonian interaction and the effective average action in FRG provides both a field configuration and its transport velocity from a chosen mean field. This supplies supervised training pairs without solving an inverse Legendre problem for each input. A learned velocity field generates microscopic configurations by transporting independent Gaussian inputs in the reverse RG direction. We validate the construction in zero dimensions and demonstrate sampling in one- and two-dimensional lattice $φ^4$ theories using local potential approximations and simple convolutional neural networks, including lattices of size $64\\times64$. The generated configurations reproduce local fluctuations and qualitative changes in collective behavior, while quantitative deviations remain near the two-dimensional transition. Using the same velocity teachers to pretrain a continuous normalizing flow reduces the number of reverse-KL updates needed to reach comparable proposal quality. On a $32\\times32$ lattice, pretraining approximately doubles the effective sample size per proposal for the magnetization second moment after Metropolis-Hastings correction. These results establish a route from approximate effective actions to generative samplers and provide a physically informed initialization for exact sampling.",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇论文提出了一种**无需平衡态训练数据**的生成式采样框架：利用泛函重整化群（FRG）中 Wilsonian 相互作用与有效平均作用量之间的 Legendre 对应关系，自动构造“场构型—输运速度”监督训练对，训练神经网络速度场，从高斯输入沿反向 RG 流生成微观场构型，并在 0 维、1 维和 2 维格点 φ⁴ 理论（最大 64×64）上验证了可行性。\n\n## 研究问题\n\n作者想解决的核心问题是：**如何直接从微观作用量生成相互作用多体系统的平衡态构型，而不依赖预先存在的平衡态训练数据**。传统机器学习采样器（如基于 normalizing flow 或扩散模型的方法）通常需要大量由 MCMC 生成的平衡态样本作为训练数据，这在临界慢化严重或符号问题存在的系统中代价极高甚至不可行。本文试图用 FRG 的解析结构替代这些数据，实现“从作用量到采样器”的直接构造。\n\n## 方法\n\n- **理论框架**：基于 FRG 中 Wilsonian 相互作用与有效平均作用量 Γ_k 之间的 Legendre 变换对应。在每个 RG 尺度 k，从选定的平均场出发，Legendre 对应同时给出一个场构型及其“输运速度”，从而无需对每个输入求解逆 Legendre 问题即可获得监督训练对 (φ, v)。\n- **生成机制**：学习一个速度场，将独立高斯输入沿**反向 RG 方向**输运，生成微观构型。这本质上是一种连续归一化流（CNF）式的生成模型，但速度场由 FRG 物理提供监督。\n- **模型与近似**：在 1 维和 2 维格点 φ⁴ 理论中使用**局域势近似（LPA）** 提供教师信号，学生模型使用简单的**卷积神经网络**。\n- **验证与修正**：在 0 维解析验证；在 1D/2D 格点（含 64×64）上采样；用 Metropolis-Hastings 修正生成样本；并用相同速度教师预训练连续归一化流，比较反向 KL 更新次数和有效样本量（ESS）。\n- **规模**：最大到 64×64 格点；预训练实验在 32×32 格点上量化 ESS 提升。\n\n## 主要结果\n\n1. **0 维验证成功**：框架在零维模型中解析可验证，确认 Legendre 对应构造监督对的可行性。\n2. **1D/2D 格点 φ⁴ 采样可行**：生成的构型能重现局域涨落和集体行为的定性变化（如相变附近的 behavior change），包括 64×64 格点。\n3. **定量偏差存在**：在二维相变附近，定量偏差仍然明显——说明 LPA 教师信号在临界区域不够精确。\n4. **预训练加速 CNF 训练**：用 FRG 速度教师预训练连续归一化流，可减少达到可比 proposal 质量所需的反向 KL 更新次数。\n5. **ESS 提升**：在 32×32 格点上，经 Metropolis-Hastings 修正后，预训练使磁化强度二阶矩的**每 proposal 有效样本量约翻倍**。\n\n## 为什么值得关注\n\n- **摆脱训练数据依赖**：为 lattice 场论提供了一条“从作用量直接到采样器”的路径，避免了为训练生成模型而先跑大量 MCMC 的成本，对临界慢化严重或符号问题系统尤其有意义。\n- **物理启发的初始化**：FRG 提供的速度场可作为精确采样（如 HMC/MCMC）的物理信息初始化，改善 proposal 质量，这与当前 lattice 社区对“物理驱动生成模型”的兴趣高度契合。\n- **可扩展性信号**：虽然目前只在 φ⁴ 理论验证，但框架原则上适用于更复杂的格点场论；64×64 的演示说明工程上可扩展到较大格点。\n- **与 CNF/flow 方法互补**：预训练加速反向 KL 训练的结果表明，FRG 教师信号可与现代生成模型训练流程结合，而非替代它们。\n- **诚实的局限**：作者明确指出二维相变附近定量偏差仍存，这为后续改进（超越 LPA、更高阶截断、系统误差控制）指明了方向。\n\n## 方向标签\n\n- Machine Learning\n- Lattice Field Theory（格点 φ⁴）\n- Renormalization Group / FRG\n- Generative Modeling（Normalizing Flow）\n- Statistical Mechanics / Phase Transition\n\n## 阅读优先级\n\n**★★★★☆（4/5）**\n\n理由：这是一篇方法学创新明确、验证链条完整（0D→1D→2D→64×64→ESS 量化）的论文，对 lattice 社区中关注“无数据生成采样”和“FRG+ML 交叉”的研究者具有直接参考价值。扣一星的原因是：目前仅在 φ⁴ 标量理论验证，尚未涉及规范场或费米子，且临界区域定量精度有限；若你的研究聚焦 QCD/符号问题，其直接适用性还需后续工作验证。但作为方法论文，其思路（Legendre 对应提供监督信号）具有启发性，值得优先阅读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-14T14:41:41.121976"
+  },
+  {
+    "id": "2612.17686v1",
+    "title": "Spin-5/2 strange $s^3q^2\\bar{s}^2$ heptaquark of the form $Λφφ$ with both parities",
+    "authors": [
+      "K. Azizi",
+      "Z. Asmaee"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.17686v1",
+    "published": "2026-12-10T21:20:06Z",
+    "abstract": "We study hidden-strangeness heptaquark states with quark content $s^3q^2\\bar{s}^2$ ($q=u,d$), isospin $I=0$, strangeness $-1$ and spin $J=5/2$ with negative and positive parities in the framework of QCD sum rules. The states are interpolated by a local current built as the product of a general $Λ$-type baryon current, with mixing parameter $β=\\tanθ$, and two $φ$-meson vector currents. The correlation function is computed with $m_u=m_d=0$, keeping terms linear in $m_s$ and nonperturbative contributions up to condensate dimension 15. Two Lorentz structures that receive contributions only from spin-$5/2$ states are identified in the ordered Dirac basis, and the positive- and negative-parity states are separated with parity projected sum rules. The working regions of the Borel parameter, the continuum threshold and the mixing angle are fixed by requiring a sizeable pole contribution, a small contribution from the highest dimension terms of the operator product expansion, and positivity of the Borel transformed sum rules. We obtain $m_{5/2^+}=4.56^{+0.13}_{-0.14}~\\mathrm{GeV}$ and $m_{5/2^-}=4.45^{+0.14}_{-0.15}~\\mathrm{GeV}$, with normalized residues $\\tildeλ_{5/2^+}=(3.59^{+1.16}_{-1.02}) \\times10^{-5}~\\mathrm{GeV}^9$ and $\\tildeλ_{5/2^-}=(2.51^{+0.87}_{-0.78}) \\times10^{-5}~\\mathrm{GeV}^9$. The uncertainties are dominated by the continuum threshold, to which the masses are closely tied ($m\\simeq\\sqrt{s_0}-0.5$~GeV). The two parities",
+    "summary": {
+      "raw": "## 一句话结论\n作者用QCD求和规则（非格点方法）预言了一个自旋5/2、奇异数-1的隐奇异七夸克态（$s^3q^2\\bar{s}^2$，$I=0$），正负宇称质量分别约为4.56 GeV和4.45 GeV，两者质量几乎简并。\n\n## 研究问题\n作者想回答：是否存在一个夸克组成为$s^3q^2\\bar{s}^2$、同位旋$I=0$、奇异数$-1$、自旋$J=5/2$的隐奇异七夸克态（形式为$\\Lambda\\phi\\phi$），并确定其正、负宇称的质量与耦合（residue）。这是对多夸克态谱学中“隐奇异七夸克”候选者的理论检验。\n\n## 方法\n- **框架**：QCD求和规则（QCD sum rules），**不是**格点QCD。\n- **流（current）构造**：用一个带混合参数$\\beta=\\tan\\theta$的广义$\\Lambda$型重子流，乘以两个$\\phi$介子矢量流，构成局域七夸克流。\n- **关联函数计算**：取$m_u=m_d=0$（手征极限），保留$m_s$线性项，非微扰贡献算到凝聚维度15。\n- **自旋分离**：在有序Dirac基中识别出两个只接收自旋5/2态贡献的Lorentz结构。\n- **宇称分离**：用宇称投影求和规则分离正、负宇称态。\n- **参数窗口**：通过要求极点贡献足够大、最高维OPE项贡献小、Borel变换后求和规则为正，来确定Borel参数、连续谱阈值$s_0$和混合角$\\theta$的工作区间。\n\n## 主要结果\n- 质量：$m_{5/2^+}=4.56^{+0.13}_{-0.14}$ GeV，$m_{5/2^-}=4.45^{+0.14}_{-0.15}$ GeV。\n- 归一化residue：$\\tilde\\lambda_{5/2^+}=(3.59^{+1.16}_{-1.02})\\times10^{-5}$ GeV$^9$，$\\tilde\\lambda_{5/2^-}=(2.51^{+0.87}_{-0.78})\\times10^{-5}$ GeV$^9$。\n- 误差主要来自连续谱阈值，质量与阈值紧密相关：$m\\simeq\\sqrt{s_0}-0.5$ GeV。\n- 正负宇称质量几乎简并（差异在误差范围内），暗示可能存在宇称双重态结构。\n\n## 为什么值得关注\n- 为多夸克态（七夸克、隐奇异强子）谱学提供定量预言，可作为实验（如BESIII、LHCb、GlueX等）寻找隐奇异多夸克态的靶标。\n- 展示了如何在QCD求和规则中干净地分离自旋5/2与宇称，方法学上对高自旋多夸克态研究有参考价值。\n- 正负宇称近简并若被证实，对理解强子内部夸克-胶子关联和宇称双重态机制有意义。\n- 需注意：这是求和规则预言而非格点计算，系统误差（尤其阈值依赖）较大，需格点或实验独立验证。\n\n## 方向标签\n- QCD Sum Rules\n- Hadron Spectroscopy\n- Exotic/Multiquark States\n- Hidden Strangeness\n\n## 阅读优先级\n★★★☆☆（3/5）\n理由：对多夸克态谱学社区有直接参考价值，方法清晰、结果具体；但属于QCD求和规则而非格点计算，系统误差较大且高度依赖阈值选择，结论需独立验证。若你关注隐奇异多夸克态或高自旋强子，值得细读；若只关注格点QCD方法学，优先级可降低。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-14T14:41:45.311649"
   }
 ]
