@@ -12521,5 +12521,230 @@
     "status": "unread",
     "notes": [],
     "created_at": "2026-12-14T14:41:45.311649"
+  },
+  {
+    "id": "2612.22961v1",
+    "title": "A composite worldsheet axion in holographic QCD",
+    "authors": [
+      "Edwan Préau"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.22961v1",
+    "published": "2026-12-14T18:59:43Z",
+    "abstract": "We study the worldsheet theory of the confining string in the Witten-Yang-Mills holographic model at large 't Hooft coupling $λ$, and identify its first massive excitations. Besides the two phonons, the fluctuations of the Green-Schwarz superstring at the tip of the cigar are massless Goldstone modes of the internal four-sphere, and massive bosons and fermions which all carry Kaluza-Klein charge. Massive excitations of the glue sector must therefore arise as bound states. A discrete symmetry of the static string forbids all vertices with an odd number of bosons, so that the interaction between two fermions near threshold is a contact term. We compute it from the type IIA Green-Schwarz action to fourth order in the fermions. It vanishes in all Kaluza--Klein charged channels, and is most attractive in the neutral pseudoscalar channel, which contains a narrow bound state with the quantum numbers of the worldsheet axion. Its decay into phonons is described by the coupling to the self-intersection density of the worldsheet.",
+    "summary": {
+      "raw": "## 一句话结论\n\n在 Witten-Yang-Mills 全息模型中，禁闭弦的世界面理论里，两个 KK 带电费米子通过接触相互作用在**中性赝标量通道**形成最吸引的窄束缚态，其量子数与世界面轴子一致——这为“世界面轴子”作为复合态提供了全息 QCD 中的具体实现机制。\n\n## 研究问题\n\n作者想解决的核心问题是：在全息 QCD（Witten-Yang-Mills 模型，大 't Hooft 耦合）中，禁闭弦的世界面理论的第一批有质量激发是什么？具体而言：\n\n1. 弦世界面上的 Green-Schwarz 超弦涨落在 cigar 尖端处，除两个无质量声子外，内部四球涨落是 Goldstone 模，而有质量玻色子和费米子都携带 KK 电荷。那么**胶子扇区的有质量激发（不带 KK 电荷）如何产生？** 答案必须是束缚态。\n2. 静态弦的离散对称性禁止所有奇数玻色子顶点，因此两个费米子在阈值附近的相互作用是接触项。作者要**从 IIA Green-Schwarz 作用量计算到费米子四阶**，确定该接触项在各通道的符号与强度。\n3. 是否存在一个窄束缚态，其量子数对应世界面轴子？其衰变到声子的机制是什么？\n\n## 方法\n\n- **模型**：Witten-Yang-Mills 全息模型（D4 膜构造的 cigar 几何），大 't Hooft 耦合 λ 下的禁闭弦世界面理论。\n- **理论工具**：IIA 型 Green-Schwarz 超弦作用量，在 cigar 尖端附近展开到费米子四阶，计算两费米子接触相互作用。\n- **对称性分析**：利用静态弦的离散对称性论证奇数玻色子顶点全部禁戒，从而将阈值附近的两费米子相互作用约化为接触项。\n- **通道分解**：将接触项投影到各 KK 电荷通道，比较吸引/排斥强度，寻找束缚态。\n- **衰变分析**：通过世界面自相交密度（self-intersection density）的耦合描述束缚态到声子的衰变。\n\n注：这是一篇**解析/全息**论文，不使用格点数值方法、Monte Carlo 或张量网络等数值技术。\n\n## 主要结果\n\n1. **有质量激发必须是束缚态**：世界面上所有有质量玻色子和费米子都带 KK 电荷，因此胶子扇区的无 KK 电荷有质量激发只能作为束缚态出现。\n2. **接触项在所有 KK 带电通道中为零**：从 GS 作用量四阶费米子计算得到的接触项，在所有 KK 带电通道中消失。\n3. **中性赝标量通道最吸引**：接触项在中性赝标量通道中最具吸引力，产生一个**窄束缚态**，其量子数正是世界面轴子。\n4. **衰变机制**：该束缚态到声子的衰变由世界面自相交密度的耦合描述，给出了世界面轴子与声子之间的有效相互作用结构。\n\n## 为什么值得关注\n\n- **对世界面轴子的理解**：世界面轴子此前多作为弦世界面上的基本场或有效场引入；本文表明在全息 QCD 中它可以作为**两个 KK 带电费米子的复合束缚态**出现，给出了微观起源。\n- **对禁闭弦谱的意义**：澄清了全息 QCD 中禁闭弦世界面有质量激发的组织方式（KK 电荷 + 束缚态），对理解 QCD 弦的激发谱有直接参考价值。\n- **对轴子物理与弦理论的联系**：世界面轴子与 QCD 轴子、弦论轴子有概念上的联系；复合态图像为轴子类粒子的弦论实现提供了新视角。\n- **方法上的可推广性**：从 GS 作用量四阶费米子计算接触项、结合离散对称性论证，是一套可推广到其他全息弦模型的分析框架。\n- 对格点/QCD 社区：虽然本文是解析工作，但它给出的禁闭弦激发谱预言（特别是世界面轴子束缚态的存在与衰变耦合）可作为格点 QCD 弦谱计算和有效弦理论建模的对照与检验目标。\n\n## 方向标签\n\n- Holographic QCD\n- Confining string / Worldsheet theory\n- Axion-like particles\n- String theory (Type IIA Green-Schwarz)\n- Effective field theory\n\n## 阅读优先级\n\n★★★★☆（4/5）\n\n理由：论文问题清晰、结果具体（接触项通道结构 + 窄束缚态 + 衰变耦合），对理解禁闭弦世界面谱和世界面轴子的复合起源有实质贡献，且分析框架可推广。扣一星是因为它是纯解析全息工作，不涉及格点数值方法，与格点 QCD 的直接技术关联较弱；对做格点弦谱或有效弦理论的读者价值更高，对纯格点数值研究者则偏理论参考。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-15T19:45:17.532833"
+  },
+  {
+    "id": "2612.22533v1",
+    "title": "One-loop leading-twist matching kernel for quasi and pseudo gluon GPDs for arbitrary Lorentz indices",
+    "authors": [
+      "Yao Ji",
+      "Jakob Schoenleber",
+      "Raza Sabbir Sufian",
+      "Sergey Syritsyn"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.22533v1",
+    "published": "2026-12-14T15:44:20Z",
+    "abstract": "We present a one-loop calculation of the perturbative matching kernels for off-forward gluon matrix elements with all Lorentz indices kept open, providing a crucial step toward first-principles determinations of gluon generalized parton distributions (GPDs) in lattice QCD. We compute the next-to-leading-order matching kernels connecting quasi and pseudo distributions to their leading-twist light-cone counterparts in both momentum and coordinate space. Our calculation extends previous off-forward results restricted to specific index combinations and forward calculations involving all indices, enabling the systematic construction of projections onto gluon GPDs with potentially reduced higher-twist contamination. In the forward limit, our results agree with the recent calculation of Monahan and Neumann and confirm a finite discrepancy with the coordinate-space matching kernels of Balitsky, Morris, and Radyushkin. We also recover the independent off-forward results of Yao, Ji, and Zhang for their specific gluon operator. Our results establish a general perturbative matching framework for lattice QCD calculations of gluon GPDs, advancing the study of the three-dimensional gluonic structure and mechanical properties of hadrons.",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇论文完成了一阶圈图水平上、保留全部洛伦兹指标的胶子准GPD与赝GPD到领头扭度光锥GPD的微扰匹配核计算，为格点QCD中系统提取胶子广义部分子分布（GPD）提供了通用的匹配框架。\n\n## 研究问题\n\n作者想解决的核心问题是：在格点QCD计算胶子GPD时，如何将格点上可计算的准分布（quasi-GPD）和赝分布（pseudo-GPD）矩阵元，通过微扰匹配核正确转换到领头扭度的光锥GPD。此前的工作存在两个局限：一是非前向（off-forward）结果只针对特定的洛伦兹指标组合，二是前向（forward）计算虽然保留了全部指标，但没有推广到非前向情形。作者希望给出一个对任意洛伦兹指标都适用的、完整的单圈匹配核，从而使得格点计算可以系统地构造投影，减少高扭度污染。\n\n## 方法\n\n这是一项纯微扰论计算工作，属于连续QCD中的单圈（NLO）匹配核推导，而非格点模拟本身。具体方法包括：\n\n- 在单圈水平计算胶子非前向矩阵元的微扰匹配核，保留所有洛伦兹指标不收缩；\n- 同时在动量空间和坐标空间给出匹配核；\n- 将结果与前向极限下Monahan–Neumann的计算进行对比验证；\n- 与Balitsky–Morris–Radyushkin的坐标空间匹配核进行比对，确认存在有限差异；\n- 在特定胶子算符情形下复现Yao–Ji–Zhang的独立非前向结果，作为交叉检验。\n\n## 主要结果\n\n1. 给出了对任意洛伦兹指标都适用的单圈准GPD和赝GPD匹配核，覆盖动量空间和坐标空间两种表示。\n2. 在前向极限下与Monahan–Neumann的结果一致，同时确认与Balitsky–Morris–Radyushkin坐标空间匹配核之间存在有限差异（finite discrepancy）。\n3. 在特定胶子算符下复现了Yao–Ji–Zhang的非前向结果，验证了计算的可靠性。\n4. 建立了一个通用的微扰匹配框架，使得格点QCD可以系统地构造胶子GPD的投影，并有可能降低高扭度污染。\n\n## 为什么值得关注\n\n胶子GPD是描述强子三维胶子结构和力学性质（如角动量、压力分布等）的关键量，但格点QCD直接计算光锥GPD存在困难，必须借助准分布/赝分布加微扰匹配的方案。此前非前向匹配核只对特定指标组合成立，限制了格点计算的灵活性和系统误差控制。这项工作把匹配核推广到任意洛伦兹指标，使得格点合作组可以更自由地选择算符、构造最优投影来压制高扭度效应，是朝第一性原理确定胶子GPD迈出的重要一步。同时，它对文献中坐标空间匹配核差异的确认也有助于澄清社区中的技术分歧。\n\n## 方向标签\n\n- Lattice QCD\n- QCD perturbation theory\n- Hadron structure (GPDs)\n- Matching kernels / quasi-distributions\n\n## 阅读优先级\n\n★★★★☆（4星）\n\n理由：对于从事格点QCD强子结构、特别是胶子GPD计算的研究者，这是一篇直接可用的技术性文献，匹配核是实际数据分析的必需输入。对于更广泛的理论物理读者，其价值主要集中在方法学层面（微扰匹配框架），不涉及新的非微扰物理或数值模拟结果，因此不是必读但对该子领域高度相关。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-15T19:45:21.771894"
+  },
+  {
+    "id": "2612.22400v1",
+    "title": "Lattice realization of the fermion-rotor model",
+    "authors": [
+      "Lento Nagano",
+      "Atsushi Ueda",
+      "Fumika Suzuki",
+      "Koji Terashi",
+      "Aaron Chou"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.22400v1",
+    "published": "2026-12-14T14:54:28Z",
+    "abstract": "The fermion-rotor model is a simple $(1+1)$-dimensional toy model for monopole-fermion scattering, which was introduced by Polchinski as a continuum theory. Here, we construct a lattice description of the fermion-rotor model. We first show that the interaction term between fermions and a rotor can be mapped to the free fermion Hamiltonian with the Andreev reflection boundary condition, which preserves the axial symmetry. Using the previous lattice realization of Andreev reflection, we obtain the lattice fermion-rotor Hamiltonian. Moreover, we find an exactly conserved charge in the lattice model, corresponding to the combined $U(1)$ symmetry in the continuum theory. Real-time tensor-network simulations show that an incoming fermion produces an outgoing wavepacket with different flavor charges for $N_f=2$, and with fractional flavor charges for $N_f=3$ and $4$. Furthermore, the rotor-dressed propagator supports the interpretation of these excitations as twisted-sector states.",
+    "summary": {
+      "raw": "## 一句话结论\n\n本文首次给出了 Polchinski 提出的 fermion-rotor 模型的格点实现，通过将费米子-转子相互作用映射为带 Andreev 反射边界条件的自由费米子哈密顿量，构造出保持轴向对称性的格点哈密顿量，并用实时张量网络模拟揭示了不同味数下的分数味荷激发与扭曲扇区态。\n\n## 研究问题\n\n作者想解决的核心问题是：Polchinski 作为连续理论引入的 fermion-rotor 模型（一个用于描述磁单极子-费米子散射的 (1+1) 维玩具模型）缺乏格点表述。具体而言：\n\n1. 如何在格点上实现费米子与转子之间的相互作用项，同时保持连续理论中的轴向对称性（axial symmetry）？\n2. 格点模型中是否存在与连续理论中组合 U(1) 对称性对应的严格守恒荷？\n3. 磁单极子-费米子散射的物理图像（如分数味荷、扭曲扇区态）能否在格点上被非微扰地重现？\n\n## 方法\n\n- **理论映射**：首先证明费米子与转子的相互作用项可以映射为带 Andreev 反射边界条件的自由费米子哈密顿量，该映射保持轴向对称性。\n- **格点构造**：利用此前已有的 Andreev 反射格点实现，构造出格点 fermion-rotor 哈密顿量。\n- **对称性分析**：在格点模型中找到一个严格守恒荷，对应连续理论中的组合 U(1) 对称性。\n- **数值方法**：采用实时张量网络（real-time tensor-network）模拟，研究入射费米子波包在散射后的出射行为。\n- **解析工具**：计算转子修饰的传播子（rotor-dressed propagator），用于解释激发态的扭曲扇区（twisted-sector）性质。\n\n## 主要结果\n\n1. **格点哈密顿量构造成功**：费米子-转子相互作用可精确映射为 Andreev 反射边界条件，从而利用已有格点技术实现完整的格点 fermion-rotor 哈密顿量。\n2. **严格守恒荷的存在**：格点模型中存在一个精确守恒的荷，对应连续理论中的组合 U(1) 对称性，保证了格点实现的正则性。\n3. **味荷的味数依赖性**：实时张量网络模拟显示，入射费米子产生出射波包时：\n   - 对于 $N_f = 2$，出射波包携带不同的味荷（different flavor charges）；\n   - 对于 $N_f = 3$ 和 $N_f = 4$，出射波包携带分数味荷（fractional flavor charges）。\n4. **扭曲扇区态的解释**：转子修饰的传播子支持将这些激发解释为扭曲扇区态，与连续理论中磁单极子诱导的分数电荷/味荷图像一致。\n\n## 为什么值得关注\n\n1. **为磁单极子-费米子散射提供可控格点平台**：fermion-rotor 模型是研究磁单极子催化费米子数不守恒（Callan-Rubakov 效应）的简化模型，格点实现使得非微扰研究成为可能。\n2. **分数味荷的非微扰验证**：在格点上直接观察到 $N_f = 3, 4$ 时的分数味荷激发，为连续理论中磁单极子诱导的分数电荷现象提供了格点证据。\n3. **张量网络实时动力学的应用示范**：展示了实时张量网络方法在 (1+1) 维散射问题中的有效性，为未来更高维或更复杂模型的量子模拟提供参考。\n4. **对称性保护的格点构造**：Andreev 反射边界条件的格点实现保持了轴向对称性，并存在严格守恒荷，这对格点场论中手征/轴向对称性的处理具有方法论意义。\n5. **与量子模拟的衔接**：该模型结构简单、对称性清晰，适合作为量子模拟器（如超导量子比特或冷原子系统）的基准模型。\n\n## 方向标签\n\n- Tensor network\n- Quantum simulation\n- BSM（磁单极子物理、分数电荷）\n- Lattice field theory（方法学）\n\n## 阅读优先级\n\n★★★★☆（4/5）\n\n**理由**：本文在格点方法学上有明确创新（Andreev 反射映射 + 严格守恒荷），数值结果（分数味荷）具有物理趣味，且与磁单极子物理和量子模拟均有交叉。扣一星的原因是模型为 (1+1) 维玩具模型，离实际 QCD 或 4D BSM 现象还有距离，且张量网络模拟的规模可能有限。对于关注格点对称性实现、张量网络实时动力学或磁单极子物理的研究者，值得优先阅读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-15T19:45:26.628314"
+  },
+  {
+    "id": "2612.21721v1",
+    "title": "Non-static mesonic screening masses in QCD at very high temperatures",
+    "authors": [
+      "Marco Cè",
+      "Leonardo Giusti",
+      "Michele Pepe",
+      "Pietro Rescigno"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.21721v1",
+    "published": "2026-12-14T08:11:33Z",
+    "abstract": "We determine mesonic screening masses in the non-static Matsubara sectors of QCD with $N_{\\mathrm{f}}=3$ massless quark flavors in the temperature range spanning from 1 GeV to 165 GeV. The calculations are carried out by Monte Carlo simulations of lattice QCD with $O(a)$-improved Wilson fermions by exploiting a recently proposed strategy to study QCD non-perturbatively at very high temperature. The mesonic correlation functions are computed using random sources, which are particularly efficient at finite temperature, enabling a highly precise determination of the screening correlators. Very large spatial extensions are considered in order to have negligible finite volume effects. For each temperature, we have simulated up to four values of the lattice spacing, in order to perform the continuum limit extrapolation with confidence. A comprehensive set of results is reported for the pseudoscalar and the vector channels in the first two non-static Matsubara sectors together with a significantly improved determination of static screening masses and their hyperfine splitting. Chiral symmetry restoration manifests itself through the degeneracy of the vector and axial-vector channels and of the scalar and pseudoscalar ones. A comparison with next-to-leading-order perturbative predictions shows that while the hierarchy of screening masses is qualitatively reproduced, significant deviations persist across the entire temperature range explored. These findings provide evidence that contributions beyond the perturbative ones are required to explain the dynamics of the quark-gluon plasma in the non-static sectors even at these very large temperatures. Our results also provide complementary, model-independent constraints on the real-time dynamics of the plasma.",
+    "summary": {
+      "raw": "## 一句话结论\n\n该论文通过高精度格点QCD模拟，首次系统性地确定了极高温度（1–165 GeV）下非静态Matsubara扇区中的介子屏蔽质量，发现即使在这一极端高温区域，微扰论仍无法定量描述夸克-胶子等离子体的非静态动力学，需要非微扰贡献。\n\n## 研究问题\n\n作者想解决的核心问题是：在极高温度（远高于QCD相变温度）下，QCD的非静态Matsubara扇区中的介子屏蔽质量能否被微扰论准确描述？具体而言：\n\n1. 此前格点QCD研究几乎只关注静态（零Matsubara频率）扇区的屏蔽质量，非静态扇区（第一、第二非零Matsubara频率）的屏蔽质量缺乏非微扰 determination。\n2. 微扰论在极高温度下是否真正适用——即高阶微扰修正是否足以描述非静态扇区的物理，还是存在本质性的非微扰效应？\n3. 如何将格点QCD计算推广到极高温度区域（传统方法在高温下面临\"维度约化\"问题，即时间方向物理尺度远小于空间方向，导致格点各向异性困难）。\n\n## 方法\n\n**格点设置：**\n- $N_{\\mathrm{f}}=3$ 无质量夸克味（massless quark flavors）\n- $O(a)$-改进Wilson费米子（$O(a)$-improved Wilson fermions）\n- 温度范围：1 GeV 到 165 GeV\n- 利用最近提出的策略在极高温度下进行非微扰QCD研究（即通过各向异性格点或固定物理体积下改变$N_\\tau$的方式实现高温）\n\n**数值技术：**\n- 蒙特卡洛模拟（Monte Carlo simulations）\n- 随机源（random sources）计算介子关联函数——在有限温度下特别高效，可实现屏蔽关联函数的高精度确定\n- 非常大的空间延展（large spatial extensions）以压制有限体积效应\n- 每个温度下模拟多达4个格点间距值，进行可靠的连续极限外推（continuum limit extrapolation）\n\n**计算的通道：**\n- 第一和第二非静态Matsubara扇区中的赝标量（pseudoscalar）和矢量（vector）通道\n- 同时显著改进了静态屏蔽质量及其超精细分裂（hyperfine splitting）的确定\n\n**对比分析：**\n- 与次领头阶（NLO）微扰论预测进行系统比较\n\n## 主要结果\n\n1. **非静态屏蔽质量的精确确定：** 首次给出了1–165 GeV温度范围内第一和第二非静态Matsubara扇区中赝标量和矢量通道的屏蔽质量，精度高且完成了连续极限外推。\n\n2. **手征对称性恢复的体现：** 通过矢量与轴矢量通道的简并、标量与赝标量通道的简并，清晰地展现了手征对称性恢复。\n\n3. **微扰论定性成功但定量失败：** NLO微扰论预测定性地再现了屏蔽质量的层级结构（hierarchy），但在整个温度范围内（直至165 GeV）持续存在显著偏差。\n\n4. **非微扰贡献的必要性：** 这些偏差提供了证据，表明即使在如此极高的温度下，非静态扇区的夸克-胶子等离子体动力学仍需要超出微扰论的贡献来解释。\n\n5. **对实时动力学的约束：** 结果还为等离子体的实时动力学提供了互补的、模型无关的约束。\n\n## 为什么值得关注\n\n1. **挑战微扰论适用性的传统认知：** 通常认为在$T \\gg T_c$时微扰QCD应当适用。该工作表明即使在165 GeV（约$10^4 T_c$量级），非静态扇区仍存在显著的非微扰效应，这对理解夸克-胶子等离子体的热化、输运性质等有深远影响。\n\n2. **填补格点QCD的关键空白：** 此前格点计算几乎集中于静态扇区（对应维度约化后的3维有效理论），非静态扇区的屏蔽质量长期缺乏非微扰数据。该工作系统性地填补了这一空白。\n\n3. **方法学贡献：** 展示了在极高温度下进行非微扰格点QCD计算的可行策略（随机源技术 + 大空间体积 + 多格点间距连续外推），为未来更高温度或更复杂通道的研究铺路。\n\n4. **对重离子碰撞物理的启示：** 屏蔽质量直接关联到等离子体中准粒子的热质量谱，对理解LHC/RHIC实验中夸克-胶子等离子体的电磁探针、喷注淬火等过程有参考价值。\n\n5. **模型无关的实时动力学约束：** 屏蔽质量作为空间关联长度的倒数，提供了对实时动力学（如输运系数）的互补约束，有助于检验有效模型和全息方法。\n\n## 方向标签\n\n- Lattice QCD\n- Finite temperature\n- QCD phase diagram / Quark-gluon plasma\n- Perturbative vs non-perturbative QCD\n\n## 阅读优先级\n\n★★★★☆（4星）\n\n**理由：** 这是一项高质量的格点QCD计算工作，方法严谨（多格点间距连续外推、大体积、随机源技术），物理结果重要（挑战微扰论在极高温度下的适用性）。对于研究有限温度QCD、夸克-胶子等离子体性质、以及格点方法在高温下的应用的研究者来说，这是必读文献。扣一星的原因是：该工作属于系统性数值计算而非概念性突破，且非静态扇区的物理观测量相对专门化，对更广泛理论物理社区的直接影响有限。但对于格点QCD和重离子物理方向的研究者，优先级应视为5星。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-15T19:45:32.877190"
+  },
+  {
+    "id": "2612.21530v1",
+    "title": "HAL QCD method as a quantum-classical hybrid algorithm for nuclear scattering",
+    "authors": [
+      "Arata Yamamoto"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.21530v1",
+    "published": "2026-12-14T05:45:08Z",
+    "abstract": "Scattering problems are important targets of quantum simulation in lattice quantum chromodynamics (QCD). Direct simulation requires deep quantum circuits to prepare incoming wave packets and follow their collision in real time. We formulate the HAL QCD method as a quantum-classical hybrid algorithm for scattering problems. The algorithm avoids such deep circuits by measuring static amplitudes on a quantum computer. A classical computer uses these amplitudes to calculate an effective interaction and scattering phase shifts. For a system encoded in $N$ qubits, we estimate that the algorithm requires $O(N)$ circuit executions with $O(N^2)$ gates per circuit.",
+    "summary": {
+      "raw": "## 一句话结论\n该论文提出将 HAL QCD 方法重构为量子-经典混合算法，通过量子计算机测量静态振幅、经典计算机计算有效相互作用和散射相移，从而避免实时散射模拟所需的深层量子电路，将资源需求降低到 $O(N)$ 次电路执行、每次 $O(N^2)$ 门。\n\n## 研究问题\n格点 QCD 中的散射问题（如核子-核子散射）是量子模拟的重要目标，但直接模拟需要在量子计算机上制备入射波包并实时追踪碰撞过程，这要求非常深的量子电路，在近期量子硬件上不可行。作者想解决的核心问题是：**如何以量子-经典混合的方式，用浅电路实现格点 QCD 散射问题的求解**。\n\n## 方法\n- **HAL QCD 方法（HAL QCD method）** ：一种从格点 QCD 的 NBS（Nambu-Bethe-Salpeter）波函数中提取有效相互作用势（energy-independent nonlocal potential）的方法，进而通过求解薛定谔方程得到散射相移。\n- **量子-经典混合算法**：量子计算机负责测量静态振幅（即 NBS 波函数或相关静态量），经典计算机利用这些振幅计算有效相互作用和散射相移。\n- **资源估计**：对 $N$ 量子比特编码的系统，算法需要 $O(N)$ 次电路执行，每次电路含 $O(N^2)$ 个门。\n- 关键思想是避免实时演化（real-time evolution）和波包制备，转而测量静态量，从而大幅降低电路深度。\n\n## 主要结果\n1. 将 HAL QCD 方法形式化为量子-经典混合算法，量子部分只需测量静态振幅，经典部分完成有效相互作用和相移的提取。\n2. 资源标度为 $O(N)$ 次电路执行、每次 $O(N^2)$ 门，相比直接实时模拟所需的深层电路有显著优势。\n3. 该算法避免了制备入射波包和实时追踪碰撞的深电路需求，使其更适合近期含噪声量子设备。\n\n## 为什么值得关注\n- **对量子模拟社区**：提供了一条绕过实时散射模拟深电路瓶颈的实用路径，将量子计算的任务限制在静态振幅测量上，降低了硬件要求。\n- **对格点 QCD 社区**：HAL QCD 方法是格点 QCD 中处理散射和核力的成熟框架，将其量子化扩展为混合算法，为未来量子计算在核物理中的应用提供了具体可行的方案。\n- **对理论物理整体**：展示了\"量子-经典混合\"范式在格点场论中的潜力——量子计算机不必承担全部演化任务，经典计算可以分担大量后处理，这对近期量子优势的探索具有方法论意义。\n\n## 方向标签\n- Lattice QCD\n- Quantum simulation\n- Nuclear scattering / HAL QCD\n- Quantum-classical hybrid algorithm\n\n## 阅读优先级\n★★★★☆（4 星）\n\n**理由**：论文提出了一个概念清晰、资源估计明确的混合算法框架，对格点 QCD 散射问题的量子模拟有实际指导意义。扣一星是因为摘要层面尚未展示具体数值验证或误差分析（如噪声鲁棒性、实际格点规模下的可行性），需要阅读全文确认其算法细节和实际性能。对于关注量子计算与格点场论交叉方向的研究者，值得优先阅读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-15T19:45:36.722535"
+  },
+  {
+    "id": "2612.21178v1",
+    "title": "$2+1$D SU$(2)$ Gauge Theory with Dynamical Matter via Intelligent Hardware-Efficient Quantum Computing",
+    "authors": [
+      "Paulo F. Bedaque",
+      "Juan Antonio Gil Fraile",
+      "Md Habib E Islam",
+      "Taku Izubuchi",
+      "Methun Kamruzzaman",
+      "Raza Sabbir Sufian",
+      "Kwangmin Yu"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.21178v1",
+    "published": "2026-12-13T21:30:27Z",
+    "abstract": "SU$(2)$ gauge theory in $2+1$D provides a minimal setting for confinement and string breaking with electric flux and magnetic plaquette dynamics. Using a physics-informed and AI-assisted workflow, we compute real-time flux-string dynamics with dynamical fermions on IBM's superconducting processors with remarkable precision. Gauge-invariant measurements track string evolution between static charges at opposite lattice corners, with simultaneous screening and vanishing flux on all links signaling string breaking. We benchmark against exact evolution in the full gauge-invariant sectors after electric flux truncation and examine higher flux cutoffs. Our workflow combines Krylov reduction with direct circuit synthesis, avoiding Trotterization errors, while circuit optimization reduces native \\gate{CZ} counts by $61$--$73\\%$ for the joint measurement on one and two plaquettes. This lays the groundwork for AI-assisted quantum computations of quantum chromodynamics, where rising classical costs motivate the pursuit of quantum advantage.",
+    "summary": {
+      "raw": "## 一句话结论\n\n该论文展示了一条结合物理信息神经网络辅助的量子线路合成与Krylov降维的工作流，在IBM超导量子处理器上以无Trotter误差的方式实现了$2+1$D SU(2)格点规范理论（含动力学费米子）的实时通量弦动力学模拟，并观测到弦断裂信号。\n\n## 研究问题\n\n作者想解决的核心问题是：如何在当前含噪声的中等规模量子（NISQ）硬件上，对含动力学物质的非阿贝尔格点规范理论进行实时动力学模拟，同时避免Trotterization误差并控制量子线路深度。具体而言，他们聚焦于$2+1$D SU(2)规范理论中静态电荷间的通量弦演化与弦断裂现象——这是禁闭物理的最小原型，也是通向QCD量子模拟的概念验证。\n\n## 方法\n\n- **模型**：$2+1$D SU(2)格点规范理论耦合动力学费米子，采用电通量截断（electric flux truncation）构造有限维规范不变希尔伯特空间扇区。\n- **量子模拟策略**：Krylov降维（Krylov reduction）结合直接线路合成（direct circuit synthesis），避免Trotterization带来的系统误差；在截断后的完整规范不变扇区中进行精确演化作为基准（benchmark），并检验更高通量截断的收敛性。\n- **硬件执行**：在IBM超导量子处理器上运行，利用AI辅助/物理信息驱动的工作流进行线路优化，将单 plaquette 和双 plaquette 联合测量的原生CZ门数减少61%–73%。\n- **测量**：规范不变观测量追踪对角静态电荷间弦的演化，同时监测所有链上的屏蔽与通量消失。\n\n## 主要结果\n\n1. 在IBM超导处理器上以“显著精度”实现了含动力学费米子的实时通量弦动力学模拟。\n2. 观测到弦断裂（string breaking）信号：静态电荷间通量弦演化过程中，所有链上的通量同时趋于消失，伴随屏蔽效应。\n3. 通过与截断后完整规范不变扇区的精确演化对比，验证了结果的可靠性，并考察了更高通量截断下的行为。\n4. 线路优化显著降低了硬件资源需求（CZ门数减少61%–73%），使联合测量在现有硬件上可行。\n\n## 为什么值得关注\n\n- **方法论意义**：Krylov降维+直接线路合成规避Trotter误差，为NISQ时代的格点规范理论量子模拟提供了一条系统误差可控的路径。\n- **物理意义**：弦断裂是禁闭与物质屏蔽的核心非微扰现象，在量子硬件上实时观测到该信号是向QCD量子模拟迈出的重要一步。\n- **AI辅助工作流**：展示了AI/物理信息驱动线路优化在降低硬件开销方面的实际效果，为未来更大规模量子模拟提供可扩展范式。\n- **社区价值**：经典计算成本上升的背景下，该工作为“量子优势”在格点QCD中的追求奠定了概念与技术基础。\n\n## 方向标签\n\n- Lattice QCD\n- Quantum simulation\n- Machine Learning\n- Confinement / String breaking\n\n## 阅读优先级\n\n★★★★☆（4星）\n\n理由：该工作处于格点规范理论量子模拟的前沿交叉点（AI辅助线路优化+无Trotter误差合成+含费米子动力学），方法学创新明确且结果有物理意义。扣一星是因为当前规模仍属概念验证（小格点、电通量截断），距离实际QCD模拟尚有距离，且摘要中“remarkable precision”需正文数据支撑。对量子模拟和禁闭物理方向的研究者高度相关，值得精读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-15T19:45:41.085647"
+  },
+  {
+    "id": "2612.20993v1",
+    "title": "The pion decay constant in the two-flavor Schwinger model from matrix product states",
+    "authors": [
+      "João Barata",
+      "Andreas Jüttner",
+      "Joseph Moscoso",
+      "Enrique Rico"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.20993v1",
+    "published": "2026-12-13T17:37:21Z",
+    "abstract": "We present a determination of the pion decay constant in the two-flavor Schwinger model using matrix product states. We compute the vacuum-to-pion axial-current matrix element directly, with a systematic uncertainty budget accounting for finite bond dimension, finite volume, lattice spacing, and the chiral extrapolation. We obtain the chiral-limit value $F_π=0.3991(41)$ with approximately 1% precision, consistent with the sine-Gordon prediction and the current algebra bound $F_π\\leq1/\\sqrt{2π}$. The pion mass and renormalized condensate also reproduce analytic predictions. By contrast, the Gell-Mann-Oakes-Renner ratio yields $F_{\\rm GMOR}=0.447(20)$. Spectral sum rules explain this difference through contributions from states other than the pion, which remain relevant in the chiral limit. Our results demonstrate controlled, percent-level Hamiltonian calculations of hadronic matrix elements and provide benchmarks for future quantum simulations.",
+    "summary": {
+      "raw": "## 一句话结论\n该论文用矩阵乘积态（MPS）在哈密顿量框架下直接计算了双味Schwinger模型中真空到π介子的轴矢流矩阵元，以约1%的精度确定了手征极限下的π介子衰变常数 $F_\\pi=0.3991(41)$，并揭示了GMOR比值给出的 $F_{\\rm GMOR}=0.447(20)$ 与真实 $F_\\pi$ 之间的差异来源于手征极限下仍不可忽略的非π介子态贡献。\n\n## 研究问题\n作者想解决的核心问题是：如何在哈密顿量格点框架下，以可控的系统误差（有限键维、有限体积、格点间距、手征外推）直接计算强子矩阵元——具体来说是π介子衰变常数 $F_\\pi$——并检验其是否与解析预言（sine-Gordon模型、流代数上界）一致。同时，作者想澄清一个长期存在的概念问题：为什么通过GMOR关系提取的 $F_{\\rm GMOR}$ 与直接计算的 $F_\\pi$ 不一致，以及这种差异的物理来源是什么。\n\n## 方法\n- **模型**：双味Schwinger模型（1+1维QED with $N_f=2$），是QCD的经典玩具模型，具有手征对称性自发破缺和π介子-like赝标量束缚态。\n- **格点框架**：哈密顿量格点场论（Hamiltonian lattice field theory），而非传统的欧几里得路径积分蒙特卡洛。\n- **数值技术**：矩阵乘积态（MPS）/张量网络方法，用于表示格点哈密顿量的基态和激发态；通过有限键维截断控制纠缠误差。\n- **计算策略**：直接计算真空到π介子的轴矢流矩阵元 $\\langle 0 | A_\\mu | \\pi \\rangle$，从中提取 $F_\\pi$。\n- **系统误差预算**：显式考虑并量化了四类系统误差——有限键维（finite bond dimension）、有限体积（finite volume）、格点间距（lattice spacing）和手征外推（chiral extrapolation）。\n- **辅助计算**：π介子质量、重整化凝聚子，以及GMOR比值 $F_{\\rm GMOR}$；并用谱求和规则（spectral sum rules）分析差异来源。\n\n## 主要结果\n1. **手征极限下 $F_\\pi = 0.3991(41)$**，精度约1%，与sine-Gordon解析预言一致，并满足流代数上界 $F_\\pi \\leq 1/\\sqrt{2\\pi}$。\n2. **π介子质量和重整化凝聚子**均再现了解析预言，验证了计算的自洽性。\n3. **GMOR比值给出 $F_{\\rm GMOR} = 0.447(20)$**，与直接计算的 $F_\\pi$ 存在显著差异（约12%）。\n4. **谱求和规则解释**：该差异源于除π介子之外的其他态对手征极限下轴矢流矩阵元的贡献——这些态在手征极限下并不消失，导致GMOR关系在该模型中不能简单地将 $F_{\\rm GMOR}$ 等同于 $F_\\pi$。\n5. 展示了哈密顿量框架下百分比精度强子矩阵元计算的可行性，为未来量子模拟提供了基准。\n\n## 为什么值得关注\n- **方法学意义**：这是张量网络/MPS方法在哈密顿量格点场论中计算强子矩阵元（而非仅能谱）的示范性工作，证明了该方法可以达到百分比级精度并给出完整的系统误差预算，为张量网络方法进入更复杂的强子物理计算铺路。\n- **对GMOR关系的警示**：结果明确表明GMOR关系提取的衰变常数可能被非π介子态污染，这对格点QCD中通过GMOR关系间接提取 $F_\\pi$ 的做法提出了警示——在1+1维模型中这一效应已不可忽略，在4维QCD中值得进一步审视。\n- **量子模拟基准**：Schwinger模型是量子模拟器（如离子阱、超导量子比特）上实现格点规范理论的旗舰目标，该论文提供的精确基准值（$F_\\pi$、π介子质量、凝聚子）可直接用于验证未来量子模拟结果。\n- **解析交叉检验**：与sine-Gordon预言和流代数上界的一致性为格点计算提供了独立的解析锚点，增强了结果的可信度。\n\n## 方向标签\n- Tensor network\n- Quantum simulation\n- Lattice gauge theory (Hamiltonian)\n- Hadronic matrix elements\n\n## 阅读优先级\n★★★★☆（4星）\n\n**理由**：该论文在方法学上具有较高价值——它是MPS方法计算强子矩阵元的标杆性工作，系统误差分析严谨，结果与解析预言交叉验证充分，且对GMOR关系的讨论具有概念上的启发性。对于从事张量网络格点计算、哈密顿量场论或量子模拟基准研究的读者，属于必读文献。扣一星的原因是模型为1+1维Schwinger模型，虽为QCD玩具模型但距离4维QCD仍有相当距离，且GMOR差异的谱求和规则分析在摘要中仅作定性描述，需要阅读正文确认其定量严谨性。对于专注4维格点QCD蒙特卡洛的读者，优先级可降至3星。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-15T19:45:47.006182"
+  },
+  {
+    "id": "2612.19469v1",
+    "title": "Unified Neural Ansatz for SU(2) Lattice Gauge Theory with Dynamical Fermions in 2+1 Dimensions",
+    "authors": [
+      "Thomas Spriggs",
+      "Simon Hands",
+      "Juan Carrasquilla",
+      "Eliska Greplova",
+      "Jannes Nys"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.19469v1",
+    "published": "2026-12-11T23:02:20Z",
+    "abstract": "Performing efficient numerical simulations of lattice gauge theories is a task fraught with challenges. The ability to simulate quarks and gluons, quantum spin liquids, and cuprate superconductors all call for controlled simulations of gauge theories with dynamical fermions, yet the path to real-time simulations in sign-problem-afflicted regimes is long and arduous. In this work we present a step forward in this direction: a unified neural network ansatz capable of representing the ground state of SU(2) lattice gauge theory with staggered fermions across the whole range of strong to weak coupling. By combining gauge-equivariant neural networks and a flexible family of fermionic variational states, we create an expressive ansatz for the wavefunction that respects the gauge freedom exactly, requires no truncation of the gauge fields, and can be used to efficiently compute observables on large lattices. Due to a principled construction, our ansatz agrees with exact solutions up to numerical precision, and thanks to favourable scaling, we present meson correlation functions on systems up to $28\\times 28$ lattice sites. With an eye on bringing these simulations closer to the physical systems they represent, we show that even with staggered fermions there is an additive renormalisation to the fermion mass, and that the mass term in this theory is not natively parity invariant. We also show the effect of dynamical fermions on the Yang-Mills coupling through vacuum polarisation by comparing the ground state energies with the pure-gauge case. Our ansatz, therefore, not only possesses favourable scaling and flexibility, but also makes steps towards extracting physical parameters in sign-problem-affected regimes.",
+    "summary": {
+      "raw": "## 一句话结论\n\n本文提出一个统一的规范等变神经网络变分拟设（neural ansatz），能够在从强耦合到弱耦合的整个范围内精确表示带交错费米子的 SU(2) 格点规范理论基态，并在高达 28×28 格点上计算介子关联函数，同时揭示了交错费米子质量加性重整化和质量项非宇称不变等物理效应。\n\n## 研究问题\n\n作者想解决的核心问题是：如何在符号问题严重的区域（如有限密度、实时演化）中，对带动力学费米子的格点规范理论进行受控的数值模拟。具体而言，现有方法难以同时做到：(1) 精确尊重规范对称性；(2) 不截断规范场；(3) 在强耦合到弱耦合的整个参数范围内统一适用；(4) 可扩展到大规模格点。作者以 2+1 维 SU(2) 格点规范理论加交错费米子为测试平台，目标是构建一个表达能力强、规范精确、可高效计算可观测量的基态波函数拟设。\n\n## 方法\n\n- **模型**：2+1 维 SU(2) 格点规范理论 + 交错费米子（staggered fermions），覆盖从强耦合到弱耦合的完整参数范围。\n- **核心方法**：将**规范等变神经网络**（gauge-equivariant neural networks）与**灵活的费米子变分态族**相结合，构造波函数的统一神经拟设。\n- **关键特性**：\n  - 规范自由度被**精确**尊重（by construction），无需近似；\n  - **不截断**规范场（no truncation of gauge fields）；\n  - 由于有原则性的构造，拟设与精确解在数值精度内一致；\n  - 具有良好的标度行为（favourable scaling），可高效计算大格点上的可观测量。\n- **数值技术**：变分蒙特卡洛类方法结合神经网络波函数求值；在最大 28×28 格点上计算介子关联函数；通过比较纯规范情形与含动力学费米子情形的基态能量来提取真空极化效应。\n\n## 主要结果\n\n1. **统一拟设的成功构建**：单一神经网络拟设可在整个强-弱耦合范围内表示 SU(2) + 交错费米子理论的基态，且与精确解在数值精度内吻合。\n2. **大规模计算能力**：得益于良好标度，作者在高达 **28×28 格点**上计算了介子关联函数。\n3. **费米子质量加性重整化**：即使使用交错费米子，也存在对费米子质量的**加性重整化**。\n4. **质量项非宇称不变**：该理论中的质量项**并非天然宇称不变**（not natively parity invariant），这是一个需要关注的物理细节。\n5. **真空极化效应**：通过对比纯规范与含动力学费米子的基态能量，展示了动力学费米子通过真空极化对 Yang-Mills 耦合的影响。\n\n## 为什么值得关注\n\n- **符号问题区域的突破**：带动力学费米子的格点规范理论在符号问题严重区域（有限密度、实时模拟）长期缺乏可靠方法，本文的神经拟设提供了一条有原则的路径。\n- **规范精确性**：规范等变性 by construction 保证了拟设不引入规范对称性破缺误差，这在变分方法中至关重要。\n- **无截断、可扩展**：不截断规范场且标度良好，使其有潜力应用于更大格点和更接近物理的系统。\n- **物理参数提取**：论文不仅展示方法能力，还开始提取物理参数（质量重整化、真空极化对耦合的影响），为从符号问题区域提取物理量迈出一步。\n- **跨领域相关性**：作者明确指出该方法对夸克-胶子模拟、量子自旋液体、铜氧化物超导体等强关联规范理论问题均有潜在意义。\n- **对交错费米子物理的警示**：关于质量加性重整化和宇称不变性的发现，对使用交错费米子的格点社区具有直接的实践参考价值。\n\n## 方向标签\n\n- Machine Learning\n- Lattice Gauge Theory\n- Sign Problem\n- Variational Methods\n- Quantum Simulation（潜在相关）\n\n## 阅读优先级\n\n★★★★☆（4/5）\n\n**理由**：本文在方法上有实质性创新（规范等变神经网络 + 费米子变分态的统一拟设），解决了带动力学费米子格点规范理论中一个公认的难点，且展示了大规模计算和物理参数提取的能力，对 lattice 社区和机器学习+场论交叉领域都有较高参考价值。扣一星的原因是：目前仅在 2+1 维 SU(2) 上验证，向 3+1 维 SU(3)（QCD）的推广仍面临挑战；且摘要中未明确讨论符号问题最严重的有限密度区域的实际表现。对于从事格点规范理论、符号问题或神经网络变分方法的研究者，属于**必读**级别。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-15T19:45:52.216121"
+  },
+  {
+    "id": "2612.19261v1",
+    "title": "Primitive Quantum Gates for Lattice Gauge Theories with Fermions",
+    "authors": [
+      "Luis Hidalgo",
+      "Edison M. Murairi",
+      "Henry Lamm",
+      "Erik J. Gustafson"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.19261v1",
+    "published": "2026-12-11T19:00:07Z",
+    "abstract": "Quantum simulations of lattice gauge theories require fermionic interactions. In this work, we enumerate a set of group- and digitization-agnostic primitive gates for simulating the gauge-invariant interactions included in common lattice gauge theory Hamiltonians for Wilson and staggered fermions. Using multiple discrete subgroup approximations as an example, we explicitly construct these gates for SU(2) and SU(3) and provide resource estimates for fault-tolerant quantum simulations. For a fiducial $3d$ simulation on a $10^3$ lattice with 50 Trotter steps and one fermion flavor, the necessary resources are between $7.6\\times10^{8}$ and $3.7\\times10^{10}$ T gates with staggered fermions and between $2.6\\times10^{9}$ and $8.7\\times10^{10}$ T gates with Wilson fermions, depending on the subgroup.",
+    "summary": {
+      "raw": "## 一句话结论\n这篇论文系统枚举了用于模拟含费米子格点规范理论中规范不变相互作用的“群无关、数字化无关”的原始量子门集合，并以SU(2)和SU(3)的离散子群近似为例，给出了容错量子模拟的资源估计。\n\n## 研究问题\n量子模拟格点规范理论需要处理费米子相互作用，但现有方案往往依赖于特定的规范群或特定的数字化方案（如Jordan-Wigner、Bravyi-Kitaev等）。作者想解决的核心问题是：能否构造一套不依赖于具体规范群和费米子数字化方式的通用原始量子门，用于模拟Wilson费米子和staggered费米子哈密顿量中的规范不变相互作用？并在此基础上量化容错量子模拟所需的资源开销。\n\n## 方法\n- **模型**：格点规范理论哈密顿量，包含Wilson费米子和staggered费米子两种费米子形式，规范群以SU(2)和SU(3)为例。\n- **离散化/数字化**：采用多个离散子群近似（discrete subgroup approximations）来近似连续规范群，并强调门构造对群选择和数字化方案具有无关性（group- and digitization-agnostic）。\n- **算法/技术**：枚举并显式构造模拟规范不变相互作用所需的原始量子门集合；对容错量子模拟进行T门资源估计。\n- **基准场景**：3维、\\(10^3\\)格点、50个Trotter步、单费米子味。\n\n## 主要结果\n- 构造了一套群无关、数字化无关的原始门集合，可覆盖Wilson和staggered费米子哈密顿量中的规范不变相互作用。\n- 对SU(2)和SU(3)的离散子群近似显式构造了这些门。\n- 资源估计：在基准3d \\(10^3\\)格点、50 Trotter步、单味费米子场景下：\n  - staggered费米子：约\\(7.6\\times10^{8}\\)至\\(3.7\\times10^{10}\\)个T门；\n  - Wilson费米子：约\\(2.6\\times10^{9}\\)至\\(8.7\\times10^{10}\\)个T门；\n  - 具体数值取决于所选离散子群。\n- Wilson费米子的资源开销系统性地高于staggered费米子（约3–4倍），反映了Wilson项带来的额外门复杂度。\n\n## 为什么值得关注\n- 为含费米子的格点规范理论量子模拟提供了**通用门级构造方案**，不绑定特定规范群或数字化方式，便于推广到其他群（如U(1)、SU(2)、SU(3)及更大群）。\n- 给出了**容错量子模拟的定量资源估计**，对评估近期/中期量子硬件能否承担格点QCD类模拟具有直接参考价值。\n- 明确了Wilson与staggered费米子在量子资源上的差异，为算法选择和哈密顿量设计提供依据。\n- 对lattice/QCD社区：将量子模拟从“概念验证”推进到“资源可评估”的工程化阶段，有助于规划未来容错量子计算在强相互作用物理中的应用路线。\n\n## 方向标签\n- Quantum simulation\n- Lattice QCD\n- Lattice gauge theory (fermions)\n\n## 阅读优先级\n★★★★☆（4星）\n\n理由：论文提供了含费米子格点规范理论量子模拟的通用门构造和具体资源估计，对量子模拟与格点QCD交叉领域的研究者有直接参考价值；资源数字对评估容错量子计算可行性很重要。扣一星是因为它侧重门枚举与资源计数，未涉及具体量子硬件实现或误差缓解细节，且离散子群近似带来的系统误差分析可能有限。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-15T19:45:56.390891"
+  },
+  {
+    "id": "2612.15954v2",
+    "title": "$P$-wave isobars in the infinite-volume unitary approach and their analytic continuation",
+    "authors": [
+      "Tao-Ran Hu"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.15954v2",
+    "published": "2026-12-10T01:04:51Z",
+    "abstract": "In the infinite-volume unitary approach to three-body scattering, a vector isobar samples a range of invariant masses as the spectator momentum varies. We show how the choice of mass in its longitudinal polarization vector affects both unitarity and analytic continuation. For a helicity-independent propagator with a pure $P$-wave self-energy, the decay vertices in the one-particle-exchange kernel must reproduce the same two-body discontinuity for all three helicities. If the polarization vector is defined with the nominal mass $M$, this condition fails for a moving pair of invariant mass $\\sqrtσ\\ne M$. For equal constituent masses, the longitudinal cut has the wrong normalization. For unequal masses, its leading threshold behavior can change from $k^3$ to $k$, where $k$ is the relative momentum in the pair rest frame. Using $\\sqrtσ$ in place of $M$ restores the required discontinuity but makes the polarization vector singular at $σ=0$. In the $πρ$ system, we show where a fixed spectator contour encounters this singularity during analytic continuation. We avoid it by varying the spectator-momentum cutoff with energy so that the integration ends at the two-body threshold. The complex $πρ$ branch point remains, and one-particle-exchange singularities may still require contour deformations. Changing the cutoff also requires a refit of the short-range interaction for quantitative applications.",
+    "summary": {
+      "raw": "## 一句话结论\n\n在无限体积幺正三体散射方法中，矢量同位旋子（isobar）的纵向极化矢量必须用随旁观者动量变化的对不变质量 $\\sqrt{\\sigma}$ 而非标称质量 $M$ 来定义，才能保证所有螺旋度下的两体不连续性一致；但这会在 $\\sigma=0$ 处引入奇点，需通过随能量变化的旁观者动量截断来规避，代价是短程相互作用需重新拟合。\n\n## 研究问题\n\n作者想解决无限体积幺正方法处理三体散射时的一个自洽性问题：矢量 isobar 在旁观者动量变化时采样一系列不变质量，其纵向极化矢量的质量参数选择（用标称质量 $M$ 还是实际对不变质量 $\\sqrt{\\sigma}$）如何影响幺正性和解析延拓？具体而言：\n\n1. 用固定 $M$ 定义极化矢量时，单粒子交换核中的衰变顶点能否对所有三个螺旋度重现相同的两体不连续性？\n2. 等质量与不等质量组分下，纵向割线的归一化和阈值行为分别受到什么影响？\n3. 若改用 $\\sqrt{\\sigma}$ 恢复不连续性，极化矢量在 $\\sigma=0$ 处的奇点如何在解析延拓中处理（以 $\\pi\\rho$ 系统为例）？\n\n## 方法\n\n- **理论框架**：无限体积幺正三体散射方法（unitary approach），结合单粒子交换（one-particle-exchange, OPE）核与 helicity-independent propagator。\n- **分析手段**：解析推导纵向极化矢量在不同质量定义下的两体不连续性条件；比较等质量与不等质量组分下纵向割线的归一化及阈值行为（$k^3$ vs $k$，$k$ 为对静止系相对动量）。\n- **解析延拓分析**：在 $\\pi\\rho$ 系统中追踪固定旁观者动量围道在延拓过程中遇到 $\\sigma=0$ 奇点的位置。\n- **规避方案**：令旁观者动量截断随能量变化，使积分终止于两体阈值。\n- 本文为理论解析工作，未涉及格点数值模拟或机器学习等计算技术。\n\n## 主要结果\n\n1. **固定 $M$ 定义极化矢量破坏不连续性**：当运动对的不变质量 $\\sqrt{\\sigma}\\neq M$ 时，衰变顶点无法对所有三个螺旋度重现相同的两体不连续性。\n2. **等质量组分**：纵向割线归一化错误。\n3. **不等质量组分**：纵向割线的领头阈值行为可从 $k^3$ 变为 $k$，即阈值行为被定性改变。\n4. **改用 $\\sqrt{\\sigma}$**：恢复所需的不连续性，但极化矢量在 $\\sigma=0$ 处奇异。\n5. **$\\pi\\rho$ 系统中的奇点遭遇**：固定旁观者围道在解析延拓时会遇到该 $\\sigma=0$ 奇点。\n6. **规避策略**：随能量变化调整旁观者动量截断，使积分止于两体阈值，从而避开奇点；但复 $\\pi\\rho$ 分支点仍然存在，OPE 奇点可能仍需围道变形。\n7. **代价**：改变截断要求对短程相互作用重新拟合，影响定量应用。\n\n## 为什么值得关注\n\n- 三体散射的无限体积幺正方法是提取三体共振态（如 $a_1(1260)$、$\\pi\\rho$ 体系）性质的关键理论工具，与格点 QCD 有限体积三体谱学直接相关。\n- 极化矢量质量定义的微妙之处直接影响幺正性和解析延拓的正确性，是此前文献中容易被忽视的自洽性问题；错误选择会导致阈值行为定性错误（$k^3\\to k$），进而影响共振参数提取。\n- 对 $\\pi\\rho$ 等实际物理体系，明确了奇点位置和规避方案，为三体振幅的数值实现提供了可操作指导。\n- 指出的截断依赖与短程相互作用重拟合问题，对格点 QCD 三体有限体积分析的系统误差评估有直接参考价值。\n\n## 方向标签\n\n- Lattice QCD\n- Hadron spectroscopy\n- Three-body scattering\n- Analytic continuation\n\n## 阅读优先级\n\n★★★★☆（4 星）\n\n理由：对从事三体散射、格点 QCD 有限体积谱学及强子共振态研究的读者高度相关，涉及方法自洽性的核心细节，具有直接的技术指导意义；但属于专门的理论方法论文，对更广泛的理论物理社区（如 BSM、量子模拟）相关性有限，且不涉及格点数值计算本身，故不给满分。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-15T19:46:01.183740"
+  },
+  {
+    "id": "2612.12776v2",
+    "title": "Gauge dependence of caloron boundary terms and local reconstruction of constituent parameters",
+    "authors": [
+      "Zhen Cheng",
+      "Guang-zhen Ren"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.12776v2",
+    "published": "2026-12-08T09:09:38Z",
+    "abstract": "We study the gauge dependence of caloron topological charge boundary terms and the local reconstruction of constituent parameters from regional observables that are invariant under gauge transformations. For globally smooth, strictly periodic $\\SU(r)$ boundary potentials and gauge transformations ($r\\ge2$), the spatial boundary term is integer valued in every boundary gauge if and only if the radial chromomagnetic flux density vanishes pointwise. If the flux density is not identically zero, transformations in this class that extend smoothly and periodically into the ball give this term any real value while preserving the enclosed charge. Using the exact $\\SU(3)$ KvBLL solution and its fermion Green function, we derive expansions at finite separation for regional topological charges, probabilities for the zero mode, and first spatial moments of its density. For widely separated constituents and a known center, regional probabilities including corrections of fourth order locally determine the two neighbor distances and their included angle under the stated rank conditions. First spatial moments supply directional information and, together with probabilities, permit a joint local fit of the center, neighbor positions and thermal holonomy. Numerical tests assess truncation errors and center uncertainty. At observation radii fixed at the core scale, increasing separation improves the local approximation but weakens signals from neighboring constituents. Geometric reconstruction therefore becomes more sensitive to noise.",
+    "summary": {
+      "raw": "## 一句话结论\n本文证明caloron拓扑荷的边界项在边界规范变换下一般不是规范不变的（除非径向色磁通密度处处为零），并给出从规范不变的区域观测量局部重建KvBLL caloron组分参数（距离、夹角、中心、热holonomy）的解析展开与数值可行性分析。\n\n## 研究问题\n作者想解决两个相互关联的问题：\n1. **规范依赖性**：caloron拓扑荷的空间边界项在边界规范变换下如何变化？在什么条件下它才是良定义的整数？这关系到拓扑荷能否从区域观测量中稳健地提取。\n2. **局部重建**：能否仅用规范不变的区域观测量（区域拓扑荷、零模概率、零模密度的空间一阶矩），在不知道全局caloron结构的情况下，局部地重建出组分（constituent）的参数——即两个近邻组分的距离、夹角、中心位置和热holonomy？\n\n## 方法\n- **解析部分**：对全局光滑、严格周期的SU(r)（r≥2）边界势和规范变换，分析空间边界项在边界规范变换下的变换性质；利用精确的SU(3) KvBLL（Kraan–van Baal–Lee–Lu）caloron解及其费米子Green函数，在有限分离下推导区域拓扑荷、零模概率和零模密度一阶空间矩的展开式。\n- **重建算法**：对远分离组分和已知中心，用含四阶修正的区域概率局部确定两个近邻距离及其夹角（在所述秩条件下）；用一阶空间矩提供方向信息，并与概率联合做局部拟合，同时拟合中心、近邻位置和热holonomy。\n- **数值检验**：通过数值测试评估截断误差和中心不确定度；考察观测半径固定在core尺度时，增大分离对局部近似精度与信号强度（噪声敏感性）的权衡。\n- 本文主要是解析/半解析工作，未涉及格点蒙特卡洛模拟或机器学习方法。\n\n## 主要结果\n1. **边界项的规范依赖性**：对全局光滑严格周期的SU(r)边界势，空间边界项在**每一个**边界规范下都取整数值，当且仅当径向色磁通密度逐点为零。若通量密度不恒为零，则那些能光滑周期延拓进球内的规范变换可以给该边界项赋予**任意实数值**，同时保持所包围的电荷不变——即边界项本身不是规范不变量。\n2. **有限分离展开**：基于精确SU(3) KvBLL解和费米子Green函数，给出了区域拓扑荷、零模概率、零模密度一阶矩的有限分离展开（含四阶修正）。\n3. **局部重建可行性**：在远分离和已知中心条件下，含四阶修正的区域概率可局部确定两个近邻距离和夹角；一阶矩补充方向信息，与概率联合可同时拟合中心、近邻位置和热holonomy。\n4. **精度与噪声的权衡**：观测半径固定在core尺度时，增大组分分离会改善局部近似，但会削弱来自近邻组分的信号，使几何重建对噪声更敏感。\n\n## 为什么值得关注\n- 对**拓扑荷的定义与测量**有直接影响：在格点/QCD中常通过边界项或区域积分提取拓扑荷，本文表明边界项在一般边界规范下可任意取值，提示必须谨慎选择规范或改用规范不变的区域观测量，否则拓扑荷的提取可能不可靠。\n- 对**caloron/瞬子液体模型**和**有限温度QCD**中组分结构的局部分析提供工具：从规范不变的局域观测量重建组分几何与holonomy，可用于分析格点构型中的caloron-like结构，而不依赖全局拟合。\n- 对**零模与手征物理**（如零模密度分布、拓扑荷与费米子零模的关系）提供解析基准，可用于检验格点上的零模测量方案。\n- 明确了重建方法在噪声下的局限性，对实际格点数据分析的策略（观测半径选择、分离尺度）有指导意义。\n\n## 方向标签\n- Lattice QCD\n- Finite temperature\n- Topological charge / instantons (calorons)\n- Chiral fermions / zero modes\n- Analytical field theory\n\n## 阅读优先级\n★★★★☆（4星）\n理由：对拓扑荷边界项规范依赖性的定理是概念上重要且可能被广泛引用的结果，直接关系到格点上拓扑荷的稳健定义；局部重建部分是较专门的技术贡献，对做caloron/瞬子液体和零模分析的读者价值高，但对一般格点QCD读者相关性中等。整体解析严谨、结论清晰，值得精读前两节的核心定理，重建部分可按需选读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-15T19:46:06.665731"
   }
 ]
