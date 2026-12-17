@@ -12746,5 +12746,315 @@
     "status": "unread",
     "notes": [],
     "created_at": "2026-12-15T19:46:06.665731"
+  },
+  {
+    "id": "2612.27188v1",
+    "title": "The QCD Phase Diagram: chiral crossover and deconfinement",
+    "authors": [
+      "Frithjof Karsch",
+      "Michał Marczenko",
+      "Krzysztof Redlich",
+      "Christian Schmidt"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.27188v1",
+    "published": "2026-12-16T18:51:03Z",
+    "abstract": "The phase diagram of quantum chromodynamics (QCD) encodes how strong-interaction matter behaves across extremes of temperature and baryon chemical potential. Properties of this matter, consisting of hadrons at low temperature/density and quarks and gluons at high temperature/densities, are deduced from lattice QCD calculations, functional renormalization group, and various phenomenological approaches, and they are studied experimentally in heavy-ion collisions. This ongoing vivid research program probes the QCD phase diagram and provides insight into properties of the different phases of strong-interaction matter. In this review, we discuss our current understanding of the influence of chiral symmetry breaking and confinement on the pseudo-critical (crossover) transition at vanishing and small net-baryon number densities, and discuss chiral symmetry restoration in the vicinity of the liquid gas phase transition at low temperature. We discuss evidence for chiral symmetry restoration and deconfinement in the high temperature/density phase of QCD.",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇综述系统梳理了当前对QCD相图中**手征对称性破缺/恢复与禁闭/去禁闭之间关系**的理解，重点论证在零和小的净重子数密度下，手征交叉转变与禁闭转变在温度上高度重合，而在低温高密度区域手征对称性恢复与液气相变附近的物理紧密关联。\n\n## 研究问题\n\n作者想回答的核心问题是：**QCD相图中的伪临界（crossover）转变究竟由什么物理机制驱动？手征对称性破缺与禁闭是否是同一个转变的两个侧面，还是可以分离的现象？** 具体包括：\n\n1. 在零和小的净重子数密度下，手征交叉转变与禁闭转变的温度标度是否一致？两者之间的因果关系或关联是什么？\n2. 在低温、有限密度区域（靠近液气相变），手征对称性是否恢复？其机制与高温区有何不同？\n3. 高温/高密度QCD相中，手征对称性恢复与去禁闭的证据分别是什么？两者是否同步发生？\n\n## 方法\n\n这是一篇**综述性论文**，本身不报告新的格点计算，而是综合以下方法获得的结果：\n\n- **格点QCD**：包括有限温度格点模拟（手征凝聚、Polyakov loop、手征磁化率、禁闭相关观测量）、改进的staggered/Wilson费米子方案、以及有限密度下的格点方法（如Taylor展开、解析延拓、复数化学势等，具体取决于所引文献）。\n- **泛函重整化群（FRG）**：用于处理有限密度区域格点QCD符号问题难以直接覆盖的参数空间。\n- **唯象模型与有效理论**：如PNJL/PQM模型、手征有效理论等，用于连接格点结果与实验可观测量的解释。\n- **重离子碰撞实验**：作为对相图不同区域的实验探测手段，与理论/格点结果对照。\n\n论文的论证方式是对比不同方法在不同密度区域给出的一致性证据，而非单一数值实验。\n\n## 主要结果\n\n1. **零/小净重子密度下的交叉转变**：格点QCD表明手征交叉转变与禁闭转变（以Polyakov loop及其磁化率表征）发生在**几乎相同的温度区间**（约155–160 MeV的伪临界温度），两者在定量上高度重合，支持“手征与禁闭转变在crossover区域紧密交织”的图像。\n2. **手征对称性恢复与禁闭的关系并非简单等同**：综述讨论了二者在概念上和在不同密度区域中可能分离的证据，指出在crossover区域它们同步但机制上仍需区分。\n3. **低温有限密度区域**：在靠近液气相变（核物质液气相变）的低温区域，讨论了手征对称性恢复的证据及其与核物质相变的关联，表明该区域的手征物理与高温区由不同机制主导。\n4. **高温/高密度相中的手征恢复与去禁闭证据**：综合格点、FRG和唯象模型结果，给出在高温度/密度QCD相中两者均已发生的证据，并讨论其各自的观测量表征。\n\n## 为什么值得关注\n\n- **概念层面**：手征对称性与禁闭是QCD的两个基本非微扰现象，它们是否由同一机制驱动是强相互作用理论的核心问题之一。这篇综述对“crossover区域两者重合但概念上需区分”的现状做了清晰梳理，有助于理论社区厘清相图的语言和判据。\n- **格点社区**：明确了格点QCD在零/小密度区域的可靠结论（交叉转变温度、观测量重合），同时指出有限密度区域格点方法受限、需依赖FRG和模型，这对规划未来格点算法（如符号问题处理）有指导意义。\n- **实验关联**：为重离子碰撞实验（如RHIC、LHC、FAIR、NICA）探测相图不同区域提供理论框架，特别是低温高密度区域与液气相变的关联对重离子实验和天体物理（中子星）都有意义。\n- **综述价值**：在QCD相图研究文献量大且分散的背景下，提供了一份聚焦“手征vs禁闭”这一具体轴线的整合性讨论。\n\n## 方向标签\n\n- Lattice QCD\n- Finite temperature\n- QCD phase diagram\n- Chiral symmetry\n- Confinement/deconfinement\n- Functional renormalization group\n\n## 阅读优先级\n\n★★★★☆（4/5）\n\n**理由**：作为综述，它不提供新的格点数据或算法，因此对追求具体数值结果或方法细节的读者优先级略低于原始研究论文。但它聚焦于“手征交叉与禁闭转变的关系”这一核心概念问题，整合了格点、FRG、模型和实验的多方证据，对进入QCD相图领域的研究者（尤其是需要厘清crossover区域物理图像的人）是高效的概念性入口。若你的工作直接涉及有限密度格点方法或相变判据的选取，这篇综述的参考价值接近5星；若只关心具体格点计算结果，可降至3星。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-17T06:22:41.805329"
+  },
+  {
+    "id": "2612.27000v1",
+    "title": "Towards an understanding of the standard model: a geometrically-natural discretization of Pati-Salam",
+    "authors": [
+      "Latham Boyle",
+      "Vatsalya Vaibhav"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.27000v1",
+    "published": "2026-12-16T17:21:23Z",
+    "abstract": "Building on work by Catterall and collaborators, we present a new argument: (i) that reduced Kahler-Dirac spinors (spinors with a dual interpretation as differential forms) are uniquely suited for describing massless chiral fermions in a physically correct and geometrically natural way; (ii) that the minimal consistent set of such fermions has the same degrees of freedom as a single standard model generation (including right-handed neutrinos); and (iii) that, strikingly, this minimal set inherently transforms like a single generation of fermions under the Pati-Salam gauge group (including the local Lorentz group): $G_{PS}=Spin(4)\\times SU(4)\\times SU(2)_R\\times SU(2)_L$. We then propose a new, geometrically-natural discretization scheme for this theory which, in contrast to previous schemes, formally exactly preserves the gauge symmetry $G_{PS}$, which acts locally on-site. Although the chiral part of the gauge group turns out to decouple in this discretization scheme (in keeping with the Nielsen-Ninomiya theorem), the scheme is interesting because it provides a novel geometric picture for how spinors and spacetime fit together, and suggests further clues toward a non-perturbative, geometrical understanding of the standard model and its origin.",
+    "summary": {
+      "raw": "## 一句话结论\n本文提出一种基于约化Kähler-Dirac旋子的几何自然离散化方案，论证最小一致的手征费米子集合恰好对应标准模型单代费米子（含右手中微子）并在Pati-Salam规范群下整体变换，虽因Nielsen-Ninomiya定理手征规范部分退耦，但为自旋子与时空的几何统一提供了新图像。\n\n## 研究问题\n作者想解决的核心问题是：如何在格点上以物理正确且几何自然的方式描述无质量手征费米子，并理解标准模型费米子内容（特别是Pati-Salam规范结构）是否可以从几何原理中自然涌现。具体而言，他们追问：(1) 约化Kähler-Dirac旋子是否 uniquely suited 用于手征费米子的几何描述；(2) 最小一致集合的自由度是否恰好等于标准模型单代；(3) 该集合是否内在地按Pati-Salam群变换；(4) 能否构造一个形式上精确保持该规范对称性的格点离散化方案。\n\n## 方法\n本文主要是理论构造与论证，而非数值模拟。方法要点：\n- **约化Kähler-Dirac旋子框架**：将旋子同时解释为微分形式，利用Catterall等人的前期工作，构建手征费米子的几何描述。\n- **群论/表示论分析**：论证最小一致旋子集合的自由度计数与Pati-Salam群 $G_{PS}=Spin(4)\\times SU(4)\\times SU(2)_R\\times SU(2)_L$ 的表示结构匹配。\n- **格点离散化方案构造**：提出一种新的几何自然离散化，规范对称性在格点上局域作用（on-site），形式上精确保持 $G_{PS}$。\n- **Nielsen-Ninomiya定理分析**：讨论手征规范部分在该方案中退耦的必然性。\n- 无具体数值算法或蒙特卡洛模拟。\n\n## 主要结果\n1. **约化Kähler-Dirac旋子适合描述无质量手征费米子**，提供物理正确且几何自然的框架。\n2. **最小一致旋子集合的自由度恰好等于标准模型单代费米子**（包括右手中微子）。\n3. **该最小集合内在地按Pati-Salam规范群变换**（含局域洛伦兹群），即标准模型单代费米子内容与Pati-Salam结构可从几何原理自然涌现。\n4. **提出新的几何自然离散化方案**，形式上精确保持 $G_{PS}$ 规范对称性，规范作用为on-site局域。\n5. **手征规范部分退耦**，与Nielsen-Ninomiya定理一致——这是该方案的局限，但作者强调其几何图像价值。\n\n## 为什么值得关注\n- **对格点手征费米子问题提供新视角**：Nielsen-Ninomiya定理长期制约格点上手征规范理论，本文虽未绕过定理，但通过Kähler-Dirac旋子的几何解释，为理解\"为什么手征规范部分必须退耦\"提供了几何直觉。\n- **标准模型起源的几何理解**：将Pati-Salam群与单代费米子内容同Kähler-Dirac旋子的几何结构联系起来，暗示标准模型费米子内容可能源于时空/微分形式的几何必然性，这对BSM和统一理论社区有概念性启发。\n- **为后续非微扰构造铺路**：作者明确表示该方案\"provides a novel geometric picture\"并\"suggests further clues toward a non-perturbative, geometrical understanding\"，可能启发新的格点手征规范理论构造（如domain wall/overlap方案的几何替代）。\n- **Pati-Salam格点化的新尝试**：Pati-Salam作为标准模型扩展，其格点化研究相对较少，本文提供了群论与几何结合的新路径。\n\n## 方向标签\n- Lattice QCD（手征费米子方法学）\n- BSM（Pati-Salam、标准模型起源）\n- 理论构造（非数值）\n\n## 阅读优先级\n★★★☆☆（3/5）\n\n**理由**：本文是概念性/理论构造论文，不涉及数值结果或可直接用于模拟的算法，对做具体格点QCD数值计算的研究者直接实用性有限。但对关注手征费米子格点方法学、标准模型几何起源、Pati-Salam统一理论的研究者有较高概念价值。作者自述手征规范部分退耦，意味着该方案尚不能直接用于非微扰手征规范理论计算，属于\"方向性/启发性\"工作。建议对手征费米子格点问题和BSM几何起源感兴趣的读者阅读，纯数值QCD研究者可略读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-17T06:22:50.882199"
+  },
+  {
+    "id": "2612.26406v1",
+    "title": "Porting openQCD to GPU architectures",
+    "authors": [
+      "Antonio Rago",
+      "Stefan Schaefer"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.26406v1",
+    "published": "2026-12-16T11:39:11Z",
+    "abstract": "The openQCD code is widely used for simulating quantum chromodynamics on a latticeusing improved Wilson fermions. We describe a GPU code which replicates its solver functionality, with a focus on the design choices involved in the port, including a structure-of-arrays memory layout and a centralized CUDA-aware MPI communication layer. The GPU implementation is validated against the CPU reference through direct field-level comparison of the kernels and solver components, organized in a layered suite of check programs that runs in continuous integration. Its performance is assessed on current GPU systems: on the JUPITER Booster, the deflated SAP-GCR solver solves the Dirac equation on a $192\\times 64^3$ lattice in 8.66~s on 8 GH200 GPUs, with a strong-scaling efficiency of 81.9% at 16 GPUs, and the principal solver kernels sustain substantial fractions of the available memory bandwidth. At the current stage, the port is limited to the solvers of the Dirac equation; porting the gauge and fermion forces required for the generation of gauge fields is left as the next step.",
+    "summary": {
+      "raw": "## 一句话结论\n该论文将广泛使用的 openQCD 代码的 Dirac 方程求解器功能移植到 GPU 架构，通过结构数组内存布局和 CUDA-aware MPI 通信层实现了高性能求解，在 GH200 系统上达到 8.66 秒求解 $192\\times 64^3$ 格点的成绩，强扩展效率在 16 GPU 时达 81.9%。\n\n## 研究问题\nopenQCD 是格点 QCD 社区广泛使用的 CPU 代码，但随着 GPU 成为主流高性能计算平台，缺乏 GPU 版本限制了其在新一代超级计算机上的使用。作者想解决的核心问题是：如何将 openQCD 的求解器功能高效、正确地移植到 GPU 架构上，同时保持与 CPU 参考实现的一致性，并在当前 GPU 系统上获得良好性能。\n\n## 方法\n- **格点方法**：改进 Wilson 费米子的格点 QCD 模拟，聚焦于 Dirac 方程求解器部分。\n- **移植设计**：采用结构数组（SoA）内存布局以优化 GPU 访存；建立集中式 CUDA-aware MPI 通信层处理多 GPU 间的 halo 交换。\n- **算法**：实现了 deflated SAP-GCR（奇异值分解预处理 +  Schwarz 交替过程 + 广义共轭残差）求解器。\n- **验证策略**：通过分层检查程序套件，在 kernel 和求解器组件层面与 CPU 参考实现进行逐场直接比较，并集成到持续集成（CI）流程中。\n- **性能评估**：在当前 GPU 系统（包括 JUPITER Booster）上进行强扩展性测试和内存带宽利用率分析。\n\n## 主要结果\n- 在 JUPITER Booster 上，deflated SAP-GCR 求解器在 $192\\times 64^3$ 格点上用 8 块 GH200 GPU 求解 Dirac 方程耗时 8.66 秒。\n- 强扩展效率在 16 GPU 时达到 81.9%。\n- 主要求解器 kernel 维持了可用内存带宽的相当大比例。\n- 分层验证套件成功保证了 GPU 实现与 CPU 参考的场级一致性。\n- 当前移植仅限于 Dirac 方程求解器；规范场和费米子力的移植（用于规范场生成）留待下一步。\n\n## 为什么值得关注\nopenQCD 是格点 QCD 社区最常用的代码之一，其 GPU 移植直接关系到社区能否在 exascale 级 GPU 超级计算机（如 JUPITER）上高效运行大规模 QCD 模拟。该工作不仅提供了可用的 GPU 求解器实现，还展示了 SoA 布局、CUDA-aware MPI 分层通信和 CI 驱动的场级验证等工程实践，对后续完整移植（包括规范场生成）具有直接参考价值。81.9% 的强扩展效率和良好的带宽利用率表明该设计在当前 GPU 架构上具有竞争力。\n\n## 方向标签\n- Lattice QCD\n- 高性能计算（GPU 加速）\n- 数值算法（Dirac 求解器）\n\n## 阅读优先级\n★★★★☆（4 星）\n\n理由：对于从事格点 QCD 数值模拟、尤其是关注 GPU 移植和高性能求解器实现的研究者，这篇论文提供了直接的工程参考和性能基准。它不是理论物理的新发现，而是关键基础设施的进展，对社区有实际使用价值。扣一星是因为当前仅覆盖求解器部分，规范场生成尚未移植，完整评估需等待后续工作。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-17T06:22:55.016425"
+  },
+  {
+    "id": "2612.25859v1",
+    "title": "Continuum and chiral extrapolations in the lattice calculation of the inclusive $D_s$-meson semileptonic decays",
+    "authors": [
+      "Ryan Kellermann",
+      "Alessandro Barone",
+      "Ahmed Elgaziari",
+      "Shoji Hashimoto",
+      "Zhi Hu",
+      "Takashi Kaneko",
+      "Andreas Jüttner"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.25859v1",
+    "published": "2026-12-16T04:14:00Z",
+    "abstract": "We report on the progress in the calculation of the inclusive semileptonic decay of the $D_s$ meson on the lattice. The $D_s \\rightarrow X_s\\ell\\barν_\\ell$ process is simulated with Möbius domain-wall charm and strange quarks, whose masses are approximately tuned to their physical values, and we cover the whole kinematical region. The focus of this work is to present our strategy for extrapolating our results towards the physical pion mass and continuum limit, respectively, and present a determination of the total inclusive decay rate with all systematics accounted for. Moreover, we briefly review how important systematics, especially those associated with our choice of approximation of the energy integral, are estimated.",
+    "summary": {
+      "raw": "## 一句话结论\n该工作报道了在格点上用 Möbius domain-wall 粲/奇异夸克计算 $D_s \\to X_s \\ell \\bar\\nu_\\ell$ 全包容半轻衰变的研究进展，重点给出向物理π介子质量与连续极限外推的策略，并在系统误差可控的前提下确定了总包容衰变率。\n\n## 研究问题\n作者想解决的核心问题是：如何在格点 QCD 中可靠地计算 $D_s$ 介子全包容半轻衰变 $D_s \\to X_s \\ell \\bar\\nu_\\ell$ 的总衰变率，特别是如何把有限格距、非物理π介子质量（以及粲/奇异夸克质量调节）等系统效应外推到物理点和连续极限，同时估计能量积分近似等关键系统误差。全包容衰变涉及对整个运动学区域的积分，格点上需要处理末态强子谱的复杂性，因此外推与系统误差控制是主要挑战。\n\n## 方法\n- **格点费米子**：采用 Möbius domain-wall 粲夸克和奇异夸克，质量近似调节到物理值；domain-wall 费米子有利于保持手征对称性，对粲夸克计算尤为重要。\n- **运动学覆盖**：模拟覆盖整个 $D_s \\to X_s \\ell \\bar\\nu_\\ell$ 的运动学区域，而非仅限端点或部分区域。\n- **外推策略**：分别向物理π介子质量（手征外推）和连续极限（$a \\to 0$）外推，给出明确的系统误差预算。\n- **能量积分近似**：对能量积分所采用的近似方法及其系统误差进行估计与讨论。\n- **总衰变率确定**：在计入所有系统误差后给出总包容衰变率的测定。\n\n## 主要结果\n- 给出了向物理π介子质量和连续极限外推的策略，并报告了包含全部系统误差的总包容衰变率测定。\n- 对关键系统误差（尤其是能量积分近似带来的误差）进行了估计和简要评述。\n- 展示了用 domain-wall 粲/奇异夸克在全运动学区域模拟包容半轻衰变的可行性。\n\n## 为什么值得关注\n包容半轻衰变是提取 CKM 矩阵元 $|V_{cs}|$（以及检验轻夸克/重夸克展开、检验对撞机与格点互补性）的重要输入，也是检验 HQET/OPE 框架的场所。$D_s$ 介子包容衰变在实验上（如 BESIII、 Belle II 相关 charm 物理）有丰富数据，而格点计算长期受限于末态多强子态和能量积分问题。该工作提出的外推与系统误差控制策略，对推动 charm 包容衰变的第一性原理计算、进而精确确定 $|V_{cs}|$ 和检验标准模型具有直接意义，也为未来类似包容衰变格点计算提供方法参考。\n\n## 方向标签\n- Lattice QCD\n- Charm physics / Semileptonic decays\n- CKM matrix elements\n- Domain-wall fermions\n\n## 阅读优先级\n★★★★☆（4/5）\n理由：这是一篇方法学与进展报告性质的工作，核心价值在于外推策略和系统误差（尤其能量积分近似）的处理，对做格点半轻衰变、charm 物理和 $|V_{cs}|$ 精确确定的读者很有参考价值；但它是\"progress report\"，最终精度和完整误差预算需结合后续完整论文评估，因此不给满分。若你的研究直接涉及包容衰变或 domain-wall charm，优先级可提到 5 星。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-17T06:23:02.502686"
+  },
+  {
+    "id": "2612.25557v1",
+    "title": "A Global Model of Charm",
+    "authors": [
+      "Christian Farina",
+      "Eric S. Swanson"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.25557v1",
+    "published": "2026-12-15T22:13:45Z",
+    "abstract": "A constituent quark and gluon model that is founded on the Coulomb-gauge QCD Hamiltonian and informed by long-distance heavy-quark potentials of lattice QCD and effective string theory is constructed. In its strict nonrelativistic form the Hamiltonian is expanded to order $mv^4$. The coupling and string tension are fitted to lattice charmonium, and the charm mass is fitted to experiment. With no further parameters, the model describes triply charmed baryons and, with one shift per gluonic sector, the available charmonium hybrid states and the lowest hybrid baryons. The 60 lattice levels of the four sectors are described with a mean deviation of $30\\MeV$. A nonperturbative generalisation with relativistic kinematics and a running coupling gives $38\\MeV$. Thus, for the first time, hybrid hadrons can be described with accuracy comparable to tuned quark models.",
+    "summary": {
+      "raw": "## 一句话结论\n作者构建了一个基于库仑规范QCD哈密顿量、并融合格点QCD重夸克势与有效弦论的组分夸克-胶子模型，首次以与调参夸克模型相当的精度（约30–38 MeV）统一描述了粲偶素、三重粲重子以及粲偶素/重子混合态（hybrid）。\n\n## 研究问题\n作者想解决的核心问题是：**能否用一个参数极少的全局模型，同时描述常规粲强子（粲偶素、三重粲重子）和混合强子（hybrid charmonium、hybrid baryon），并达到与专门调参夸克模型相当的精度？** 具体而言：\n- 传统组分夸克模型通常只针对某一类强子调参，缺乏跨扇区的统一性；\n- 混合强子（含激发胶子自由度）的描写尤其困难，以往精度远不如常规夸克模型；\n- 作者希望验证：从QCD哈密顿量出发、用格点QCD长程重夸克势和有效弦论\"告知\"的模型，能否在不增加自由参数的情况下外推到混合态。\n\n## 方法\n- **理论基础**：库仑规范QCD哈密顿量（Coulomb-gauge QCD Hamiltonian），构造组分夸克+胶子模型。\n- **输入信息**：格点QCD的长程重夸克势 + 有效弦论（effective string theory）——即模型的长程部分不是凭空拟合，而是由格点结果和弦论约束。\n- **非相对论展开**：严格非相对论形式下，哈密顿量展开到 $mv^4$ 阶（即 $1/m$ 展开的次次领头阶，含自旋相关项等）。\n- **参数拟合**：耦合常数和弦张力拟合格点粲偶素谱；粲夸克质量拟合实验。**此后不再引入新参数**。\n- **外推预测**：无额外参数地描述三重粲重子；对每个胶子扇区（gluonic sector）仅引入一个整体平移（one shift per gluonic sector），描述可用的粲偶素混合态和最低混合重子。\n- **非微扰推广**：进一步构造含相对论运动学和跑动耦合（running coupling）的非微扰版本。\n- **数值检验**：与格点QCD的60个能级（四个扇区）对比，统计平均偏差。\n\n## 主要结果\n- 严格非相对论版本（展开到 $mv^4$）对四个扇区的**60个格点能级**给出平均偏差 **30 MeV**。\n- 含相对论运动学和跑动耦合的非微扰推广版本给出 **38 MeV** 的平均偏差。\n- 在**不增加自由参数**的情况下描述了**三重粲重子**；仅用每个胶子扇区一个平移就描述了**粲偶素混合态**和**最低混合重子**。\n- 核心结论：**首次**使混合强子（hybrid hadrons）的描写精度达到与调参夸克模型相当的水平。\n\n## 为什么值得关注\n- **混合强子的精确描写**长期是强子谱学的难点：含激发胶子自由度的态在格点QCD上可算，但传统夸克模型难以系统处理。该工作表明，从QCD哈密顿量出发、以格点势和有效弦论为输入的模型可以填补这一空白。\n- **跨扇区统一性**：同一套参数（耦合、弦张力、粲质量）同时覆盖粲偶素、重子、混合态，说明模型抓住了QCD长程动力学的共性，而非逐态调参。\n- **格点QCD与模型的有效对接**：用格点重夸克势作为模型输入、再用格点能级（60个）作盲检验，展示了\"格点定长程、模型算谱\"这一混合策略的可行性，对格点社区有方法论参考价值。\n- **有效弦论的角色**：把弦论约束纳入强子模型，为长程禁闭势的建模提供了比纯唯象势更坚实的依据。\n- 对**混合重子**（hybrid baryon）的描写尤其稀缺，该工作给出了可检验的预测，可能指导未来格点计算和实验搜寻。\n\n## 方向标签\n- Lattice QCD\n- Hadron spectroscopy（强子谱学）\n- Effective string theory\n- Constituent quark model\n- Hybrid hadrons\n\n## 阅读优先级\n★★★★☆（4/5）\n\n理由：对格点QCD强子谱学和混合态研究社区高度相关——它直接回应\"混合强子能否被精确描写\"这一核心问题，且方法（格点势+有效弦论+QCD哈密顿量）具有可迁移性。扣一星是因为模型仍属组分夸克框架的唯象构造，非相对论展开和\"每扇区一个平移\"的处理带有一定模型依赖性，且摘要未给出误差系统学（如激发态、连续态的影响）的细节，需读全文判断稳健性。对做混合强子、重夸克谱或格点-模型混合方法的研究者建议优先阅读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-17T06:23:09.145976"
+  },
+  {
+    "id": "2612.25323v1",
+    "title": "Baryons of Arbitrary Spin: Covariant Three-Quark Amplitudes and Partial Waves",
+    "authors": [
+      "Chen Chen"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.25323v1",
+    "published": "2026-12-15T19:00:10Z",
+    "abstract": "We construct two complete orthonormal bases for three-quark Faddeev amplitudes of arbitrary spin $J=n+\\tfrac12$. For each parity and flavor tensor, Gram-Schmidt orthogonalization yields all $64(n+1)$ positive-energy Dirac-Lorentz covariants in closed form. A novel spherical-tensor construction resolves the same amplitude into components of definite total quark spin $s$ and orbital angular momentum $\\ell$ in the baryon rest frame. This model-independent decomposition reveals identical multiplicities for opposite parities in every $(s,\\ell)$ sector at fixed $J$. These results open the way to a unified three-quark description of the spectrum and internal structure of high-spin nucleon resonances.",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇论文为任意自旋 $J=n+\\tfrac12$ 的三夸克 Faddeev 振幅构造了两套完备正交基（Dirac–Lorentz 协变基与 $(s,\\ell)$ 球张量分波基），并揭示了固定 $J$ 下正负宇称在每个 $(s,\\ell)$ 扇区中具有相同的重数结构。\n\n## 研究问题\n\n作者想解决的是高自旋重子（核子共振态）在三夸克框架下的**模型无关描述问题**：\n\n1. 如何为任意自旋 $J=n+\\tfrac12$ 的三夸克 Faddeev 振幅构造**完备、正交、协变**的基，使得不再依赖具体模型（如夸克模型势、DSE/BSE 截断）？\n2. 如何把协变振幅**干净地分解**为具有确定总夸克自旋 $s$ 和轨道角动量 $\\ell$ 的分波分量（在重子静止系中），从而建立协变表述与非相对论/分波图像之间的桥梁？\n3. 高自旋核子共振态的谱与内部结构能否在一个统一的三夸克描述下组织起来？\n\n核心动机是：高自旋重子共振态（如 $N^*$、$\\Delta^*$ 高激发态）的实验谱学与理论描述长期缺乏一个系统、协变、可分波的振幅基底，导致不同模型之间难以比较，也难以与 lattice QCD 的三点/两点函数或 Bethe–Salpeter 振幅对接。\n\n## 方法\n\n这是一篇**理论/形式化构造**论文，不涉及格点数值模拟或机器学习。主要技术手段：\n\n- **Dirac–Lorentz 协变基构造**：对每个宇称和味张量，用 Gram–Schmidt 正交化得到全部 $64(n+1)$ 个正能量 Dirac–Lorentz 协变量的**闭式表达式**。\n- **球张量（spherical-tensor）构造**：在重子静止系中把同一振幅重新组织为具有确定总夸克自旋 $s$ 与轨道角动量 $\\ell$ 的分量，即构造协变振幅与 $(s,\\ell)$ 分波之间的变换。\n- **重数计数与对称性分析**：对固定 $J$ 比较正负宇称在各 $(s,\\ell)$ 扇区中的维数/重数，得到“正负宇称重数相同”的结构性结论。\n- 关键词：Faddeev 方程振幅、三夸克协变基、Gram–Schmidt、球张量分解、分波分析。\n\n## 主要结果\n\n1. **完备正交协变基**：对任意 $J=n+\\tfrac12$、每个宇称与味张量，显式给出 $64(n+1)$ 个正能量 Dirac–Lorentz 协变量的闭式正交归一基。这给出了三夸克 Faddeev 振幅的完整参数化，且随 $J$ 的增长规律清晰（线性于 $n+1$）。\n2. **协变—分波对应**：新的球张量构造把同一振幅分解为确定 $(s,\\ell)$ 的分量，实现了协变表述与静止系分波图像之间的模型无关转换。\n3. **正负宇称重数简并**：在固定 $J$ 下，每个 $(s,\\ell)$ 扇区中正宇称与负宇称的重数完全相同。这是一个不依赖动力学模型的组合/对称性结论，对理解高自旋重子谱中宇称伙伴的结构有直接意义。\n4. 整体上建立了“任意自旋三夸克振幅”的统一组织框架，为高自旋核子共振态的谱与内部结构研究提供了公共基底。\n\n## 为什么值得关注\n\n- **对强子谱学与核子共振态研究**：高自旋 $N^*$、$\\Delta^*$ 态是当前实验（JLab 等）和理论（DSE/BSE、夸克模型、lattice）争论的焦点。本文提供的完备协变基使得不同模型、不同截断下的三夸克振幅可以在同一组基上展开、逐分量比较，而不是各说各话。\n- **对 lattice QCD 的对接价值**：格点上提取三夸克 Bethe–Salpeter/Faddeev 振幅或三点函数时，需要把离散的、有限体积的矩阵元投影到连续的协变基与分波基上。本文的闭式正交基与 $(s,\\ell)$ 分解正好提供了这样的投影字典，尤其对高自旋态（格点上难以用传统分波拟合处理）很有用。\n- **结构性结论的普适性**：正负宇称在每个 $(s,\\ell)$ 扇区重数相同这一结论是运动学/对称性层面的，不依赖具体动力学，因此可作为检验任何模型或格点计算是否遗漏分量的“完备性判据”。\n- **方法可迁移**：球张量分解与 Gram–Schmidt 协变基构造的技术可推广到其他多夸克系统（五夸克、双重重子）以及任意自旋的 Bethe–Salpeter 振幅研究。\n\n## 方向标签\n\n- Lattice QCD（间接相关：为格点三夸克振幅投影提供基）\n- Hadron spectroscopy / 强子谱学\n- Bethe–Salpeter / Faddeev 方程\n- 分波分析（Partial-wave analysis）\n- 协变振幅构造（理论形式化）\n\n## 阅读优先级\n\n**★★★☆☆（3/5）**\n\n理由：这是一篇纯形式化/基构造论文，不包含格点数值结果或现象学拟合，因此对以数值模拟为主的读者优先级中等。但如果你从事重子谱学、三夸克 Bethe–Salpeter/Faddeev 方程、高自旋核子共振态，或需要把格点振幅投影到协变/分波基上，这篇论文提供了可直接使用的完备基与分解工具，价值较高（对该子领域可提到 4 星）。对一般 lattice QCD 社区而言，属于“需要时查阅的工具型文献”。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-17T06:23:20.801920"
+  },
+  {
+    "id": "2612.25310v1",
+    "title": "Determination of the $Nπ$ scattering lengths in the $I=\\frac{1}{2}$ and $I=\\frac{3}{2}$ channels with lattice QCD at physical pion mass",
+    "authors": [
+      "Constantia Alexandrou",
+      "Giannis Koutsou",
+      "Yan Li",
+      "Srijit Paul",
+      "Ferenc Pittler"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.25310v1",
+    "published": "2026-12-15T19:00:04Z",
+    "abstract": "We present a lattice QCD determination of the $S$-wave pion--nucleon scattering lengths in both the $I=\\tfrac12$ and $I=\\tfrac32$ channels. These threshold observables test low-energy QCD and provide input to dispersive analyses of the pion--nucleon sigma term. We use a gauge ensemble generated at approximately physical pion mass by the MILC Collaboration with highly improved staggered sea quarks and employ Wilson--clover valence quarks. We extract the interaction energy shifts from correlated fits to ratios of two-hadron and single-hadron correlation functions and convert them into scattering lengths through the near-threshold finite-volume expansion. Complementary simultaneous fits incorporate single-hadron excitations and finite-temporal-extent contributions to investigate effects that may be concealed by cancellations in the ratio. Determining both isospin channels constrains the isoscalar scattering length and allows us to assess the statistical precision required for a pion--nucleon sigma-term determination through the Roy--Steiner relation.",
+    "summary": {
+      "raw": "## 一句话结论\n该论文在物理π介子质量下用格点QCD首次同时确定了$I=1/2$和$I=3/2$两个通道的S波πN散射长度，并评估了通过Roy–Steiner关系确定πN sigma项所需的统计精度。\n\n## 研究问题\n作者想解决的核心问题是：在物理π介子质量下，从第一性原理格点QCD计算πN散射长度（$I=1/2$和$I=3/2$两个同位旋通道），以检验低能QCD、为πN sigma项的色散分析提供输入，并评估未来确定sigma项所需的统计精度。具体而言，他们关注两个技术难点：(1) 从双强子关联函数比值中提取相互作用能移时，可能存在被比值抵消效应掩盖的系统效应（单强子激发态、有限时间延展贡献）；(2) 同时确定两个同位旋通道以约束同位旋标量散射长度。\n\n## 方法\n- **规范场组态**：使用MILC合作组生成的近似物理π介子质量的规范系综，海夸克为高度改进交错夸克（HISQ），价夸克为Wilson–clover费米子。\n- **关联函数分析**：从双强子和单强子关联函数的比值中，通过关联拟合（correlated fits）提取相互作用能移。\n- **有限体积方法**：通过近阈有限体积展开（near-threshold finite-volume expansion）将能移转换为散射长度。\n- **补充拟合**：同时拟合中纳入单强子激发态和有限时间延展贡献，以探查可能被比值中抵消效应隐藏的效应。\n- **物理输出**：同时确定$I=1/2$和$I=3/2$通道，约束同位旋标量散射长度，并通过Roy–Steiner关系评估πN sigma项确定所需的统计精度。\n\n## 主要结果\n- 在物理π介子质量下给出了$I=1/2$和$I=3/2$两个通道的S波πN散射长度的格点QCD确定值。\n- 通过补充的同时拟合，检验了单强子激发态和有限时间延展对能移提取的影响，发现这些效应可能被比值中的抵消所掩盖，需显式纳入拟合。\n- 同时确定两个同位旋通道使得同位旋标量散射长度得到约束。\n- 基于Roy–Steiner关系，评估了通过格点QCD确定πN sigma项所需的统计精度水平。\n\n## 为什么值得关注\nπN散射长度是检验低能QCD手征对称性破缺的关键阈值观测量，也是色散分析提取πN sigma项（与核子标量夸克含量直接相关，对暗物质直接探测解释至关重要）的核心输入。此前多数格点计算在非物理π介子质量下进行，需手征外推；该工作直接在物理π介子质量下计算，消除了外推系统误差。此外，对单强子激发态和有限时间延展效应的系统研究，以及对比值法中抵消效应的讨论，对格点QCD双强子散射计算社区具有方法学参考价值。同时确定两个同位旋通道并评估sigma项所需精度，为未来格点QCD与色散分析的联合约束提供了路线图。\n\n## 方向标签\n- Lattice QCD\n- Hadron spectroscopy\n- Scattering theory (Lüscher finite-volume method)\n- Chiral perturbation theory / dispersive analysis\n\n## 阅读优先级\n★★★★☆（4星）\n\n理由：该论文直接针对物理π介子质量下的πN散射长度这一重要阈值观测量，方法上对双强子关联函数拟合中的系统效应（激发态、有限时间延展、比值抵消）做了细致处理，且与πN sigma项这一核子标量夸克含量的关键问题直接挂钩，对格点QCD强子散射和暗物质直接探测解释社区均有较高参考价值。扣一星是因为摘要未给出具体数值结果和误差，需阅读全文才能评估其精度是否达到色散分析的要求；且HISQ海夸克+Wilson–clover价夸克的部分淬火效应需在全文系统中评估。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-17T06:23:25.567776"
+  },
+  {
+    "id": "2612.25302v1",
+    "title": "Systematic Uncertainties in Real-Time Lattice Simulations of Continuum Gauge Theories",
+    "authors": [
+      "Anthony N. Ciavarella",
+      "Sebastian Grieninger",
+      "Christian W. Bauer"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.25302v1",
+    "published": "2026-12-15T19:00:03Z",
+    "abstract": "Simulating the dynamics of lattice gauge theories requires an expansion in a small lattice spacing $a$, a large lattice volume $L$, a truncation $Λ$ of bosonic degrees of freedom, and in most cases a small Trotter step size. To obtain continuum predictions, the resulting systematic uncertainties from these approximations must be estimated from the simulation data alone. In this work, a procedure for such an estimate is developed and tested on the massless Schwinger model, where results are known analytically. Extracting the temporal and spatial scales directly from dynamical simulations allows us to determine the parameters directly from the Trotterized Hamiltonian. We develop improved expressions for the measured observables, and for the charge density they give lattice artifacts that vanish quadratically in the lattice spacing. Our results demonstrate that qualitative measurements with O(10%) systematic uncertainties are possible with as few as 24 qubits.",
+    "summary": {
+      "raw": "## 一句话结论\n本文提出并验证了一套仅从实时格点模拟数据本身估计连续极限系统误差的方法，以无质量Schwinger模型为基准，证明即使只有24个量子比特也能实现约10%系统不确定度的定性测量。\n\n## 研究问题\n实时格点规范场模拟依赖多个近似：有限格距 $a$、有限体积 $L$、玻色自由度截断 $\\Lambda$、以及Trotter步长。要从模拟数据外推到连续极限，必须对这些系统误差做出可靠估计。作者要解决的问题是：**如何在缺乏解析解的一般情况下，仅从模拟数据本身系统地估计这些误差，并构造改进的观测量以加速连续极限收敛**。\n\n## 方法\n- **模型**：无质量Schwinger模型（1+1维QED），因其解析结果已知，可作为方法验证的基准。\n- **框架**：Trotterized Hamiltonian 实时动力学模拟（量子模拟/张量网络均可实现）。\n- **核心技术**：\n  - 直接从动力学模拟中提取时间与空间尺度，从而从Trotterized Hamiltonian本身确定有效参数；\n  - 发展改进的观测量表达式，对电荷密度而言，格点伪影以 $a^2$ 阶消失（二次收敛而非线性）；\n  - 系统误差估计流程覆盖 $a$、$L$、$\\Lambda$、Trotter步长四类来源。\n- **资源规模**：最少24个量子比特。\n\n## 主要结果\n1. 建立了一套可从模拟数据自身估计连续极限系统不确定度的**可操作流程**，并在Schwinger模型中与解析结果对照验证。\n2. 通过从动力学中直接提取时空尺度，实现了从Trotterized Hamiltonian确定参数的自洽方案。\n3. 构造了改进的观测量表达式，使电荷密度的格点伪影**以 $a^2$ 阶消失**，显著改善连续极限收敛性。\n4. 演示了**24量子比特**即可获得O(10%)系统不确定度的定性测量结果。\n\n## 为什么值得关注\n实时格点规范场模拟（无论基于量子硬件还是经典张量网络）正快速走向“从模拟到预言”的阶段，但系统误差控制一直是薄弱环节。本文的价值在于：\n- 提供了一套**不依赖解析解**的误差估计范式，可推广到Schwinger模型之外的理论；\n- 改进观测量的构造思路（二次收敛）对降低所需比特数和模拟深度有直接意义；\n- 对量子模拟社区而言，明确了当前中等规模（~24 qubits）设备能可靠回答什么级别的问题，为资源规划提供依据；\n- 对格点/QCD社区，这是将实时动力学模拟纳入可控系统误差框架的重要一步。\n\n## 方向标签\n- Quantum simulation\n- Lattice gauge theory\n- Real-time dynamics\n- Systematics / continuum extrapolation\n\n## 阅读优先级\n★★★★☆（4星）\n理由：方法学论文，对从事实时格点模拟（量子或张量网络）的研究者具有直接参考价值，尤其系统误差估计流程和二次收敛观测量构造可复用。扣一星是因为验证仅在1+1维Schwinger模型上完成，向更高维非阿贝尔理论的推广仍需后续工作，且摘要未展示具体误差预算数值细节。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-17T06:23:32.986705"
+  },
+  {
+    "id": "2612.25299v1",
+    "title": "Observing many-body dynamics of a $3+1$D lattice gauge theory on a quantum computer",
+    "authors": [
+      "Umberto Borla",
+      "Naïm E. Mackel",
+      "Kaidi Xu",
+      "Sheng-Hsuan Lin",
+      "Kevin Hémery",
+      "Henrik Dreyer",
+      "Enrico Rinaldi",
+      "Jad C. Halimeh"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.25299v1",
+    "published": "2026-12-15T19:00:02Z",
+    "abstract": "Spatial dimensionality determines which excitations can emerge in quantum many-body systems and how extended objects decay. Advancing large-scale quantum simulations of real-time lattice gauge dynamics from $1{+}1$D and $2{+}1$D to $3{+}1$D, however, has remained a major challenge. Here we simulate a $3{+}1$D $\\mathbb{Z}_2$ lattice gauge theory with dynamical matter on the \\texttt{Quantinuum Helios} trapped-ion processor. We encode a periodic lattice of $4\\times4\\times2$ matter sites in $96$ link qubits. By parallelizing four- and six-body interactions, we schedule $512$ two-qubit gates in $16$ layers per additional time step, a depth independent of lattice volume. In this theory, electric strings can end on point charges, whereas magnetic flux forms loops that bound surfaces called membranes. To probe the role of excitation geometry, we quench a toric-code ground state, matching the energies and local amplitudes for creating charge pairs and elementary flux loops. We observe that electric strings partly regain the length they initially lose while magnetic membranes do not recover, a fundamentally $3{+}1$D asymmetry. In our $2{+}1$D control, where both charges and fluxes are pointlike, electric and magnetic strings shrink and regrow together. In separate quenches exploring the confined and Higgs regimes, we observe signatures of string breaking by charge-pair creation and of membrane puncturing by flux-loop nucleation, a decay channel absent in $2{+}1$D. These experiments set a new benchmark for digital quantum simulation in the full $3{+}1$ dimensions of spacetime, opening a route to studying the thermal stability of topological order in quantum matter and providing lattice analogues of proposed decay mechanisms for cosmic strings and domain walls.",
+    "summary": {
+      "raw": "## 一句话结论\n\n该论文在 Quantinuum Helios 离子阱量子处理器上实现了首个 $3+1$D $\\mathbb{Z}_2$ 格点规范场论（含动力学物质）的实时量子模拟，揭示了电弦与磁膜在淬火动力学中的本质不对称性，并观测到 $3+1$D 独有的膜穿孔衰变通道。\n\n## 研究问题\n\n作者想解决的核心问题是：**空间维度如何决定激发态的几何形态及其衰变动力学**。具体而言：\n\n1. 此前实时格点规范场论的量子模拟仅限于 $1+1$D 和 $2+1$D，推进到 $3+1$D 是重大技术挑战（量子比特数、门深度、连通性均急剧增长）。\n2. 在 $3+1$D 中，电场弦可以终止于点电荷上，而磁通量形成闭合环（磁膜边界），这种激发几何的不对称性是否导致电弦与磁膜在非平衡动力学中表现出本质不同的行为？\n3. 禁闭区和 Higgs 区的弦断裂/膜穿孔机制在 $3+1$D 中是否有 $2+1$D 所没有的新衰变通道？\n\n## 方法\n\n- **模型**：$3+1$D $\\mathbb{Z}_2$ 格点规范场论 + 动力学物质场，周期边界条件，$4\\times 4\\times 2$ 物质格点（共 32 个物质点），编码在 96 个 link qubits 上。\n- **硬件**：Quantinuum Helios  trapped-ion 量子处理器（全连通离子阱架构）。\n- **量子线路设计**：将四体和六体相互作用并行化，每个额外时间步调度 512 个两比特门、分 16 层完成——**门深度与格点体积无关**，这是可扩展性的关键。\n- **初态与淬火协议**：从 toric-code 基态出发进行淬火，匹配产生电荷对和基本磁通环的能量与局域振幅；另设独立淬火分别探索禁闭区（string breaking）和 Higgs 区（membrane puncturing）。\n- **对照组**：在 $2+1$D 中做相同淬火（电荷与磁通均为点状激发），比较电弦/磁弦的收缩与再生长行为。\n\n## 主要结果\n\n1. **电弦与磁膜的动力不对称性**：在 $3+1$D 淬火中，电弦部分恢复了初始损失的长度（可再生长），而磁膜不能恢复——这是 $3+1$D 独有的基本不对称性。在 $2+1$D 对照中，电弦和磁弦同步收缩与再生长。\n2. **禁闭区观测**：观测到电荷对产生导致的弦断裂（string breaking）特征。\n3. **Higgs 区观测**：观测到磁通环成核导致的膜穿孔（membrane puncturing）——这是 $2+1$D 中不存在的衰变通道。\n4. **技术基准**：首次在完整 $3+1$D 时空维度上实现数字量子模拟，门深度与体积无关的调度方案为更大规模模拟铺路。\n\n## 为什么值得关注\n\n- **对 lattice/QCD 社区**：$3+1$D 是真实 QCD 的时空维度。该工作展示了在量子硬件上模拟 $3+1$D 规范场论实时动力学的可行性，为未来研究有限温度拓扑序稳定性、弦断裂、禁闭-解禁闭相变等 QCD 核心问题提供了可扩展的技术路线。\n- **对理论物理**：电弦/磁膜动力学不对称性和膜穿孔通道为宇宙弦、畴壁等拓扑缺陷的衰变机制提供了格点类比（lattice analogue），连接了凝聚态拓扑序与宇宙学。\n- **对量子模拟社区**：门深度与格点体积无关的并行化调度方案是数字量子模拟可扩展性的重要里程碑；96 qubit + 512 两比特门/时间步的规模在当前离子阱平台上属于领先水平。\n- **方法学意义**：toric-code 基态淬火 + 能量匹配的激发制备方案，为在量子处理器上干净地分离不同激发几何的动力学贡献提供了范式。\n\n## 方向标签\n\n- Quantum simulation\n- Lattice gauge theory\n- Topological order\n- Confinement\n- String breaking\n\n## 阅读优先级\n\n★★★★☆（4/5）\n\n**理由**：这是 $3+1$D 格点规范场论量子模拟的里程碑式工作，技术方案（体积无关门深度）和物理发现（电弦/磁膜不对称、膜穿孔通道）都具有高度新颖性和社区影响力。扣一星是因为当前格点尺寸仍很小（$4\\times4\\times2$），且 $\\mathbb{Z}_2$ 模型相对简单，距离模拟真实 QCD 仍有相当距离；但作为方向性论文和基准测试，非常值得精读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-17T06:23:38.444536"
+  },
+  {
+    "id": "2612.24595v1",
+    "title": "Coordinate-space representation of the hadronic vacuum polarization in lattice QCD: a tree-level analysis of cut-off effects",
+    "authors": [
+      "Georg von Hippel",
+      "Harvey B. Meyer",
+      "Cornelia Tölle"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.24595v1",
+    "published": "2026-12-15T14:47:15Z",
+    "abstract": "Lattice QCD calculations of the hadronic vacuum polarization (HVP) represent an important ingredient for Standard Model predictions of the muon anomalous magnetic moment and the running of the electromagnetic coupling. An important source of systematic error is the continuum extrapolation, which in the case of the established time-momentum representation (TMR) method is known to suffer from logarithmically enhanced cut-off effects. In the present paper we analyze the continuum limit of the covariant coordinate space (CCS) method to leading order in lattice perturbation theory, where in contrast to TMR we find $O(a^2\\log(aQ))$ artifacts to be absent. For this analysis we derive explicit expressions for the continuum expansion of the Wilson propagator in position space using a more general framework that gives insights into the structure of position-space continuum expansions. We also present numerical results which can be used for tree-level improvement in full lattice QCD computations. Both analytical and numerical results reveal that space-time integrals can in principle be discretized without cut-off effects. These findings lead us to expect the continuum extrapolation of short-distance dominated HVP observables to be facilitated by the CCS representation.",
+    "summary": {
+      "raw": "## 一句话结论\n\n该论文在格点微扰论树级水平上证明：与时间-动量表示（TMR）不同，协变坐标空间（CCS）方法在强子真空极化（HVP）的连续极限中不存在 $O(a^2\\log(aQ))$ 的对数增强截断效应，从而有望显著改善HVP观测量的连续外推。\n\n## 研究问题\n\n格点QCD计算HVP是标准模型精确预言缪子反常磁矩和电磁耦合常数跑动的重要输入。当前主要系统误差之一来自连续极限外推。在成熟的TMR方法中，已知存在对数增强的截断效应（$O(a^2\\log(aQ))$），使得连续外推变得困难。作者想回答：CCS表示是否也存在这类对数增强截断效应？如果不存在，CCS是否更适合短距离主导的HVP观测量？\n\n## 方法\n\n- **理论框架**：格点微扰论，在树级（leading order）分析CCS方法的连续极限。\n- **关键技术**：推导Wilson传播子在位置空间中连续展开的显式表达式，使用一个更一般的框架来揭示位置空间连续展开的结构。\n- **数值计算**：给出可用于全格点QCD计算中树级改进的数值结果。\n- **对比分析**：将CCS与TMR的截断效应结构进行系统比较。\n\n## 主要结果\n\n1. **对数增强截断效应缺失**：在CCS表示中，$O(a^2\\log(aQ))$ 类型的截断效应不存在，这与TMR形成鲜明对比。\n2. **位置空间展开的显式表达式**：作者推导了Wilson传播子在位置空间中连续展开的显式公式，并给出了理解位置空间连续展开结构的一般性框架。\n3. **时空积分可无截断效应地离散化**：解析和数值结果均表明，时空积分原则上可以在不引入截断效应的情况下进行离散化。\n4. **数值结果可用于树级改进**：提供的数值结果可直接用于全格点QCD计算中的树级改进。\n\n## 为什么值得关注\n\n- **对HVP计算的意义**：HVP是缪子g-2标准模型预言中不确定性最大的部分之一，改善其连续外推直接关系到格点QCD对粒子物理精确检验的贡献。\n- **方法学价值**：CCS表示避免了TMR中已知的对数增强截断效应，可能使短距离主导的HVP观测量的连续外推更加可靠和高效。\n- **理论洞察**：位置空间连续展开的一般性框架不仅适用于本文问题，还可能为其他格点观测量（如其他坐标空间表示）的截断效应分析提供工具。\n- **对格点社区的影响**：如果CCS方法在实际计算中确实表现出更优的连续极限行为，可能推动HVP计算从TMR向CCS表示的转变。\n\n## 方向标签\n\n- Lattice QCD\n- Hadronic vacuum polarization\n- Perturbative lattice theory\n- Continuum extrapolation\n\n## 阅读优先级\n\n★★★★☆（4星）\n\n**理由**：该论文针对格点QCD中HVP计算的核心系统误差（连续外推）提出了一个有理论依据的改进方向，分析扎实（树级微扰论+数值验证），对从事缪子g-2和HVP格点计算的社区有直接参考价值。扣一星是因为目前仅在树级微扰论水平，尚未包含相互作用效应和非微扰贡献，实际改进效果需后续全格点QCD计算验证。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-17T06:23:45.071954"
+  },
+  {
+    "id": "2612.23631v1",
+    "title": "Field-space estimators for magnetic polarizabilities: validation and the neutron in quenched lattice QCD",
+    "authors": [
+      "Scott Moerschbacher",
+      "Frank X. Lee"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.23631v1",
+    "published": "2026-12-15T03:05:07Z",
+    "abstract": "We study the extraction of magnetic polarizabilities from background-field lattice correlators with field-space estimators: fixed linear combinations of the energy shifts at several field strengths (our three-field estimator cancels the $B^4$ and $B^6$ terms exactly), and weight-free null tests of the assumed field response. We apply them to the neutron on archival quenched correlators ($24^3\\times48$, $β=6.0$, $m_π=338$-$693$ MeV) and draw three methodological conclusions. First, the stencils combine several fields at almost no cost in precision, and their null test exposes an artifact of the arithmetic spin average in the archival recipe that roughly doubles the apparent $β_M$. Second, a plateau in the nucleon mass does not imply a plateau in the polarizability: the field-even shift keeps rising with Euclidean time, the rise is carried by the $B^2$ coefficient at every field, and the field response of the $Δ$ correlators supports its interpretation as field-induced mixing with the $Δ^0$. Third, correcting for the admixture requires transferring it from the $Δ^0$ channel to the neutron; we show with mock data how this transfer can fail and how paired neutron-side fits detect the failure. As a worked example, a two-level correction with mock-based bias removal gives conditional estimates $β_n=3.24(26)^{+0.17}_{-0.20}(52)$ at $m_π=338$ MeV and $3.73(21)^{+0.17}_{-0.20}(60)$ at 693 MeV in units of $10^{-4}$ fm$^3$ (statistical, analysis systematic within the two-level time model, scale). The analysis errors do not include an unresolved dependence on the temporal model: neutron-only fits starting later lie higher, and the window pattern at 693 MeV is not reproduced by two of our three baseline mock models. The values are responses of this quenched, heavy-pion, single-volume setup with walls about 1 fm from the source, and are not extrapolated.",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇论文提出并验证了一套基于“场空间估计量”（field-space estimators）的方法，用于从背景场格点关联函数中提取磁极化率，并揭示了 archival quenched 数据中算术自旋平均伪影、核子质量平台与极化率平台不一致、以及 Δ⁰ 混合修正转移失败风险等关键方法学问题，最终给出中子磁极化率在淬火、重π介子、单体积条件下的条件性估计值。\n\n## 研究问题\n\n作者想解决的核心问题是：**如何可靠地从背景场格点 QCD 关联函数中提取磁极化率（magnetic polarizability）**，具体包括三个子问题：\n\n1. **估计量设计问题**：如何用多个场强的能量移位构造线性组合（stencil），以精确消去 B⁴、B⁶ 等高阶项，同时不损失精度？如何构造无权的零检验（null test）来检验假设的场响应形式？\n2. **平台问题**：核子质量出现平台是否意味着极化率也出现平台？如果不是，这种不一致的物理来源是什么？\n3. **Δ 混合修正问题**：如果极化率信号受到场诱导的 Δ⁰ 混合污染，如何将修正从 Δ⁰ 通道转移到中子通道？这种转移何时会失败？如何用配对拟合检测失败？\n\n## 方法\n\n- **背景场格点 QCD**：在恒定磁场背景下计算核子关联函数，从能量移位提取磁极化率。\n- **场空间估计量（field-space estimators）**：构造固定线性组合（三场估计量）精确消去 B⁴ 和 B⁶ 项；构造无权零检验（weight-free null tests）检验假设的场响应。\n- **档案淬火数据**：24³×48，β=6.0，m_π = 338–693 MeV，源到墙约 1 fm。\n- **两能级模型（two-level model）**：描述中子与 Δ⁰ 的场诱导混合，进行时间拟合。\n- **Mock 数据验证**：用模拟数据检验 Δ⁰→中子修正转移的失败模式，并用配对中子侧拟合检测失败；用 mock-based bias removal 做偏差修正。\n- **算术自旋平均伪影诊断**：通过零检验暴露 archival recipe 中算术自旋平均导致的伪影。\n\n## 主要结果\n\n1. **三场 stencil 几乎不损失精度**，且其零检验暴露了 archival recipe 中算术自旋平均的伪影，该伪影使表观 β_M 大约翻倍。\n2. **核子质量平台 ≠ 极化率平台**：场偶能量移位随欧氏时间持续上升，上升由每个场强下的 B² 系数承载；Δ 关联函数的场响应支持将其解释为场诱导的与 Δ⁰ 的混合。\n3. **Δ⁰ 混合修正的转移可能失败**，配对中子侧拟合可以检测这种失败；mock 数据显示转移失败的具体模式。\n4. **条件性估计值**（两能级修正 + mock-based bias removal，单位 10⁻⁴ fm³）：\n   - β_n = 3.24(26)⁺⁰·¹⁷₋₀·₂₀(52) at m_π = 338 MeV\n   - β_n = 3.73(21)⁺⁰·¹⁷₋₀·₂₀(60) at m_π = 693 MeV\n   - 括号分别为统计误差、两能级时间模型内的分析系统误差、标度误差。\n5. **未解决的系统误差**：分析误差不包括对时间模型的未解决依赖——仅中子拟合起始更晚给出更高值，且 693 MeV 的窗口模式不能被三个基线 mock 模型中的两个复现。\n6. 结果**未做外推**，仅适用于该淬火、重π、单体积、墙距源约 1 fm 的 setup。\n\n## 为什么值得关注\n\n- **方法学贡献**：场空间估计量和零检验是通用工具，可推广到其他背景场极化率计算（质子、超子、强子结构），几乎零成本地提高精度并诊断系统误差。\n- **揭示了一个被忽视的伪影**：算术自旋平均使 β_M 翻倍——这对所有使用类似自旋平均 recipe 的 archival 分析都有警示意义。\n- **平台问题的物理洞察**：明确指出质量平台不能作为极化率平台的判据，并将上升归因于 Δ⁰ 混合，这对核子极化率提取的可靠性至关重要。\n- **Δ 混合修正的失败模式与检测方法**：为社区提供了可操作的诊断工具（配对拟合），避免盲目转移修正。\n- **对实验/现象学比较的谨慎态度**：明确标注未外推、淬火、重π、单体积等限制，为后续全 QCD 计算设定基线。\n\n## 方向标签\n\n- Lattice QCD\n- Hadron structure / polarizabilities\n- Background field methods\n- Systematics / estimator design\n\n## 阅读优先级\n\n**★★★★☆（4/5）**\n\n理由：对做格点强子结构、背景场极化率计算的研究者来说是**必读**的方法学论文——三场 stencil、零检验、Δ 混合诊断都是可直接复用的工具，且揭示了 archival 数据中的具体伪影。扣一星是因为结果本身是淬火、重π、单体积的条件性估计，物理值不能直接用于现象学比较；若你的工作不涉及极化率或背景场方法，优先级可降至 2–3 星。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-17T06:23:55.565913"
+  },
+  {
+    "id": "2612.23284v1",
+    "title": "One-loop matching of Coulomb-gauge quasi-generalized parton distributions",
+    "authors": [
+      "Wei-Yang Liu",
+      "Swagato Mukherjee",
+      "Fei Yao",
+      "Yong Zhao"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.23284v1",
+    "published": "2026-12-14T20:21:06Z",
+    "abstract": "We formulate flavor-nonsinglet quasi generalized parton distributions (GPDs) using equal-time Coulomb-gauge correlators and determine their one-loop matching {to the light-cone GPDs} for the unpolarized, helicity, and transversity channels within large-momentum effective theory. In the forward and crossed limits, the off-forward matching kernels reduce to {those} for the Coulomb-gauge quasi parton distribution function and {meson} distribution amplitude, respectively. Complementing the momentum-space results, {our} direct calculation in coordinate space reveals a nontrivial dependence of the Coulomb-gauge matching kernels on the partonic longitudinal momentum, in addition to the short-distance separation. These results provide the theoretical foundation for lattice QCD calculations of GPDs using the Coulomb-gauge approach.",
+    "summary": {
+      "raw": "## 一句话结论\n\n本文在库仑规范下为味非单态准广义部分子分布（quasi-GPD）建立了等时关联函数形式，并完成了非极化、螺旋度和横向极化三个通道到光锥GPD的一圈匹配计算，为基于库仑规范的格点QCD GPD计算奠定了理论基础。\n\n## 研究问题\n\n作者想解决的核心问题是：如何在格点QCD中可靠地计算广义部分子分布（GPDs）。具体而言，现有的大动量有效理论（LaMET）框架下，准GPD的匹配计算多采用轴向规范或横向规范，而库仑规范具有独特的优势（如消除规范场零模、改善信噪比等），但此前缺乏库仑规范下准GPD的系统匹配理论。本文旨在填补这一空白：建立库仑规范等时关联函数定义的准GPD，并推导其一圈匹配核，使之与光锥GPD相联系。\n\n## 方法\n\n- **理论框架**：大动量有效理论（LaMET），将类空等时关联函数与光锥关联函数通过微扰匹配联系起来。\n- **规范选择**：库仑规范（Coulomb gauge），使用等时（equal-time）关联函数定义准GPD。\n- **通道覆盖**：非极化（unpolarized）、螺旋度（helicity）、横向极化（transversity）三个味非单态通道。\n- **计算手段**：一圈微扰计算，分别在动量空间和坐标空间中进行。坐标空间的直接计算是本文的特色，用于揭示匹配核的结构。\n- **极限检验**：在正向极限（forward limit）和交叉极限（crossed limit）下，验证匹配核分别退化为库仑规范准PDF和介子分布振幅（meson DA）的已知结果。\n\n## 主要结果\n\n1. **建立了库仑规范下准GPD的一圈匹配框架**：对三个极化通道给出了从等时库仑规范关联函数到光锥GPD的匹配核。\n2. **极限一致性检验**：正向极限下匹配核退化为库仑规范准PDF的匹配核；交叉极限下退化为库仑规范介子DA的匹配核，验证了结果的正确性。\n3. **坐标空间的新发现**：直接坐标空间计算揭示库仑规范匹配核不仅依赖于短距离分离，还非平凡地依赖于部分子的纵向动量。这一特征与动量空间结果互补，揭示了库仑规范匹配核的独特结构。\n\n## 为什么值得关注\n\n- **格点QCD GPD计算的理论基础**：GPDs是描述强子三维结构（包括角动量、横向分布等）的核心量，也是电子离子对撞机（EIC）物理计划的关键目标。本文为格点QCD用库仑规范计算GPDs提供了完整的匹配理论。\n- **库仑规范的优势**：相比轴向规范，库仑规范在格点计算中可能具有更好的信噪比和更干净的规范场结构，本文使这一优势可以实际用于GPD计算。\n- **坐标空间匹配核的动量依赖**：这一非平凡发现对理解规范依赖的匹配核结构具有普遍意义，可能影响未来其他规范下匹配计算的策略。\n- **方法论的完备性**：覆盖三个极化通道并做极限检验，使结果具有直接可用性。\n\n## 方向标签\n\n- Lattice QCD\n- Hadron structure (GPDs / PDFs)\n- Perturbative matching (LaMET)\n- Gauge fixing (Coulomb gauge)\n\n## 阅读优先级\n\n★★★★☆（4星）\n\n**理由**：这是一篇理论性强、目标明确的技术性论文，对于从事格点QCD强子结构计算（尤其是GPDs和LaMET方向）的研究者具有直接参考价值。匹配核的显式结果和坐标空间的新发现是核心贡献。扣一星是因为它属于方法学基础工作，不涉及数值模拟或实验对比，对更广泛的理论物理社区的吸引力有限；但对于格点GPD计算这一细分领域，它是必读的参考。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-17T06:24:03.490791"
+  },
+  {
+    "id": "2612.23140v1",
+    "title": "The pion vector form factor with inelasticities",
+    "authors": [
+      "G. Chanturia",
+      "L. A. Heuser",
+      "C. Hanhart",
+      "M. Hoferichter",
+      "B. Kubis"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.23140v1",
+    "published": "2026-12-14T19:00:03Z",
+    "abstract": "While a precise understanding of hadronic amplitudes in the resonance region constitutes a challenging problem in general, this applies particularly in situations in which a large number of hadronic channels is relevant, such as the pion vector form factor for energies above $1\\,\\text{GeV}$. In this regime, its unitarity relation is no longer dominated by elastic $ππ$ intermediate states, and inelastic channels start to play a major role. We develop a coupled-channel formalism that allows for their description respecting constraints from analyticity and unitarity, and demonstrate its application to the pion vector form factor accounting for $ππ$, $4π$, $K \\bar K$, $ηππ$, and $πK\\bar K$ intermediate states, separating the $4π$ channel into a resonant $πω$ contribution and a non-resonant remainder approximated by $a_1π$. We perform extensive fits to the available data to assess the performance of this approach, to be able to quantify overall consistency with the data base. As key application, we study to which extent the current contradictory high-precision data for $e^+e^-\\toπ^+π^-$ can be reconciled with data on the various exclusive channels.",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇论文发展了一个满足解析性和幺正性约束的耦合道形式主义，用于描述π矢量形状因子在1 GeV以上区域的多道非弹性效应，并通过大量数据拟合来检验其与现有数据的整体一致性，特别是探讨$e^+e^-\\to\\pi^+\\pi^-$高精度数据与各专属道数据之间的矛盾能否被调和。\n\n## 研究问题\n\n作者想解决的核心问题是：在共振区（特别是能量高于1 GeV时），π矢量形状因子的幺正性关系不再由弹性$\\pi\\pi$中间态主导，非弹性道（如$4\\pi$、$K\\bar K$、$\\eta\\pi\\pi$、$\\pi K\\bar K$等）开始起主要作用。如何建立一个同时满足解析性和幺正性约束的耦合道框架来系统描述这些非弹性贡献？以及当前$e^+e^-\\to\\pi^+\\pi^-$的高精度数据之间存在矛盾，这些矛盾能否通过与各专属道数据的联合分析来调和？\n\n## 方法\n\n- **耦合道形式主义**：基于解析性和幺正性约束构建耦合道框架，处理$\\pi\\pi$、$4\\pi$、$K\\bar K$、$\\eta\\pi\\pi$和$\\pi K\\bar K$中间态。\n- **$4\\pi$道的处理**：将$4\\pi$道分为共振的$\\pi\\omega$贡献和非共振剩余部分（用$a_1\\pi$近似）。\n- **数据拟合**：对现有可用数据进行大量拟合，以评估该方法的性能并量化与数据库的整体一致性。\n- **关键应用**：研究$e^+e^-\\to\\pi^+\\pi^-$的高精度矛盾数据与各专属道数据之间的兼容性。\n\n注意：这是一项基于色散关系/幺正性约束的唯象分析工作，而非格点QCD计算。\n\n## 主要结果\n\n- 建立了一个能够系统纳入多道非弹性效应的耦合道框架，满足解析性和幺正性约束。\n- 通过对$\\pi\\pi$、$4\\pi$（含$\\pi\\omega$共振和$a_1\\pi$非共振部分）、$K\\bar K$、$\\eta\\pi\\pi$、$\\pi K\\bar K$等道的联合拟合，量化了该框架与现有数据基的整体一致性。\n- 探讨了$e^+e^-\\to\\pi^+\\pi^-$矛盾高精度数据与各专属道数据之间的调和程度，为理解这些数据矛盾提供了系统分析工具。\n\n## 为什么值得关注\n\n- **强子振幅的精确理解**：共振区的强子振幅是强相互作用非微扰物理的核心难题，该工作为多道非弹性区域提供了一个系统、满足基本约束的描述框架。\n- **对格点QCD的互补价值**：格点计算在共振区面临多道问题的挑战，此类基于解析性和幺正性的唯象框架可为格点结果提供参数化工具和交叉检验。\n- **数据矛盾的澄清**：$e^+e^-\\to\\pi^+\\pi^-$形状因子的高精度数据矛盾直接影响缪子$g-2$中强子真空极化贡献的确定，该工作对解决这一关键问题具有直接意义。\n- **方法论贡献**：耦合道形式主义及$4\\pi$道的分解处理（$\\pi\\omega$共振+$a_1\\pi$非共振）为其他多道过程提供了可借鉴的技术路线。\n\n## 方向标签\n\n- Hadronic form factors / Dispersion relations\n- Unitarity & analyticity constraints\n- Coupled-channel dynamics\n- Muon g-2 (hadronic vacuum polarization)\n- Phenomenology of QCD\n\n## 阅读优先级\n\n★★★★☆（4星）\n\n理由：该工作直接关联缪子$g-2$强子真空极化这一当前粒子物理最前沿问题之一，方法上系统处理了多道非弹性效应，对格点QCD和唯象分析社区均有重要参考价值。扣一星是因为它属于唯象/色散关系框架而非格点计算本身，且数据拟合的最终结论需结合具体数值结果判断。对于从事形状因子、$g-2$或共振区强子物理的研究者，属于必读级别。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-17T06:24:11.912152"
+  },
+  {
+    "id": "2612.23117v1",
+    "title": "Inelastic effects in $e^+e^-\\toπ^+π^-$ and implications for hadronic vacuum polarization",
+    "authors": [
+      "George Chanturia",
+      "Leon A. Heuser",
+      "Christoph Hanhart",
+      "Martin Hoferichter",
+      "Bastian Kubis"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.23117v1",
+    "published": "2026-12-14T19:00:00Z",
+    "abstract": "Tensions among measurements of the $e^+e^-\\toπ^+π^-$ cross section currently prevent a data-driven evaluation of the hadronic-vacuum-polarization contribution to the anomalous magnetic moment of the muon at the level of precision required by experiment. Based on the observation that the resulting differences in the pion vector form factor arise primarily in the inelastic contribution not related to $ππ$ rescattering effects, we develop a coupled-channel formalism that allows one to describe $e^+e^-\\to\\{ππ, 4π, K \\bar K, ηππ, πK\\bar K\\}$ in a unified manner, while ensuring consistency with analyticity and unitarity constraints as well as the $ππ$ scattering phase shift. We perform a comprehensive analysis of the data sets for all exclusive channels, to assess the performance of the formalism to describe multiple channels as well as the consistency of the different high-precision $ππ$ data sets with the data for the inelastic channels. We find that the inelastic data imply a preference for larger $e^+e^-\\toπ^+π^-$ cross sections, favoring the CMD-3 data set and inducing an upward pull in the case of the KLOE measurements. We outline future improvements in the coupled-channel formalism to further corroborate these observations and render the conclusions for the consistency of the $e^+e^-\\toπ^+π^-$ cross sections with inelastic data more robust.",
+    "summary": {
+      "raw": "## 一句话结论\n\n通过建立满足解析性与幺正性约束的耦合道形式，作者发现非弹性通道（4π、K K̄、ηππ、πK K̄）的数据整体上偏好更大的 e⁺e⁻→π⁺π⁻ 截面，从而支持 CMD-3 数据集并对 KLOE 测量产生向上拉动。\n\n## 研究问题\n\n当前 e⁺e⁻→π⁺π⁻ 截面的不同实验测量之间存在张力（尤其是 CMD-3 与 KLOE 之间），这阻碍了以数据驱动方式将强子真空极化（HVP）对缪子反常磁矩的贡献评估到实验所需的精度。作者想回答：这些差异是否主要来自与 ππ 重散射无关的非弹性贡献？非弹性通道的数据能否用来判别哪个 ππ 数据集更自洽？\n\n## 方法\n\n- 发展了一个**耦合道形式**，统一描述 e⁺e⁻→{ππ, 4π, K K̄, ηππ, πK K̄} 五个专属通道。\n- 形式构造中**强制满足解析性、幺正性约束**，并与 **ππ 散射相移**保持一致（即利用 ππ 相移作为约束输入）。\n- 对**所有专属通道的实验数据集**进行综合分析，检验该形式同时描述多通道的能力，以及不同高精度 ππ 数据集与非弹性通道数据之间的一致性。\n- 本质上是一种基于色散关系/幺正性约束的**数据驱动分析**（而非格点 QCD 计算），通过拟合多通道数据来提取对 ππ 截面的推断。\n\n## 主要结果\n\n1. 不同 ππ 数据集之间的差异**主要出现在非弹性贡献部分**，而非 ππ 重散射效应。\n2. 非弹性通道数据**偏好更大的 e⁺e⁻→π⁺π⁻ 截面**，因此**支持 CMD-3 数据集**。\n3. 对 **KLOE 测量产生向上的拉动**（即 KLOE 数据需要向上修正才能与非弹性数据一致）。\n4. 作者指出耦合道形式仍需进一步改进，以使关于 ππ 截面与非弹性数据一致性的结论更加稳健。\n\n## 为什么值得关注\n\n- **直接关系到缪子 g−2 的 HVP 评估**：e⁺e⁻→π⁺π⁻ 是 HVP 数据驱动评估中最重要的通道之一，CMD-3 与 KLOE 的张力是当前 g−2 理论误差的主要来源之一。该工作提供了一种独立于单一通道的交叉检验手段。\n- **方法学意义**：展示了如何用多通道幺正性/解析性约束来仲裁相互矛盾的实验数据集，这对强子物理的数据分析范式有借鉴价值。\n- **对格点 QCD 社区的意义**：格点计算的 HVP 与数据驱动结果之间的比较是当前热点；若 CMD-3 被支持，将影响数据驱动与格点结果的一致性图景，进而影响对 g−2 理论误差的评估。\n- 涉及 ππ 相移与多通道耦合，与格点 QCD 计算 ππ 散射相移、以及有限体积方法提取多强子态的研究有交叉关联。\n\n## 方向标签\n\n- Lattice QCD（间接相关：ππ 相移、HVP 与格点比较）\n- Hadronic vacuum polarization / Muon g−2\n- Dispersion relations & unitarity（色散关系与幺正性）\n- Multi-channel scattering / Hadron spectroscopy\n\n## 阅读优先级\n\n★★★★☆（4 星）\n\n理由：该论文直接触及当前缪子 g−2 理论评估中最关键的实验张力问题（CMD-3 vs KLOE），结论对 HVP 数据驱动评估和格点-数据比较都有实质影响，方法上（耦合道幺正性分析）也具有参考价值。扣一星是因为它本身不是格点 QCD 计算，且作者自述形式仍需改进、结论尚需进一步稳健化，属于\"重要但需跟进后续工作\"的类型。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-17T06:24:19.988662"
+  },
+  {
+    "id": "2612.22575v1",
+    "title": "Three-loop hard matching coefficient for quasi-TMDs",
+    "authors": [
+      "Alberto M. Clavero",
+      "Vicent Mateu"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.22575v1",
+    "published": "2026-12-14T16:05:03Z",
+    "abstract": "Quasi-transverse-momentum-dependent distributions (quasi-TMDs), defined as equal-time correlators computable in lattice QCD, factorize for large hadron momentum into physical TMDs, a non-perturbative soft factor and a perturbative hard function $C_{11}=|C_1|^2$. The bare coefficient $C_1$ coincides with the so-called heavy-light Sudakov form factor that governs the threshold factorization of quasi-PDFs and the factorization of quasi-TMD wave functions. We compute $C_1$ at $\\mathcal{O}(α_s^3)$ with an automated multiloop setup in a general covariant gauge, reproducing previous two-loop computations, and provide the first direct calculation of the three-loop non-cusp anomalous dimension of $C_1$, which confirms the prediction based on the consistency of the factorization theorem. We give all-order relations that determine the logarithmic terms of $C_1$, and discuss the role of the $π^2$ terms generated by the space-like nature of the Wilson line. We also compute $C_1$ in the large-$β_0$ limit, i.e. all terms of the form $α_s^{n+1}n_f^n$, confirming that the $u=1/2$ renormalon of $C_1$ is purely imaginary and therefore cancels in $C_{11}$, and show that $π^2$-resummation does not improve the behavior of the series. Finally, we compute the two-loop corrections from secondary massive quarks, with closed analytic results and convergent threshold, small- and large-mass expansions, and present a phenomenological analysis at N$^3$LL$^\\prime$ including implications for lattice determinations of the Collins-Soper kernel.",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇论文用自动化多圈计算框架，在一般协变规范下首次直接算出了准TMD硬匹配系数 $C_1$ 的三圈非尖点反常维度，验证了因子化定理的一致性预言，并系统分析了 $C_1$ 的对数结构、$u=1/2$ 重整子、$\\pi^2$ 重求和以及次级大质量夸克的两圈修正，为准TMD的格点提取提供了N$^3$LL$^\\prime$精度的理论输入。\n\n## 研究问题\n\n准TMD（quasi-TMD）是在格点QCD中可计算的等时关联函数，在大强子动量下可因子化为物理TMD、非微扰软因子和微扰硬函数 $C_{11}=|C_1|^2$。其中裸系数 $C_1$ 与重-轻Sudakov形状因子相同，控制着准PDF的阈值因子化和准TMD波函数的因子化。作者想解决的核心问题是：\n\n1. 将 $C_1$ 的微扰计算推进到 $\\mathcal{O}(\\alpha_s^3)$（三圈），此前只有两圈结果；\n2. 首次直接计算 $C_1$ 的三圈非尖点反常维度，检验基于因子化定理一致性给出的预言；\n3. 给出确定 $C_1$ 对数项的全阶关系；\n4. 理解类空Wilson线产生的 $\\pi^2$ 项的作用；\n5. 在大 $\\beta_0$ 极限下计算 $C_1$，检验 $u=1/2$ 重整子的性质及其在 $C_{11}$ 中的抵消；\n6. 计算次级大质量夸克的两圈修正，并做N$^3$LL$^\\prime$唯象分析，讨论对Collins-Soper核格点测定的影响。\n\n## 方法\n\n- **自动化多圈计算框架**：在一般协变规范下对 $C_1$ 进行三圈微扰计算，重现已有两圈结果作为交叉检验。\n- **解析微扰论**：给出确定 $C_1$ 对数项的全阶关系；分析类空Wilson线导致的 $\\pi^2$ 项。\n- **大 $\\beta_0$ 极限（大 $n_f$ 展开）**：计算所有形如 $\\alpha_s^{n+1} n_f^n$ 的项，分析 $u=1/2$ 重整子，并检验 $\\pi^2$ 重求和是否改善级数行为。\n- **次级大质量夸克两圈修正**：给出闭合解析结果，以及收敛的阈值展开、小质量展开和大质量展开。\n- **唯象分析**：在N$^3$LL$^\\prime$精度下进行数值分析，讨论对Collins-Soper核格点测定的影响。\n\n（注：本文是纯微扰QCD/解析计算工作，不直接使用格点模拟方法，但其结果服务于格点QCD提取准TMD。）\n\n## 主要结果\n\n1. **三圈 $C_1$ 计算完成**：在一般协变规范下算出 $\\mathcal{O}(\\alpha_s^3)$ 的 $C_1$，并重现了两圈结果。\n2. **首次直接计算三圈非尖点反常维度**：结果与基于因子化定理一致性给出的预言相符，增强了准TMD因子化框架的可信度。\n3. **全阶对数结构关系**：给出确定 $C_1$ 对数项的全阶关系，使高阶对数项可系统预测。\n4. **$\\pi^2$ 项分析**：阐明了类空Wilson线产生的 $\\pi^2$ 项的来源与作用。\n5. **大 $\\beta_0$ 极限**：确认 $C_1$ 的 $u=1/2$ 重整子纯为虚数，因此在 $C_{11}=|C_1|^2$ 中抵消；并表明 $\\pi^2$ 重求和不能改善级数行为。\n6. **次级大质量夸克两圈修正**：给出闭合解析结果及多种收敛展开，并完成N$^3$LL$^\\prime$唯象分析，讨论了对Collins-Soper核格点测定的影响。\n\n## 为什么值得关注\n\n- **对格点QCD社区**：准TMD是从格点提取物理TMD的关键工具，其硬匹配系数 $C_{11}$ 的精度直接决定格点提取的系统误差。三圈结果和N$^3$LL$^\\prime$分析把理论精度推进了一个台阶，尤其对Collins-Soper核的格点测定有直接影响。\n- **对因子化理论**：三圈非尖点反常维度的直接计算验证了因子化定理的一致性预言，是对准TMD因子化框架的重要非平凡检验。\n- **对重整子物理**：确认 $u=1/2$ 重整子纯虚并在 $C_{11}$ 中抵消，澄清了该重整子对物理量的影响，也说明 $\\pi^2$ 重求和无助于改善级数收敛性。\n- **对重夸克效应**：次级大质量夸克的两圈修正及多种展开为含重夸克味的精确分析提供了可用工具。\n\n## 方向标签\n\n- Lattice QCD\n- Perturbative QCD\n- TMD factorization\n- Renormalons\n- Quasi-PDF / quasi-TMD\n\n## 阅读优先级\n\n★★★★☆（4/5）\n\n理由：这是准TMD硬匹配系数三圈精度的首个直接计算，方法系统（自动化多圈 + 大 $\\beta_0$ + 大质量夸克修正 + 唯象分析），对格点TMD提取和因子化检验都有直接价值。扣一星是因为它是纯微扰解析工作，不涉及格点模拟本身，且技术性很强，需要多圈计算和重整子背景才能充分消化；对只关心格点算法或数值技术的读者优先级略低。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-17T06:24:25.773712"
   }
 ]
