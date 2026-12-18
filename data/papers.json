@@ -13056,5 +13056,243 @@
     "status": "unread",
     "notes": [],
     "created_at": "2026-12-17T06:24:25.773712"
+  },
+  {
+    "id": "2612.29425v1",
+    "title": "Mixed electric-magnetic basis for Hamiltonian SU(3) simulations",
+    "authors": [
+      "Irian D'Andrea",
+      "Dorota M. Grabowska",
+      "Christian W. Bauer"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.29425v1",
+    "published": "2026-12-17T18:58:02Z",
+    "abstract": "Hamiltonian lattice simulations of non-Abelian gauge theories near the continuum limit require resolving low-energy wave functions which have appreciable support over a large number of electric eigenstates. Consequently, conventional electric basis truncations become increasingly inefficient at weak coupling. The origin of this difficulty is the localization of the wave function near the identity element of the gauge group. To this end, we generalize the mixed basis construction for \\(\\mathrm{SU}(2)\\) to \\(\\mathrm{SU}(3)\\) lattice gauge theory, combining continuous magnetic coordinates with discrete electric quantum numbers. For an arbitrary number of lattice sites, we derive closed-form matrix elements of the magnetic loop operator, the left and right electric fields, and the electric Casimir. We construct and study a family of truncated Hamiltonians for the one-plaquette problem. With an adaptive sampling grid and 36 basis states, the relative ground-state energy error remains below \\(10^{-6}\\) at every sampled bare coupling in the range \\(0.001\\leq g\\leq1.5\\), and below \\(10^{-8}\\) for \\(g\\leq0.3\\).",
+    "summary": {
+      "raw": "## 一句话结论\n该论文将SU(2)的混合电-磁基构造推广到SU(3)格点规范理论，通过结合连续磁坐标与离散电量数量子数，并给出磁环、左右电场及电Casimir算符的闭式矩阵元，从而在弱耦合区大幅提升哈密顿量格点模拟的截断效率。\n\n## 研究问题\n哈密顿量格点模拟非阿贝尔规范理论在接近连续极限（弱耦合）时，低能波函数在大量电本征态上有显著支撑，导致传统电基截断效率急剧下降。其根源是波函数局域在规范群单位元附近。作者希望解决：如何为SU(3)构造一种更高效的基表示，使得在弱耦合下用较少基态就能高精度描述低能物理。\n\n## 方法\n- **混合基构造**：将SU(2)的混合基推广到SU(3)格点规范理论，结合连续磁坐标（群流形上的磁变量）与离散电量数量子数。\n- **解析推导**：对任意格点数，推导磁环算符、左/右电场算符以及电Casimir算符的闭式矩阵元。\n- **数值验证**：针对单格点（one-plaquette）问题构造并研究一族截断哈密顿量。\n- **数值技术**：采用自适应采样网格（adaptive sampling grid），用36个基态进行截断计算，并在裸耦合范围 \\(0.001 \\leq g \\leq 1.5\\) 内系统扫描基态能量误差。\n\n## 主要结果\n- 在自适应采样网格与36个基态下，所有采样裸耦合（\\(0.001 \\leq g \\leq 1.5\\)）的相对基态能量误差均低于 \\(10^{-6}\\)。\n- 在 \\(g \\leq 0.3\\) 的弱耦合区，相对误差低于 \\(10^{-8}\\)。\n- 表明混合基在弱耦合区（传统电基最失效的区域）仍能保持极高精度，且所需基态数很少（36个）。\n\n## 为什么值得关注\n- **解决哈密顿量格点模拟的核心瓶颈**：弱耦合/连续极限下电基截断效率低下是哈密顿量方法走向实用化的关键障碍，混合基提供了一条系统性解决路径。\n- **SU(3)是QCD的规范群**：从SU(2)推广到SU(3)是走向真实QCD模拟的必要一步，具有直接的理论物理意义。\n- **闭式矩阵元**：对任意格点数给出解析矩阵元，为后续多格点、高维模拟奠定基础，具有可扩展性。\n- **对量子模拟社区的价值**：哈密顿量格点方法（包括量子模拟路线）需要高效基表示来降低量子比特/经典资源需求，该工作提供了具体可行的方案。\n- **精度指标令人信服**：\\(10^{-6}\\)–\\(10^{-8}\\) 的相对误差在弱耦合区非常突出，展示了方法的实用性。\n\n## 方向标签\n- Lattice QCD\n- Quantum simulation\n- Hamiltonian lattice gauge theory\n- Non-Abelian gauge theory\n\n## 阅读优先级\n★★★★☆（4星）\n\n理由：该论文直接针对哈密顿量格点规范理论走向连续极限的核心技术难题，方法清晰、结果定量且令人信服，对SU(3)/QCD哈密顿量模拟和量子模拟路线都有重要参考价值。扣一星是因为目前验证限于单格点（one-plaquette）问题，多格点、高维及动力学费米子等实际QCD场景的适用性仍需后续工作检验。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-18T05:45:15.058394"
+  },
+  {
+    "id": "2612.29381v1",
+    "title": "3+1d SU(3) Yang-Mills with the theta-term using neural-network quantum states",
+    "authors": [
+      "Joshua Lin",
+      "Jane Kim",
+      "Alessandro Lovato",
+      "Yong Zhao"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.29381v1",
+    "published": "2026-12-17T18:49:27Z",
+    "abstract": "Understanding the $θ$-dependence of QCD is crucial for QCD axion phenomenology. Including the $θ$-term in conventional Euclidean lattice QCD calculations leads to a sign problem, making calculations at nonzero $θ$ challenging. An alternative is provided by the Hamiltonian formulation. However, existing approaches based on exact diagonalisation and quantum computing have been limited to small volumes and severe truncations of the Hilbert space. We instead employ variational Monte Carlo methods, which circumvent the sign problem associated with the complex Euclidean action, to study $\\mathrm{SU}(3)$ Yang--Mills theory directly at nonzero $θ$. We parametrise the wave function using neural-network quantum states (NQS), replacing an explicit linear Hilbert-space truncation with a nonlinear variational manifold over continuous $\\mathrm{SU}(3)$ gauge degrees of freedom. We demonstrate for the first time systematically controlled NQS parametrisations of $3+1$d $\\mathrm{SU}(3)$ lattice gauge theory and present a pathway towards Hamiltonian calculations of $θ$-dependent physical quantities.",
+    "summary": {
+      "raw": "## 一句话结论\n\n本文首次实现了用神经网络量子态（NQS）对3+1维SU(3)格点规范理论在非零θ角下的系统性可控变分蒙特卡洛计算，绕开了欧几里得符号问题，为哈密顿量框架下研究θ依赖物理量开辟了可行路径。\n\n## 研究问题\n\nQCD的θ依赖对轴子唯象学至关重要，但在传统欧几里得格点QCD中引入θ项会导致符号问题（复作用量），使非零θ计算极为困难。哈密顿量框架虽可规避符号问题，但现有方法（精确对角化、量子计算）受限于小体积和希尔伯特空间的严重截断。作者想解决的核心问题是：**如何在3+1维SU(3)格点规范理论中，以系统可控的方式直接计算非零θ下的物理量，同时避免符号问题和指数级希尔伯特空间截断。**\n\n## 方法\n\n- **框架**：哈密顿量形式的3+1维SU(3)格点Yang-Mills理论，直接在非零θ下工作。\n- **核心算法**：变分蒙特卡洛（VMC），规避复欧几里得作用量的符号问题。\n- **波函数参数化**：神经网络量子态（NQS），用连续SU(3)规范自由度上的非线性变分流形替代显式线性希尔伯特空间截断。\n- **关键创新**：展示了系统性可控的NQS参数化方案（而非ad hoc截断），使变分误差可控。\n\n## 主要结果\n\n1. **首次**在3+1维SU(3)格点规范理论中实现了系统性可控的NQS参数化。\n2. 证明了NQS+VMC可以在连续SU(3)规范自由度上有效表示波函数，无需显式截断希尔伯特空间。\n3. 给出了通向哈密顿量框架下计算θ依赖物理量的路径（pathway），即该方法可推广到非零θ的物理量计算。\n4. 注意：摘要中尚未给出具体的θ依赖物理量数值结果（如拓扑荷分布、弦张力θ依赖等），主要贡献在于方法论的建立与可行性验证。\n\n## 为什么值得关注\n\n- **解决长期瓶颈**：θ项符号问题是格点QCD的核心难题之一，直接影响轴子物理、强CP问题等BSM研究。本文提供了一条不依赖符号问题规避技巧（如重加权、解析延拓）的直接计算路径。\n- **方法学突破**：将NQS从量子多体/凝聚态领域成功推广到非阿贝尔格点规范理论（SU(3)，3+1维），且强调\"系统性可控\"，这对NQS在规范理论中的可信度至关重要。\n- **与量子计算互补**：当前量子模拟受限于比特数和门保真度，VMC+NQS在经典计算上提供了近期可实现的替代方案。\n- **为后续铺路**：明确了从方法验证到物理量计算的路线图，对轴子唯象学和强CP问题的格点研究有直接推动作用。\n\n## 方向标签\n\n- Lattice QCD\n- Machine Learning\n- BSM（轴子/强CP）\n- Hamiltonian formulation\n- Variational Monte Carlo\n\n## 阅读优先级\n\n★★★★☆（4星）\n\n**理由**：这是一篇方法学论文，核心贡献在于首次将NQS系统性应用于3+1维SU(3)规范理论并给出可控参数化方案，对格点QCD和机器学习交叉领域有较高参考价值。扣一星是因为摘要中尚未展示具体的θ依赖物理量数值结果，物理结论的实质性影响有待全文验证。如果你关注符号问题、轴子物理或NQS在规范理论中的应用，建议优先阅读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-18T05:45:20.164716"
+  },
+  {
+    "id": "2612.29370v1",
+    "title": "False vacuum decay near a tricritical point on quantum hardware",
+    "authors": [
+      "Joana Fraxanet",
+      "James Ingoldby",
+      "Michael Spannowsky",
+      "Simon Williams",
+      "Matthew Wingate"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.29370v1",
+    "published": "2026-12-17T18:45:24Z",
+    "abstract": "False-vacuum decay is a paradigmatic non-perturbative phenomenon whose real-time dynamics remain challenging to simulate classically. Quantum computers offer a promising alternative, but resolving these dynamics on noisy hardware requires careful validation. The O'Brien-Fendley spin chain provides a controlled setting to test semiclassical predictions and assess the capabilities of present-day quantum processors. The model supports a phase with three coexisting vacua, near to its tricritical point, whose degeneracy is lifted by a longitudinal symmetry-breaking magnetic field to produce metastable states. We show using tensor-network simulations that the decay rates exhibit the expected semiclassical scaling, consistent with predictions based on an independently calculated kink mass. We implement the corresponding Trotterised dynamics on an IBM quantum processor using 80 qubits. Benchmarking the hardware results against TDVP and noiseless Trotterised tensor-network simulations distinguishes Trotterisation errors from hardware noise and identifies the limitations imposed by circuit depth. Among the error-mitigation techniques tested, operator decoherence renormalisation substantially improves agreement with noiseless circuit simulations, enabling the hardware measurements to resolve how false-vacuum dynamics depends on the magnetic field strength.",
+    "summary": {
+      "raw": "## 一句话结论\n\n该论文在 O'Brien-Fendley 自旋链的三临界点附近，用张量网络验证了假真空衰变率的半经典标度行为，并在 80 量子比特的 IBM 量子处理器上实现了 Trotter 化实时动力学模拟，通过算子退相干重整化等误差缓解技术，成功分辨出假真空动力学对磁场强度的依赖。\n\n## 研究问题\n\n作者想解决的核心问题是：**如何在含噪声的当前量子硬件上可靠地模拟假真空衰变的实时非微扰动力学，并区分硬件噪声与 Trotter 化误差**。具体而言：\n\n1. 假真空衰变是典型的非微扰实时现象，经典方法难以模拟；\n2. 量子计算机提供了有前景的替代方案，但在噪声硬件上解析这些动力学需要仔细验证；\n3. O'Brien-Fendley 自旋链提供了一个可控的测试平台，可以在三临界点附近研究三个共存真空的相，并通过纵向对称破缺磁场解除简并产生亚稳态；\n4. 需要验证半经典预言（衰变率与独立计算的 kink 质量之间的标度关系）是否成立，并评估当前量子处理器的能力与局限。\n\n## 方法\n\n- **模型**：O'Brien-Fendley 自旋链，位于其三临界点附近，支持三个共存真空的相；通过纵向对称破缺磁场解除真空简并，产生亚稳态，从而研究假真空衰变。\n- **经典数值技术**：\n  - 张量网络模拟（tensor-network simulations）用于计算衰变率并检验半经典标度；\n  - 独立计算 kink 质量，作为半经典预言的输入；\n  - TDVP（时间依赖变分原理）模拟；\n  - 无噪声 Trotter 化张量网络模拟，作为硬件结果的基准。\n- **量子硬件实现**：\n  - 在 IBM 量子处理器上使用 **80 个量子比特**实现对应的 Trotter 化动力学；\n  - 将硬件结果与 TDVP 及无噪声 Trotter 化张量网络模拟进行基准对比，以区分 Trotter 化误差与硬件噪声；\n  - 识别电路深度带来的限制；\n  - 测试多种误差缓解技术，其中**算子退相干重整化（operator decoherence renormalisation）**显著改善了与无噪声电路模拟的一致性。\n\n## 主要结果\n\n1. **张量网络模拟证实了半经典标度**：假真空衰变率表现出预期的半经典标度行为，与基于独立计算的 kink 质量所做的预言一致。\n2. **80 量子比特硬件实现**：在 IBM 量子处理器上成功实现了 Trotter 化实时动力学模拟。\n3. **误差来源的区分**：通过与 TDVP 和无噪声 Trotter 化张量网络模拟的基准对比，能够区分 Trotter 化误差与硬件噪声，并识别出电路深度施加的限制。\n4. **误差缓解效果**：在测试的误差缓解技术中，算子退相干重整化大幅改善了与无噪声电路模拟的一致性。\n5. **物理结果的解析**：经过误差缓解后，硬件测量能够分辨假真空动力学如何依赖于磁场强度。\n\n## 为什么值得关注\n\n1. **非微扰实时动力学的量子模拟验证**：假真空衰变是粒子宇宙学、早期宇宙相变和 BSM 物理中的核心非微扰现象，其实时动力学经典上极难模拟。该工作提供了一个经过仔细验证的量子硬件模拟范例。\n2. **误差区分方法论的贡献**：明确区分 Trotter 化误差与硬件噪声，并系统测试误差缓解技术，对未来量子模拟实验的设计具有方法论指导意义。\n3. **可扩展的基准测试平台**：O'Brien-Fendley 自旋链作为可控测试平台，其半经典预言可独立验证，为评估量子处理器能力提供了清晰的基准。\n4. **对 lattice/QCD 社区的启示**：虽然模型是自旋链而非格点规范理论，但其方法（Trotter 化 + 张量网络基准 + 误差缓解）可直接迁移到格点场论的量子模拟研究中，特别是实时动力学和亚稳态衰变问题。\n5. **80 量子比特规模**：展示了当前量子硬件在中等规模实时动力学模拟上的实际能力与局限。\n\n## 方向标签\n\n- Quantum simulation\n- Tensor network\n- BSM（假真空衰变/相变相关）\n- Lattice field theory methods（Trotter 化、实时动力学）\n\n## 阅读优先级\n\n**★★★★☆（4 星）**\n\n理由：该论文在量子模拟假真空衰变这一重要非微扰实时问题上提供了扎实的验证框架，误差区分与缓解方法具有广泛的方法论价值，80 量子比特的实现展示了当前硬件的实际能力。扣一星是因为模型为自旋链而非直接针对格点规范理论/QCD，且硬件仍受电路深度限制，距离实际 QCD 实时动力学模拟尚有距离。但对关注量子模拟、张量网络和实时非微扰动力学的读者而言，是值得精读的工作。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-18T05:45:25.905689"
+  },
+  {
+    "id": "2612.28805v1",
+    "title": "Quark masses and non-perturbative renormalisation of quark bilinear operators with $N_{f}=2+1+1$ Wilson-clover twisted mass fermions",
+    "authors": [
+      "Constantia Alexandrou",
+      "Simone Bacchio",
+      "Matteo Di Carlo",
+      "Petros Dimopoulos",
+      "Antonio Evangelista",
+      "Jacob Finkenrath",
+      "Roberto Frezzotti",
+      "Giuseppe Gagliardi",
+      "Marco Garofalo",
+      "Bartosz Kostrzewa",
+      "Vittorio Lubicz",
+      "Lorenzo Maio",
+      "Guido Martinelli",
+      "Bhavna Prasad",
+      "Francesco Sanfilippo",
+      "Gregoris Spanoudes",
+      "Cecilia Tarantino"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.28805v1",
+    "published": "2026-12-17T14:37:12Z",
+    "abstract": "We present a non-perturbative computation of the renormalisation constants of quark bilinear operators and of the renormalised quark masses for the lattice QCD setup employed by the Extended Twisted Mass Collaboration (ETMC), with $N_f=2+1+1$ dynamical quarks ($ud$, $s$, $c$) tuned to the isospin-symmetric limit (isoQCD). The renormalisation constants are computed in the mass-independent RI'-MOM scheme, starting from a set of $N_f=4$ gauge ensembles with mass-degenerate sea quarks, generated at five bare gauge couplings matching those of the $N_f=2+1+1$ isoQCD ensembles. Particular care is devoted to controlling and subtracting hadronic contaminations affecting the RI'-MOM estimators, as well as to removing residual lattice artefacts, allowing us to reach sub-percent precision for the renormalisation constants of the quark field and of the axial and vector currents, and $\\mathcal{O}(1\\%)$ precision for those of the pseudoscalar, scalar, and tensor bilinears. For the scale- and scheme-independent quantities $Z_V$, $Z_A$, and $Z_S/Z_P$, we additionally employ hadronic methods and cross-check the two sets of results, finding the differences at finite lattice spacing to be consistent with vanishing lattice artefacts in the continuum limit. Exploiting this comprehensive control of systematic effects, we combine two complementary determinations of the mass renormalisation constant to obtain the renormalised $ud$, $s$, and $c$ quark masses in the $\\overline{\\text{MS}}$ scheme with a precision of about $2\\%$: ${m_{ud}(4\\,{\\rm GeV}^2)=3.363\\,(71)\\,{\\rm MeV}}$, ${m_{s}(4\\,{\\rm GeV}^2)=93.0\\,(1.9)\\,{\\rm MeV}}$, and ${m_{c}(9\\,{\\rm GeV}^2)=983\\,(17)\\,{\\rm MeV}}$. We also obtain the renormalisation-independent quark-mass ratios ${m_s/m_{ud}=27.384\\,(33)}$ and ${m_c/m_s=11.666\\,(61)}$, with a precision of a few permille.",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇论文对 ETMC 的 $N_f=2+1+1$ Wilson-clover twisted mass 格点 QCD 设置进行了系统的非微扰重整化，给出了亚百分比精度的重整化常数以及约 2% 精度的 $\\overline{\\text{MS}}$ 方案 $ud$、$s$、$c$ 夸克质量。\n\n## 研究问题\n\n作者想解决的核心问题是：在 ETMC 的 $N_f=2+1+1$（$ud$、$s$、$c$ 动力学夸克）isoQCD 格点设置下，如何以可控的系统误差非微扰地确定夸克双线性算符的重整化常数，并由此得到高精度的重整化夸克质量。具体难点包括：\n\n1. RI'-MOM 方案中强子污染（hadronic contaminations）的控制与扣除；\n2. 残余格点伪影（lattice artefacts）的去除；\n3. 质量无关（mass-independent）重整化方案在 $N_f=4$ 简并海夸克系综上的实施，并匹配到 $N_f=2+1+1$ isoQCD 系综；\n4. 对 scale- 和 scheme-无关量（$Z_V$、$Z_A$、$Z_S/Z_P$）用强子方法交叉检验；\n5. 结合两种互补的质量重整化常数确定方法，得到 $\\overline{\\text{MS}}$ 方案下的夸克质量。\n\n## 方法\n\n- **格点设置**：ETMC 的 $N_f=2+1+1$ Wilson-clover twisted mass 费米子，动力学夸克为 $ud$、$s$、$c$，调至同位旋对称极限（isoQCD）。\n- **重整化方案**：在 mass-independent RI'-MOM 方案中计算重整化常数。\n- **系综**：使用一组 $N_f=4$ 质量简并海夸克的规范系综，在五个裸规范耦合下生成，与 $N_f=2+1+1$ isoQCD 系综的裸耦合匹配。\n- **系统误差控制**：\n  - 重点控制和扣除影响 RI'-MOM 估计量的强子污染；\n  - 去除残余格点伪影；\n  - 对 $Z_V$、$Z_A$、$Z_S/Z_P$ 额外使用强子方法，并与 RI'-MOM 结果交叉检验，检验有限格距下的差异是否与连续极限中格点伪影消失一致。\n- **质量确定**：结合两种互补的质量重整化常数确定方法，得到 $\\overline{\\text{MS}}$ 方案下的 $ud$、$s$、$c$ 夸克质量，并给出重整化无关的质量比。\n\n## 主要结果\n\n1. **重整化常数精度**：\n   - 夸克场、轴矢流和矢量流重整化常数达到亚百分比精度；\n   - 赝标量、标量和张量双线性算符的重整化常数达到 $\\mathcal{O}(1\\%)$ 精度。\n\n2. **交叉检验**：$Z_V$、$Z_A$、$Z_S/Z_P$ 的强子方法与 RI'-MOM 结果在有限格距下的差异与连续极限中格点伪影消失一致。\n\n3. **$\\overline{\\text{MS}}$ 方案夸克质量**（约 2% 精度）：\n   - $m_{ud}(4\\,\\text{GeV}^2) = 3.363(71)\\,\\text{MeV}$\n   - $m_s(4\\,\\text{GeV}^2) = 93.0(1.9)\\,\\text{MeV}$\n   - $m_c(9\\,\\text{GeV}^2) = 983(17)\\,\\text{MeV}$\n\n4. **重整化无关质量比**（千分之几精度）：\n   - $m_s/m_{ud} = 27.384(33)$\n   - $m_c/m_s = 11.666(61)$\n\n## 为什么值得关注\n\n- **对格点 QCD 社区**：提供了 ETMC $N_f=2+1+1$ twisted mass 设置下完整、系统的重整化常数集合，是该合作组后续物理结果（如强子谱、矩阵元、衰变常数等）的基础输入。\n- **系统误差控制的示范**：对 RI'-MOM 中强子污染和格点伪影的处理方法，以及 RI'-MOM 与强子方法的交叉检验，为其他格点合作组提供了可借鉴的技术路线。\n- **夸克质量精度**：约 2% 精度的 $m_{ud}$、$m_s$、$m_c$ 以及千分之几精度的质量比，对味物理、CKM 矩阵元分析、手征微扰论的低能常数确定等都有直接价值。\n- **$N_f=2+1+1$ 设置的重要性**：包含动力学 charm 夸克的模拟正成为格点 QCD 的标准配置，该工作为该设置下的重整化提供了基准。\n\n## 方向标签\n\n- Lattice QCD\n- Quark masses / Renormalisation\n- Twisted mass fermions\n- $N_f=2+1+1$ dynamical QCD\n\n## 阅读优先级\n\n★★★★☆（4/5）\n\n理由：这是一篇技术性强、系统误差控制扎实的重整化方法学论文，对使用 ETMC 设置或关心格点重整化系统误差的研究者具有直接参考价值；夸克质量结果本身也值得关注。但若读者不涉及 twisted mass 费米子或 RI'-MOM 重整化，其方法细节的普适性相对有限，因此不给满分。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-18T05:45:31.909713"
+  },
+  {
+    "id": "2612.28672v1",
+    "title": "Simulating (3+1)D SU(2) Hamiltonian lattice gauge theory with a topological $θ$-term",
+    "authors": [
+      "Giovanni Cataldi",
+      "Emil Otis Rosanowski",
+      "Pietro Silvi",
+      "Lena Funcke"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.28672v1",
+    "published": "2026-12-17T13:34:43Z",
+    "abstract": "We numerically study the topological $θ$-term in (3+1)D pure SU(2) Yang-Mills theory using a sign-problem-free Hamiltonian lattice formulation, exact diagonalization on a single periodic cube, and minimal field truncation. At strong coupling, the ground state changes from the electric vacuum to winding flux loops at a truncation-dependent level crossing, followed by further crossings, all visible in the electric flux, magnetic energy, and topological charge. We also analyze the entanglement entropy to assess prospects for tensor-network and quantum-computing studies at larger volumes.",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇论文用无符号问题的哈密顿量格点表述和精确对角化，在最小场截断下首次数值研究了(3+1)D纯SU(2) Yang-Mills理论中的拓扑θ项，发现强耦合基态随θ增大经历从电真空到绕数通量环的截断依赖能级交叉，并评估了纠缠熵对张量网络/量子计算扩展的前景。\n\n## 研究问题\n\n作者想解决的核心问题是：如何在(3+1)D SU(2)格点规范理论中**无符号问题地**引入拓扑θ项并进行数值研究。传统欧几里得格点QCD中θ项导致复作用量（符号问题），使得数值模拟极其困难。作者希望在哈密顿量框架下，利用SU(2)的特殊性质（实表示、无符号问题）和小体积精确对角化，探索θ项对基态结构（电通量、磁能、拓扑荷）的影响，并评估该表述向更大体积（张量网络、量子计算）扩展的可行性。\n\n## 方法\n\n- **哈密顿量格点规范理论**：采用Kogut-Susskind型哈密顿量表述，在(3+1)D时空格点上定义SU(2)规范场。\n- **无符号问题表述**：利用SU(2)群表示的特殊性构造拓扑θ项的哈密顿量实现，避免欧几里得路径积分中的复作用量问题。\n- **精确对角化（ED）**：在单个周期性立方体（小体积）上对哈密顿量进行精确对角化。\n- **最小场截断**：对电场/群表示进行最小截断（truncation），并系统研究截断依赖的能级交叉行为。\n- **观测量**：电通量（electric flux）、磁能（magnetic energy）、拓扑荷（topological charge）以及纠缠熵（entanglement entropy）。\n\n## 主要结果\n\n1. **强耦合基态相变**：随着θ增大，基态从电真空（electric vacuum）转变为绕数通量环（winding flux loops）态，表现为截断依赖的能级交叉（level crossing），随后还有进一步的交叉。\n2. **多观测量一致信号**：这些交叉在电通量、磁能和拓扑荷中均清晰可见，说明θ项确实改变了基态的拓扑与通量结构。\n3. **截断依赖性**：能级交叉的位置依赖于场截断，提示需要系统外推或更大截断才能获得连续极限的可靠结论。\n4. **纠缠熵分析**：作者计算了纠缠熵以评估张量网络和量子计算模拟在更大体积下的可行性，为后续扩展提供依据。\n\n## 为什么值得关注\n\n- **拓扑θ项是QCD的核心难题之一**：θ项与强CP问题、轴子物理、以及Yang-Mills理论的非平凡真空结构（如θ真空、禁闭与拓扑荷）密切相关。欧几里得格点QCD因符号问题长期难以直接模拟θ≠0。\n- **哈密顿量+量子模拟路线**：该工作展示了哈密顿量格点表述在规避符号问题上的潜力，与当前量子模拟（quantum simulation）和张量网络（tensor network）研究热点高度契合。\n- **SU(2)作为探路者**：SU(2)是研究非阿贝尔规范理论拓扑性质的理想试验场，其结果可为SU(3) QCD的θ项研究提供方法论基础。\n- **小体积ED的基准价值**：虽然体积小、截断粗，但精确对角化结果为未来更大体积的张量网络/量子算法提供了可对照的基准数据。\n\n## 方向标签\n\n- Lattice QCD\n- Quantum simulation\n- Tensor network\n- Topological θ-term / Strong CP\n\n## 阅读优先级\n\n★★★★☆（4星）\n\n**理由**：该论文直接触及格点规范理论中θ项这一长期难题，方法上采用无符号问题的哈密顿量表述+ED，思路清晰且对量子模拟社区有明确参考价值。扣一星的原因是当前结果限于小体积和最小截断，能级交叉的截断依赖性意味着结论尚属定性/探索性，距离物理连续极限还有距离。对于关注量子模拟、张量网络和拓扑θ项的研究者，这是一篇值得精读的方法论导向论文。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-18T05:45:41.134133"
+  },
+  {
+    "id": "2612.28592v1",
+    "title": "Updated Results of 3+1D Hamiltonian Lattice Gauge Theories with a $θ$-Term",
+    "authors": [
+      "Emil Otis Rosanowski",
+      "Giovanni Cataldi",
+      "M. Cristina Diamantini",
+      "Lena Funcke",
+      "Karl Jansen",
+      "Pietro Silvi",
+      "Carlo A. Trugenberger"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.28592v1",
+    "published": "2026-12-17T13:00:54Z",
+    "abstract": "Simulating the topological $θ$-term of (3+1)D lattice gauge theories is difficult for Monte Carlo methods due to the sign problem, but can be performed using Hamiltonian approaches such as tensor networks, neural quantum states, and quantum simulations. We revisit the Hamiltonian formulation of the (3+1)D lattice $θ$-term derived in [PRD 104, 034504 (2021)] via the transfer-matrix method and correct it by including a previously omitted term proportional to $θ^{2}$. We compare the resulting lattice Hamiltonian with the one obtained by directly discretizing the continuum Hamiltonian and show that both agree in the naive continuum limit. For a pure compact U(1) lattice gauge theory on a single cube, we exactly diagonalize both Hamiltonians and compute observables, including the topological charge and susceptibility. Finally, we discuss a recent proposal that, in the presence of a $θ$-term, compact QED admits a strong-coupling continuum limit described by a string theory.",
+    "summary": {
+      "raw": "## 一句话结论\n这篇论文修正了此前通过转移矩阵方法导出的(3+1)D格点θ项哈密顿量形式（补上了一个被遗漏的∝θ²项），验证了其与连续极限直接离散化结果的一致性，并在单立方体纯紧致U(1)规范理论中做了精确对角化检验。\n\n## 研究问题\n(3+1)D格点规范理论中拓扑θ项的哈密顿量表述此前存在错误——文献[PRD 104, 034504 (2021)]通过转移矩阵方法导出的哈密顿量遗漏了一个正比于θ²的项。作者要解决的核心问题是：\n1. 修正该哈密顿量，补上遗漏的θ²项；\n2. 验证修正后的格点哈密顿量与连续哈密顿量直接离散化的结果在朴素连续极限下是否一致；\n3. 在可精确求解的小系统（单立方体U(1)）上检验两种哈密顿量的物理观测量（拓扑荷、磁化率）；\n4. 讨论θ项存在时紧致QED强耦合连续极限由弦论描述的相关提议。\n\n## 方法\n- **转移矩阵方法**：重新推导(3+1)D格点θ项的哈密顿量表述，修正此前遗漏项。\n- **连续极限对比**：将修正后的格点哈密顿量与连续哈密顿量直接离散化的版本进行解析比较，检验朴素连续极限下的一致性。\n- **精确对角化（ED）**：在单个立方体（single cube）上的纯紧致U(1)格点规范理论中，对两种哈密顿量分别做精确对角化，计算拓扑荷和拓扑磁化率等观测量。\n- **理论讨论**：结合弦论/强耦合连续极限的近期提议进行定性分析。\n\n## 主要结果\n1. **修正了(3+1)D格点θ项哈密顿量**：此前转移矩阵推导遗漏了一个∝θ²的项，补上后得到更新后的哈密顿量。\n2. **连续极限一致性**：修正后的格点哈密顿量与连续哈密顿量直接离散化版本在朴素连续极限下一致，说明修正的正确性。\n3. **单立方体U(1)精确对角化**：对两种哈密顿量计算了拓扑荷与拓扑磁化率，提供了小系统上的定量基准（可用于检验张量网络/神经量子态/量子模拟等方法的精度）。\n4. **讨论了紧致QED在θ项存在下的强耦合连续极限可能由弦论描述**的提议，指出格点哈密顿量框架可用于检验此类非微扰猜想。\n\n## 为什么值得关注\n- **符号问题背景**：θ项在蒙特卡洛方法中导致严重符号问题，(3+1)D是真正物理相关的维度（QCD是3+1D），哈密顿量方法（张量网络、神经量子态、量子模拟）是绕开符号问题的主要路径，而哈密顿量的正确性是一切此类模拟的前提。\n- **修正文献错误**：此前发表的格点θ项哈密顿量有遗漏项，若不修正会导致θ²阶的物理（如拓扑磁化率、θ依赖的真空能）被错误描述，影响后续所有基于该哈密顿量的数值/量子模拟工作。\n- **基准数据**：单立方体精确对角化结果可作为社区检验张量网络/量子算法精度的标准测试用例。\n- **弦论/QED连续极限**：涉及紧致QED是否在θ项下存在弦论描述的强耦合连续极限这一有趣的理论问题，连接格点规范理论与弦论/对偶性研究。\n\n## 方向标签\n- Lattice QCD（格点规范理论，θ项）\n- Quantum simulation（哈密顿量框架，面向量子模拟）\n- Tensor network（哈密顿量方法的主要应用场景之一）\n- 拓扑项/符号问题（θ-term, sign problem）\n\n## 阅读优先级\n★★★★☆（4星）\n\n**理由**：这是一篇技术性修正+验证型论文，对直接从事(3+1)D θ项哈密顿量模拟（张量网络、NQS、量子模拟）的研究者来说是**必读**的——它纠正了已发表哈密顿量的错误，直接影响后续模拟的正确性。对更广泛的格点/QCD社区而言，θ项与符号问题是长期核心难题，本文提供了正确的哈密顿量基础和可复现的小系统基准。扣一星是因为系统规模很小（单立方体ED），尚未展示大规模数值结果，且弦论讨论部分偏定性。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-18T05:45:47.896578"
+  },
+  {
+    "id": "2612.28553v1",
+    "title": "Precision Projection Quantum Monte Carlo for Finite Molecules and Low-Dimensional Materials",
+    "authors": [
+      "Fabian Hildenbrand",
+      "Thomas C. Luu",
+      "Ulf-G. Meißner"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.28553v1",
+    "published": "2026-12-17T12:37:46Z",
+    "abstract": "We present the application of zero temperature micro-canonical Quantum Monte Carlo, also known as projection Quantum Monte Carlo (pQMC), to low-dimensional condensed matter systems. pQMC, such as used in Nuclear Lattice Effective Field Theory, has been applied to nuclear and hadronic physics with great success. Here we build upon the advances, in particular in the treatment of exited states and apply pQMC to selected condensed matter systems: perylene,C$_{20}$, C$_{40}$, C$_{60}$, and the $(7,5)$ carbon nanotube. These examples capture both bipartite and non-bipartite geometries, and we consider both Hubbard onsite and screened Coulomb interactions, as well as non-zero chemical potential $μ$. We demonstrate how pQMC has a much reduced sign problem compared to grand canonical, or determinant, Quantum Monte Carlo for many observables of interest. As simulations are performed at zero temperature, pQMC eliminates the need for any zero-temperature extrapolation and its associated systematic error.",
+    "summary": {
+      "raw": "## 一句话结论\n该论文将核物理中成熟的零温投影量子蒙特卡洛（pQMC）方法系统性地推广到低维凝聚态分子与材料体系，证明其在处理非二分格点、屏蔽库仑相互作用及有限化学势时，相比传统巨正则/行列式QMC具有显著更弱的符号问题，且因直接在零温模拟而消除了温度外推的系统误差。\n\n## 研究问题\n作者想解决的核心问题是：传统巨正则（行列式）量子蒙特卡洛方法在模拟有限分子和低维材料（尤其是非二分几何、存在有限化学势或长程屏蔽库仑相互作用时）面临严重的符号问题，导致大体系或低温下的计算精度和可扩展性受限。同时，有限温度模拟需要向零温外推，引入额外的系统误差。作者希望验证：源自核格点有效场论的零温投影QMC能否作为一种更精确、符号问题更轻的替代方案，应用于凝聚态低维体系。\n\n## 方法\n- **方法框架**：零温微正则投影量子蒙特卡洛（projection QMC, pQMC），源自核格点有效场论（NLEFT）中的技术积累，特别是对激发态处理的改进。\n- **模型与相互作用**：Hubbard onsite相互作用和屏蔽库仑相互作用；考虑非零化学势 μ。\n- **测试体系**：苝（perylene）、C₂₀、C₄₀、C₆₀富勒烯，以及(7,5)碳纳米管——涵盖二分与非二分几何结构。\n- **算法特点**：在零温下直接投影（微正则系综），无需有限温度外推；与巨正则/行列式QMC进行符号问题对比。\n\n## 主要结果\n1. **符号问题显著减轻**：对于所研究的多个可观测量，pQMC的符号问题远弱于巨正则/行列式QMC，使得在传统方法难以处理的参数区域（非二分格点、有限μ、屏蔽库仑）仍可进行可靠计算。\n2. **零温直接模拟**：由于在零温下运行，pQMC完全消除了向零温外推的需要及其伴随的系统误差。\n3. **方法适用性验证**：成功将pQMC应用于涵盖二分/非二分几何、on-site与长程相互作用、有限化学势的多种凝聚态体系，展示了方法的通用性。\n4. **激发态处理**：继承并应用了NLEFT中处理激发态的进展，扩展了pQMC的可观测量范围。\n\n## 为什么值得关注\n- **跨领域方法迁移**：将核物理/格点有效场论中发展的pQMC技术引入凝聚态电子结构问题，体现了格点方法社区之间的方法论互通，可能催生更多交叉应用。\n- **符号问题的实用缓解**：符号问题是QMC应用于强关联费米子体系的核心瓶颈。该工作表明pQMC在非二分几何和有限化学势等困难场景下具有实际优势，对凝聚态QMC社区有直接参考价值。\n- **零温精度优势**：消除了温度外推误差，对于需要高精度基态/低激发态能量的分子和低维材料计算具有重要意义。\n- **对格点场论社区的启示**：pQMC在核格点EFT中的成功经验（如激发态处理、投影技术）可能反向启发格点QCD/有限密度QCD中类似符号问题的应对策略，尤其是在有限化学势下的费米子模拟。\n\n## 方向标签\n- Quantum Monte Carlo\n- Sign problem\n- Low-dimensional materials\n- Nuclear Lattice EFT\n- Zero-temperature projection methods\n\n## 阅读优先级\n★★★★☆（4星）\n\n**理由**：该论文的核心贡献是方法迁移与实用性验证，而非全新算法或颠覆性理论突破。对于从事QMC符号问题、低维强关联体系模拟、或核格点EFT方法发展的研究者具有较高参考价值；但对于格点QCD主流社区（如有限温度QCD、BSM搜索）的直接相关性有限。方法清晰、体系选择有代表性，适合作为pQMC跨领域应用的入门与基准文献阅读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-18T05:45:53.998918"
+  },
+  {
+    "id": "2612.28300v1",
+    "title": "From local bubble nucleation to global conversion: real-time false-vacuum decay in three spatial dimensions",
+    "authors": [
+      "Haiyang Wang",
+      "Ligong Bian"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.28300v1",
+    "published": "2026-12-17T09:58:58Z",
+    "abstract": "We study thermal false-vacuum decay in three spatial dimensions using both Langevin and Hamiltonian lattice dynamics. On each trajectory we record when a growing domain first reaches a reference size (cluster crossing) and when the volume-averaged scalar field reaches a threshold (global conversion). In Langevin simulations, the waiting time for crossing decreases more rapidly with temperature than the subsequent delay between crossing and conversion, while the cluster-crossing and global-conversion rates remain close throughout the temperature scan. Stronger damping slows bubble expansion and lengthens this delay. For Hamiltonian evolution, we prepare initial states from a softly constrained hybrid Monte Carlo ensemble, which is subsequently reweighted to approximate a hard constraint on the return probability. The Hamiltonian crossing rate is comparable to that measured in the Langevin temperature scan. It rises more steeply with temperature, reaching about twice the Langevin rate at the highest temperature. At the reference renormalization scale, the matched one-loop calculation captures the qualitative temperature dependence of the Langevin crossing rate but substantially underestimates its magnitude. Our results demonstrate that comparable decay rates can coexist with markedly different time scales for bubble formation and subsequent growth.",
+    "summary": {
+      "raw": "## 一句话结论\n\n该论文通过三维格点上的Langevin与Hamiltonian实时动力学模拟，揭示了假真空衰变中“气泡成核（cluster crossing）”与“全局转化（global conversion）”两个时间尺度可以显著分离，即使两者对应的速率在温度扫描中保持接近。\n\n## 研究问题\n\n作者想解决的核心问题是：热假真空衰变中，从局部气泡成核到全局相变完成之间的实时动力学过程如何刻画？具体而言：\n\n1. 气泡首次达到参考尺寸的等待时间（cluster crossing）与体积平均标量场达到阈值的时间（global conversion）之间是否存在显著延迟？\n2. 这两个时间尺度对温度、阻尼强度以及动力学类型（Langevin vs. Hamiltonian）的依赖关系如何？\n3. 微扰论（单圈匹配计算）能否定量描述格点模拟中测得的成核速率？\n\n## 方法\n\n- **模型**：三维空间格点上的标量场论，研究热假真空衰变。\n- **Langevin动力学**：在格点上进行含阻尼的随机演化，扫描温度和阻尼强度，记录每条轨迹的cluster crossing时间和global conversion时间。\n- **Hamiltonian动力学**：从软约束的hybrid Monte Carlo（HMC）系综制备初态，随后通过重加权（reweighting）近似实现返回概率的硬约束。\n- **速率提取**：分别定义并测量cluster-crossing速率和global-conversion速率。\n- **理论对比**：在参考重整化标度下进行匹配的单圈（one-loop）计算，与Langevin模拟的crossing速率进行对比。\n\n## 主要结果\n\n1. **两个时间尺度的分离**：在Langevin模拟中，cluster crossing的等待时间随温度下降的速度比crossing到conversion之间的延迟更快；但crossing速率和conversion速率在整个温度扫描范围内保持接近。这表明可比的衰变速率可以与显著不同的气泡形成和生长时间尺度共存。\n2. **阻尼效应**：更强的阻尼减慢气泡膨胀，延长crossing到conversion之间的延迟。\n3. **Hamiltonian vs. Langevin**：Hamiltonian演化的crossing速率与Langevin温度扫描中测得的速率可比，但随温度上升更陡峭，在最高温度处约为Langevin速率的两倍。\n4. **单圈计算的表现**：匹配的单圈计算能定性捕捉Langevin crossing速率的温度依赖趋势，但大幅低估其量级。\n\n## 为什么值得关注\n\n- **对假真空衰变理论的启示**：传统文献常以单一速率描述衰变，本文表明成核与全局转化之间的时间延迟可能很大，这对早期宇宙相变、宇宙弦/畴壁产生等宇宙学场景的时间建模有直接影响。\n- **对格点实时动力学方法论的贡献**：展示了Langevin与Hamiltonian两种实时格点方法在假真空衰变问题上的系统对比，以及软约束HMC+重加权制备初态的技术路线。\n- **对微扰论有效性的检验**：明确指出单圈匹配计算在量级上的失败，提示非微扰格点计算在该问题中的必要性。\n- **对QCD/BSM相变研究的参考价值**：虽然本文是标量场模型，但其方法框架和“速率接近但时间尺度分离”的结论可推广到有限温度QCD相变和BSM电弱相变等更复杂系统的实时动力学研究。\n\n## 方向标签\n\n- Finite temperature\n- BSM\n- Quantum simulation（实时格点动力学）\n- Lattice field theory（标量场）\n\n## 阅读优先级\n\n★★★★☆（4星）\n\n**理由**：该论文对假真空衰变的实时格点模拟提出了清晰且非平凡的新见解（速率接近但时间尺度分离），方法上系统对比了Langevin与Hamiltonian两种方案，并检验了微扰论的有效性。对于从事有限温度相变、早期宇宙学和实时格点动力学的研究者具有较高参考价值。扣一星是因为模型为标量场论而非QCD/规范场，直接推广到QCD相变仍需额外工作，且单圈计算低估量级的具体原因值得更深入分析。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-18T05:46:02.733737"
+  },
+  {
+    "id": "2612.28122v1",
+    "title": "The Yang-Mills Mass Gap and Violation of Non-Abelian Bianchi Identity",
+    "authors": [
+      "Tsuneo Suzuki"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.28122v1",
+    "published": "2026-12-17T07:53:08Z",
+    "abstract": "When the Yang Mills (YM) gauge field contains a line-like singularity of the Dirac type, non-Abelian Bianchi identity is broken and the violation (VNABI) $J_μ(x)$ is found to be equal to Abelian monopole currents $k_μ(x)$ satisfying Abelian conservation conditions. There arise magnetic $(U(1)_m)^3$ kinematical symmetries in $SU(2)$ YM. This note is to review how the YM mass gap is explained mainly on the basis of the works done by the author and his collaborators. In the lattice framework, there are various interesting results showing the finite mass gap. It is possible to prove the existence of the continuum limit with respect to VNABI Abelian monopoles in $SU(2)$ and $SU(3)$ when the block-spin renormalization group and additional smooth gauge fixings reducing lattice artifact monopoles are used. The monopole density $ρ$ and the coupling constants $f_i\\equiv F(i)$ of the infrared effective monopole action are originally a function of the lattice distance $a(β)$, the number of the blocking transformation $n$ and the lattice volume $V$, but they are found to show a clear scaling behavior, that is, $ρ(a(β),n,V)\\to ρ(b=na(β))$ and $f_i(a(β),n,V)\\to f_i(b=na(β))$. In $SU(2)$, $ρ(b)$ and $f_i(b)$ are independent of the additional gauge fixings adopted for suppressing lattice artifact monopoles. Energy-entropy arguments are found to work also in the YM theory when the monopole entropy is evaluated by means of the monopole-loop distribution data.",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇综述性论文主张：Yang-Mills 理论中的质量间隙可以由非阿贝尔 Bianchi 恒等式的破坏（VNABI）及其对应的阿贝尔磁单极子凝聚来解释，并在格点上通过块自旋重整化群证明了 VNABI 阿贝尔磁单极子连续极限的存在性。\n\n## 研究问题\n\n作者想解决的核心问题是：**Yang-Mills 理论的质量间隙从何而来？** 具体而言，作者试图论证：\n\n1. 当 YM 规范场含有 Dirac 型线状奇点时，非阿贝尔 Bianchi 恒等式被破坏，其破坏项 $J_\\mu(x)$ 等于满足阿贝尔守恒条件的阿贝尔磁单极流 $k_\\mu(x)$；\n2. 由此在 $SU(2)$ YM 中产生磁 $(U(1)_m)^3$ 运动学对称性；\n3. 能否在格点框架下，基于 VNABI 阿贝尔磁单极子，证明 $SU(2)$ 和 $SU(3)$ 中连续极限的存在性，并解释有限质量间隙。\n\n## 方法\n\n论文是综述性质，主要基于作者及其合作者的格点工作，涉及以下方法和技术：\n\n- **格点规范理论框架**：在格点上实现 $SU(2)$ 和 $SU(3)$ Yang-Mills 理论。\n- **块自旋重整化群（block-spin RG）**：通过多次阻塞变换（blocking transformation）粗粒化格点，研究红外有效磁单极子作用量的标度行为。\n- **附加光滑规范固定（smooth gauge fixings）**：用于抑制格点伪影磁单极子（lattice artifact monopoles），从而分离出物理的 VNABI 阿贝尔磁单极子。\n- **VNABI 阿贝尔磁单极子分解**：将非阿贝尔场中的 Dirac 型奇点与阿贝尔磁单极流对应起来。\n- **红外有效磁单极子作用量**：提取单极子密度 $\\rho$ 和耦合常数 $f_i \\equiv F(i)$，研究它们对格点间距 $a(\\beta)$、阻塞次数 $n$ 和体积 $V$ 的依赖。\n- **能量-熵论证（energy-entropy arguments）**：利用磁单极子环分布数据评估单极子熵，判断单极子凝聚/禁闭机制。\n\n## 主要结果\n\n1. **VNABI 与阿贝尔磁单极流的等价性**：非阿贝尔 Bianchi 恒等式的破坏项 $J_\\mu(x)$ 等于阿贝尔磁单极流 $k_\\mu(x)$，后者满足阿贝尔守恒条件，从而在 $SU(2)$ YM 中产生磁 $(U(1)_m)^3$ 运动学对称性。\n\n2. **连续极限的存在性**：当使用块自旋 RG 和抑制格点伪影单极子的附加光滑规范固定时，可以证明 $SU(2)$ 和 $SU(3)$ 中 VNABI 阿贝尔磁单极子的连续极限存在。\n\n3. **清晰的标度行为**：单极子密度 $\\rho$ 和红外有效作用量耦合常数 $f_i$ 虽然是 $a(\\beta)$、$n$、$V$ 的函数，但表现出清晰的标度行为：\n   $$\\rho(a(\\beta), n, V) \\to \\rho(b = n a(\\beta)), \\quad f_i(a(\\beta), n, V) \\to f_i(b = n a(\\beta))$$\n\n4. **规范固定无关性**：在 $SU(2)$ 中，$\\rho(b)$ 和 $f_i(b)$ 与用于抑制格点伪影单极子的附加规范固定选择无关，说明结果是物理的而非规范伪影。\n\n5. **能量-熵论证适用**：在 YM 理论中，用磁单极子环分布数据评估单极子熵后，能量-熵论证同样成立，支持磁单极子机制解释质量间隙。\n\n6. **格点上多种结果表明有限质量间隙**：综述指出格点框架下有多项有趣结果支持有限质量间隙的存在。\n\n## 为什么值得关注\n\n- **质量间隙问题的重要性**：Yang-Mills 质量间隙是千禧年大奖难题之一，也是理解强相互作用非微扰动力学的核心。任何从第一性原理格点出发的机制性解释都具有重要意义。\n- **磁单极子机制的格点证据**：该工作将 't Hooft 的阿贝尔投影/磁单极子禁闭图像与 VNABI 联系起来，并给出可检验的格点标度行为，为“磁单极子凝聚导致质量间隙”提供了具体的数值框架。\n- **连续极限的严格性尝试**：通过块自旋 RG 证明 VNABI 单极子连续极限的存在，是朝向严格化格点结果的重要一步。\n- **对 $SU(2)$ 和 $SU(3)$ 均适用**：覆盖了从玩具模型到更接近 QCD 的规范群，增强了结论的普适性。\n- **方法学价值**：块自旋 RG + 光滑规范固定 + 单极子作用量标度分析的技术组合，对其他格点拓扑缺陷研究有借鉴意义。\n\n需要注意：这是一篇以作者自身工作为主的综述/观点性文章，其核心主张（VNABI 磁单极子解释质量间隙）在社区中并非共识，读者应结合独立文献批判性评估。\n\n## 方向标签\n\n- Lattice QCD\n- Confinement / Mass Gap（禁闭与质量间隙）\n- Topological defects / Monopoles（拓扑缺陷/磁单极子）\n- Renormalization Group（重整化群）\n\n## 阅读优先级\n\n**★★★☆☆（3/5）**\n\n理由：如果你关注禁闭机制、磁单极子、VNABI 或格点拓扑缺陷，这篇综述值得一读，能快速了解作者团队的完整论证链条和标度结果。但它是作者自身工作的综述，观点性强、非共识性主张较多，且缺少与其他主流解释（如中心涡旋、DV 机制等）的系统对比。对一般格点/QCD 研究者而言属于“了解特定研究方向”的参考读物，而非必读核心文献。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-18T05:46:13.191653"
+  },
+  {
+    "id": "2612.27410v1",
+    "title": "Deconfined quantum critical points on the fuzzy sphere: absence of symmetric fixed points in the SO(5) nonlinear sigma model with Wess-Zumino-Witten term",
+    "authors": [
+      "Lidia Stocker",
+      "Emilie Huffman",
+      "Johannes S. Hofmann"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.27410v1",
+    "published": "2026-12-16T19:07:32Z",
+    "abstract": "Deconfined quantum criticality describes continuous quantum phase transitions between states that spontaneously break different symmetries and are therefore incompatible with the conventional Landau paradigm. Its archetypal realization is the Néel antiferromagnet to valence bond solid (VBS) transition, whose putative continuity remains unresolved despite compelling signatures of approximate scale invariance and an emergent $\\mathrm{SO}(5)$ symmetry unifying the Néel and VBS order parameters. Among the leading field-theory candidates for the Néel--VBS transition is the nonlinear sigma model with a Wess--Zumino--Witten term. Here, we study its $ \\mathrm{SO}(5) \\cong \\mathrm{Sp}(2)/\\mathbb{Z}_2$ realization, relevant to the Néel--VBS transition, together with its extension to a family of $\\mathrm{Sp}(N)$ models. Using a fuzzy-sphere regularization and hybrid Monte Carlo, we access large system sizes up to $N_{orb} = 193$. From a finite-size renormalization group (RG) construction, we calculate the beta function and find no symmetric real fixed point for $\\mathrm{Sp}(2)$, but instead an extended regime of slow flow for the couplings and system sizes studied. In contrast, higher-$\\mathrm{Sp}(N)$ models exhibit a pair of real fixed points whose evolution with $N$ is consistent with a fixed-point collision between $N=2$ and $N=4$. This suggests a pair of complex fixed points controls the RG flow of the $\\mathrm{SO}(5)$-symmetric model, explaining the apparent scale invariance and emergent $\\mathrm{SO}(5)$ symmetry observed in the Néel--VBS transition.",
+    "summary": {
+      "raw": "## 一句话结论\n\n该论文用模糊球面正则化和混合蒙特卡洛方法研究 SO(5) 非线性 sigma 模型（含 WZW 项），发现 Sp(2) 情形下不存在对称实不动点，而是存在缓慢流动区域；结合 Sp(N) 家族中不动点碰撞的证据，提出 SO(5) 模型的 RG 流由一对复不动点控制，从而解释了 Néel–VBS 转变中观测到的近似标度不变性和涌现 SO(5) 对称性。\n\n## 研究问题\n\n作者想解决的核心问题是：**Néel 反铁磁体到价键固体（VBS）的退禁闭量子临界点（DQC）是否真的连续？** 具体而言，含 Wess–Zumino–Witten 项的非线性 sigma 模型（NLσM）是描述该转变的主要场论候选之一，但其 SO(5) ≅ Sp(2)/ℤ₂ 实现是否存在对称实不动点，此前并无定论。作者希望通过模糊球面正则化直接计算 beta 函数，判定 Sp(2) 模型是否存在实不动点，并借助 Sp(N) 家族的不动点演化来理解 SO(5) 模型的 RG 流结构。\n\n## 方法\n\n- **模型**：含 WZW 项的 SO(5) ≅ Sp(2)/ℤ₂ 非线性 sigma 模型，并推广到 Sp(N) 家族模型。\n- **正则化**：模糊球面（fuzzy sphere）正则化，将连续场论映射到有限维矩阵模型，保持 SO(5)/Sp(N) 对称性。\n- **算法**：混合蒙特卡洛（Hybrid Monte Carlo, HMC）进行数值模拟。\n- **系统尺寸**：最大达到 N_orb = 193，属于该框架下较大的系统尺寸。\n- **分析技术**：基于有限尺寸重整化群（finite-size RG）构造计算 beta 函数，通过耦合常数随系统尺寸的流动行为判断不动点的存在性与性质。\n\n## 主要结果\n\n1. **Sp(2)（即 SO(5)）模型中没有对称实不动点**：beta 函数计算未发现实的不动点，而是在所研究的耦合和系统尺寸范围内出现一个延展的“缓慢流动”区域（extended regime of slow flow）。\n2. **更高 Sp(N) 模型存在一对实不动点**：Sp(N)（N > 2）模型中存在一对实不动点，其随 N 的演化与 N=2 和 N=4 之间的不动点碰撞（fixed-point collision）一致。\n3. **复不动点解释**：综合以上结果，作者推断 SO(5) 模型的 RG 流由一对**复不动点**控制——实不动点在 N=2 以下已碰撞湮灭为复共轭对。这自然解释了 Néel–VBS 转变中观测到的近似标度不变性和涌现 SO(5) 对称性：系统在缓慢流动区域中表现出“准临界”行为，而非真正的实不动点临界性。\n\n## 为什么值得关注\n\n- **对 DQC 争议的直接贡献**：Néel–VBS 转变的连续性问题是凝聚态和格点场论中持续二十余年的核心争议。该工作提供了场论层面的数值证据，表明 SO(5) NLσM 本身不存在实不动点，支持“近似标度不变性源于复不动点附近的慢流动”这一解释，而非真正的连续临界点。\n- **方法学意义**：模糊球面 + HMC + 有限尺寸 RG 的 beta 函数计算为研究三维场论不动点结构提供了非微扰工具，可推广到其他对称性破缺模型。\n- **对格点/QCD 社区的启示**：不动点碰撞与复不动点的概念在 QCD 相图（如临界端点搜索）和 BSM 共形窗口研究中同样重要；该工作展示了如何用模糊球面方法探测这类结构。\n- **对涌现对称性的理解**：解释了为何数值模拟中看到近似 SO(5) 对称性和标度不变性，却难以确认真正的临界点——这对解释格点模拟中的“伪临界”现象具有普遍参考价值。\n\n## 方向标签\n\n- Lattice field theory（格点场论）\n- Quantum criticality / DQC（量子临界性）\n- Fuzzy sphere regularization（模糊球面正则化）\n- Renormalization group（重整化群）\n- Condensed matter field theory（凝聚态场论）\n\n## 阅读优先级\n\n★★★★☆（4/5）\n\n**理由**：该论文直接针对 DQC 连续性问题这一长期争议，方法新颖（模糊球面 + beta 函数计算），结果具有明确的理论解释力（复不动点机制），对格点场论和凝聚态理论研究者均有较高参考价值。扣一星的原因是：结论依赖有限尺寸 RG 构造和数值外推，复不动点的推断是间接的（通过 Sp(N) 家族演化外推），且尚未被独立方法验证；此外模糊球面正则化与三维连续场论的对应关系仍需更多系统性检验。对于关注量子临界性、涌现对称性或格点非微扰方法的读者，属于必读级别。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-18T05:46:22.947075"
+  },
+  {
+    "id": "2612.27362v1",
+    "title": "From Quantum Integrability to Gravity",
+    "authors": [
+      "Martina Bártová",
+      "Samuel Valach"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.27362v1",
+    "published": "2026-12-16T19:00:03Z",
+    "abstract": "In this paper we introduce a structural correspondence between certain quantum integrable lattice systems and semi-classical gravity. The lattice systems in question are a special class of integrable models with underlying Onsager algebra. By representing the Onsager generators as covariant derivatives, we map the defining conditions of the algebra into a generalized Klein-Gordon equation for the Riemannian curvature tensor in the semi-classical gravity. We solve these conditions in Minkowski, AdS$_3$ and dS$_3$ spacetimes and for the planar AdS black hole, where, for a natural class of solutions, the Onsager generators are isometry generators. In the curved examples, the tower of commuting charges seemingly collapses. We show that the charges nevertheless remain linearly independent over $\\mathbb{C}$, and that the quantum Ising chain exhibits the same collapse within its momentum blocks, with spacetime playing the role of the Brillouin zone and the gravitational transfer matrix reproducing Onsager's dispersion relation. For the BTZ black hole, the Ising couplings are set by the left and right temperatures, the Brillouin zone becomes the region between the black hole horizons, and the critical point is the non-rotating black hole.",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇论文提出并论证了：一类具有 Onsager 代数结构的量子可积格点模型，可以通过将 Onsager 生成元表示为协变导数，映射为半经典引力中黎曼曲率张量所满足的广义 Klein-Gordon 方程，从而在量子可积性与引力之间建立结构性对应。\n\n## 研究问题\n\n作者想解决的核心问题是：量子可积格点系统（特别是以 Onsager 代数为底层结构的模型，如量子 Ising 链）与半经典引力之间是否存在一种精确的结构性对应？具体而言：\n\n1. 能否把 Onsager 代数的定义条件\"翻译\"成引力背景中曲率张量满足的微分方程？\n2. 这种对应在 Minkowski、AdS₃、dS₃ 以及平面 AdS 黑洞等具体时空中如何实现？\n3. 在弯曲时空中，可积模型通常的\"对易荷塔\"（tower of commuting charges）似乎会坍缩——这是否意味着可积性丧失？还是说荷仍然线性独立？\n4. 黑洞热力学（如 BTZ 黑洞的左右温度）能否与 Ising 模型的耦合常数、Brillouin 区、临界点等概念对应起来？\n\n本质上，作者试图回答：**量子可积性（Onsager 代数）是否是半经典引力方程的一种\"代数编码\"？**\n\n## 方法\n\n本文是理论/数学物理分析，不涉及数值模拟或格点 QCD 计算。主要方法包括：\n\n1. **代数表示方法**：将 Onsager 代数的生成元表示为协变导数（covariant derivatives），把代数的定义关系（交换/反对易关系）转化为黎曼曲率张量的广义 Klein-Gordon 方程。这是核心的\"字典\"构造。\n\n2. **具体时空求解**：在以下背景中求解上述方程：\n   - Minkowski 时空\n   - AdS₃\n   - dS₃\n   - 平面 AdS 黑洞\n   - BTZ 黑洞\n\n3. **对称性分析**：证明在一类自然解中，Onsager 生成元恰好是等距变换（isometry）生成元。\n\n4. **荷的线性独立性分析**：尽管在弯曲时空中对易荷塔\"看似坍缩\"，作者通过线性代数论证这些荷在 ℂ 上仍线性独立。\n\n5. **与量子 Ising 链的类比**：将量子 Ising 链在动量块内的\"坍缩\"现象与引力情形对比，建立如下对应：\n   - 时空 ↔ Brillouin 区\n   - 引力转移矩阵 ↔ Onsager 色散关系\n   - BTZ 黑洞的左右温度 ↔ Ising 耦合常数\n   - 黑洞视界之间的区域 ↔ Brillouin 区\n   - 非旋转黑洞 ↔ 临界点\n\n6. **解析推导为主**，无格点数值模拟、无 Monte Carlo、无张量网络计算。\n\n## 主要结果\n\n1. **结构性对应被建立**：Onsager 代数的定义条件可以精确映射为半经典引力中黎曼曲率张量的广义 Klein-Gordon 方程。这给出了一种从量子可积格点模型\"读出\"引力方程的系统方法。\n\n2. **多时空中的解**：在 Minkowski、AdS₃、dS₃ 和平面 AdS 黑洞背景中均找到了解；对于自然类解，Onsager 生成元就是时空的等距生成元。\n\n3. **荷塔坍缩但荷仍线性独立**：在弯曲时空例子中，对易荷塔表面上坍缩（不再像平直情形那样给出无穷多独立对易荷），但作者证明这些荷在 ℂ 上仍线性独立。量子 Ising 链在动量块内表现出同样的坍缩行为，说明这不是可积性丧失，而是弯曲/动量块结构的自然结果。\n\n4. **Ising-引力字典**：时空扮演 Brillouin 区的角色；引力转移矩阵重现 Onsager 色散关系。\n\n5. **BTZ 黑洞的精确对应**：Ising 耦合由左右温度设定；Brillouin 区变为黑洞两视界之间的区域；临界点对应非旋转黑洞。这给出了黑洞热力学参数与可积模型参数之间的定量对应。\n\n## 为什么值得关注\n\n1. **对可积性格点模型社区**：本文表明 Onsager 代数不仅仅是可积模型的代数工具，它可能编码了半经典引力的几何信息。这为理解量子 Ising 链等模型的\"隐藏几何\"提供了新视角，也可能启发新的可积模型构造。\n\n2. **对量子引力/全息社区**：AdS₃/CFT₂ 背景下，BTZ 黑洞与二维可积模型的对应（温度↔耦合、视界↔Brillouin 区）为全息对偶提供了新的可积性视角。虽然这不是标准的 AdS/CFT 构造，但\"可积性作为引力方程代数编码\"的想法与近年关于引力中隐藏对称性、双拷贝、以及可积性在规范/引力理论中作用的研究方向相呼应。\n\n3. **对格点场论方法论的潜在启示**：虽然本文不涉及格点 QCD 数值计算，但\"用代数结构（Onsager 代数）编码几何/曲率\"的思路，与格点场论中通过代数/对称性约束来构造理论的精神一致。若未来能将此类对应推广到更高维或更一般的格点模型，可能为格点引力或离散几何提供新工具。\n\n4. **对黑洞热力学的概念贡献**：BTZ 黑洞温度与 Ising 耦合的对应、非旋转黑洞作为临界点，这些类比如果被进一步严格化，可能为理解黑洞相变与可积模型临界现象之间的联系提供新线索。\n\n5. **诚实评价**：本文属于数学物理/理论物理的探索性工作，其\"对应\"目前主要是结构性的代数映射，尚未给出动力学层面的完整等价性证明，也未涉及数值验证。其对 QCD 格点社区的直接相关性有限，但对可积性、量子引力与统计模型的交叉领域有概念性价值。\n\n## 方向标签\n\n- Quantum integrability（量子可积性）\n- AdS₃/CFT₂ 与全息\n- Black hole thermodynamics（黑洞热力学）\n- Mathematical physics / 代数结构\n- 统计模型与量子 Ising 链\n\n（注：本文不涉及 Lattice QCD、BSM、Quantum simulation、Machine Learning、Tensor network 或 Finite temperature 格点计算，故不选这些标签。）\n\n## 阅读优先级\n\n**★★★☆☆（3/5）**\n\n**理由**：\n\n- **值得读**：如果你关心量子可积性与引力/全息之间的结构性联系、Onsager 代数的几何解释、或 BTZ 黑洞与可积模型的类比，本文提供了新颖且具体的构造，代数映射清晰，多时空求解有一定技术含量。\n- **不必优先读**：如果你的核心工作是格点 QCD 数值计算、张量网络算法、或有限温度格点场论，本文与你的日常研究距离较远——它没有格点算法、没有数值结果、没有 QCD 相关应用。\n- **阅读建议**：重点读引言中关于 Onsager 代数与协变导数对应的构造、BTZ 黑洞对应的部分，以及关于荷线性独立性的论证；技术细节（各时空中的具体解）可按需查阅。整体属于\"概念启发型\"而非\"工具直接可用型\"论文。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-18T05:46:37.400187"
   }
 ]
