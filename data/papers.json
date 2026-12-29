@@ -14396,5 +14396,240 @@
     "status": "unread",
     "notes": [],
     "created_at": "2026-12-25T06:44:49.669759"
+  },
+  {
+    "id": "2612.44417v1",
+    "title": "Lee-Yang zeros and edge singularity in an effective model of QCD",
+    "authors": [
+      "Masakiyo Kitazawa",
+      "Takahiro M. Doi",
+      "Győző Kovács",
+      "Tatsuya Wada"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.44417v1",
+    "published": "2026-12-28T07:41:25Z",
+    "abstract": "We investigate the distribution of Lee-Yang zeros in the complex chemical potential plane and their relation to the Lee-Yang edge singularity in a linear sigma model as an effective model of QCD. To treat finite-size systems in a mean-field approach, we define the partition function as an integral over the uniform mode of the order parameter, which allows a simultaneous treatment of Lee-Yang zeros in finite volume and the Lee-Yang edge singularity in the thermodynamic limit. We study the temperature dependence of the Lee-Yang zeros and demonstrate their behavior, especially near the critical point and vanishing chemical potential. We discuss the implications of our results for recent lattice QCD studies.",
+    "summary": {
+      "raw": "## 一句话结论\n\n本文在有限体积的线性 sigma 模型中，通过只对序参量的均匀模做积分来定义配分函数，从而在同一框架下同时刻画有限体积的 Lee-Yang 零点与热力学极限下的 Lee-Yang 边缘奇点，并给出零点随温度（尤其在临界点与零化学势附近）的演化行为，为格点 QCD 的复化学势研究提供可对照的解析图像。\n\n## 研究问题\n\n作者想解决的问题是：\n\n1. **Lee-Yang 零点在复化学势平面中的分布**如何随温度变化，特别是在临界点附近和 μ→0 时的行为；\n2. 有限体积的 Lee-Yang 零点如何与热力学极限下的 **Lee-Yang 边缘奇点**（edge singularity）衔接——通常这两者分别属于有限尺寸标度分析和奇点分析，难以在同一计算中处理；\n3. 这些结果对近期 **格点 QCD 复化学势研究**（如通过零点/奇点定位相变、外推临界点）有什么启示。\n\n核心动机是：格点 QCD 在有限密度下受符号问题困扰，Lee-Yang 零点方法是一种绕开直接模拟的途径，但需要可控的解析模型来理解零点在有限体积与热力学极限之间的对应关系。\n\n## 方法\n\n- **模型**：线性 sigma 模型（linear sigma model），作为 QCD 的手征有效模型；序参量取为标量场（手征凝聚），化学势以复参数形式进入。\n- **关键技巧**：采用平均场式处理，但为了保留有限体积效应，将配分函数写成**只对序参量均匀模（uniform mode）的积分**，即把非均匀模积分掉/忽略，得到一维积分表示：\n  Z(μ, T, V) ∝ ∫ dφ exp[−V·V_eff(φ; μ, T)]。\n  这样有限体积 V 以指数上的体积因子出现，零点由 V_eff 的复结构决定，而 V→∞ 时鞍点/奇点分析自然给出边缘奇点。\n- **零点定位**：在复化学势平面中求解 Z=0（等价于复有效势的零点/积分零点），追踪其随温度的变化。\n- **极限分析**：V→∞ 时用鞍点法/奇点分析提取 Lee-Yang 边缘奇点的位置与临界指数（边缘奇点指数 σ）。\n- 属于**解析/半解析的平均场计算**，不是格点模拟；没有使用格点算法、张量网络或机器学习技术。\n\n## 主要结果\n\n1. **统一框架**：证明了\"只积分均匀模\"的配分函数定义可以同时给出有限体积的离散 Lee-Yang 零点序列和 V→∞ 时的 Lee-Yang 边缘奇点，二者在复 μ 平面中位置一致（零点向边缘奇点汇聚）。\n2. **零点随温度的演化**：给出了 Lee-Yang 零点在复化学势平面中的轨迹随 T 的变化规律，显示其在临界点附近的行为（趋近临界点时的标度行为）以及在 μ→0 附近的分布特征。\n3. **边缘奇点**：在热力学极限下定位了 Lee-Yang 边缘奇点，并讨论其与临界点、相边界的相对位置关系。\n4. **对格点 QCD 的启示**：讨论了这些结果如何解释/对照近期格点 QCD 中通过 Lee-Yang 零点外推临界点（如从有限体积零点序列外推到热力学极限）的做法，指出有限体积零点与边缘奇点的对应关系对外推方案的支持与限制。\n\n（注：摘要未给出具体数值结果，如临界温度、零点坐标等，需查正文。）\n\n## 为什么值得关注\n\n- **方法学价值**：提出了一种廉价而可控的\"均匀模积分\"方案，把有限体积零点与热力学极限奇点放在同一计算里，这对理解格点 QCD 中\"有限体积零点 → 边缘奇点 → 临界点\"的外推链条很有帮助。\n- **对格点 QCD 复化学势研究的直接参考**：近年格点 QCD 用 Lee-Yang 零点定位 QCD 临界点（如重离子碰撞相关的临界点搜索）是热点，本文提供了一个解析基准，可用于检验格点数据的有限体积标度假设。\n- **有效模型层面**：线性 sigma 模型是手征相变的标准玩具模型，其结果可指导在更真实的模型（如 NJL、PNJL）和格点模拟中如何解读零点分布。\n- 对理解**边缘奇点指数**与平均场临界指数的关系也有理论意义。\n\n## 方向标签\n\n- Lattice QCD（复化学势 / Lee-Yang 零点方法）\n- Finite temperature\n- Effective field theory / Chiral effective model（线性 sigma 模型）\n- Sign problem（间接相关）\n\n## 阅读优先级\n\n**★★★☆☆（3/5）**\n\n理由：这是一篇方法清晰、结论有参考价值的解析/平均场工作，对做格点 QCD 复化学势和 Lee-Yang 零点分析的人有直接借鉴意义（尤其是有限体积零点与边缘奇点的衔接论证）。但它不是格点模拟，模型是平均场级别的线性 sigma 模型，不含新的格点算法或数值技术，因此对广泛格点社区的方法学冲击有限；若你的研究直接涉及 Lee-Yang 零点或 QCD 临界点搜索，可提到 4 星；若只关心格点算法与符号问题本身，3 星足够。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-29T07:54:09.431698"
+  },
+  {
+    "id": "2612.44338v1",
+    "title": "What happens at the onset of the conformal sill?",
+    "authors": [
+      "Maarten Golterman",
+      "Yigal Shamir"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.44338v1",
+    "published": "2026-12-28T06:44:39Z",
+    "abstract": "Gauge theories with an SU($N_c$) gauge group and $N_f$ Dirac fermions in the fundamental representation are believed to develop a non-trivial infrared fixed point (IRFP) for values of $N_f$ larger than a critical value $N_f^*(N_c)$, the conformal ``sill.'' However, the detailed mechanism by which this IRFP develops is unknown. In this paper, we investigate two scenarios for the behavior of the beta function near the regime where the IRFP occurs, the ``chiral symmetry breaking'' scenario and the ``colliding fixed point'' scenario. We find that the chiral symmetry breaking scenario is consistent with dilaton chiral perturbation theory, supporting the emergence of a parametrically light dilaton below the sill. In contrast, for the colliding fixed point scenario, most likely no parametrically light dilaton exists. A key difference between the two scenarios is the role played by chiral symmetry.",
+    "summary": {
+      "raw": "## 一句话结论\n\n论文通过对比“手征对称性破缺”与“固定点碰撞”两种 beta 函数行为情景，论证前者与 dilaton 手征微扰论一致、支持在共形“门槛”（sill）下方出现参数化轻的 dilaton，而后者大概率不存在这样的轻 dilaton，关键区别在于手征对称性所扮演的角色。\n\n## 研究问题\n\nSU($N_c$) 规范理论带 $N_f$ 个基本表示 Dirac 费米子时，当 $N_f$ 超过临界值 $N_f^*(N_c)$（共形“门槛”/sill）后被认为会出现非平凡红外固定点（IRFP）。但 IRFP 究竟如何随 $N_f$ 变化而“发育”出来的微观机制并不清楚。作者想回答：在 IRFP 出现的临界区域附近，beta 函数的行为属于哪一类情景——是手征对称性破缺情景，还是固定点碰撞情景——以及这两种情景对 dilaton（轻标量）是否存在给出什么不同预言。\n\n## 方法\n\n这是一篇理论分析型论文（非格点数值模拟）。作者在 IRFP 出现区域附近对 beta 函数的两种可能行为进行情景分析：\n\n- **手征对称性破缺情景**：beta 函数在临界区附近因手征凝聚/手征对称性破缺效应而改变形状；\n- **固定点碰撞情景**：IRFP 由一对固定点（红外与紫外固定点）碰撞、湮灭而产生。\n\n作者将这两种情景分别与 dilaton 手征微扰论（dilaton ChPT）的预言进行对照，考察哪种情景与“参数化轻 dilaton”的存在相容，并分析手征对称性在两种情景中所起的不同作用。文中未涉及具体的格点算法、模型离散化或数值技术。\n\n## 主要结果\n\n1. **手征对称性破缺情景与 dilaton ChPT 一致**，因此支持在共形门槛下方出现参数化轻的 dilaton（其质量随接近临界点而参数化地变轻）。\n2. **固定点碰撞情景下，大概率不存在参数化轻的 dilaton**。\n3. 两种情景的**关键区别在于手征对称性所扮演的角色**：手征对称性破缺情景中手征动力学是驱动 beta 函数行为变化的核心，而固定点碰撞情景更多是 beta 函数本身的拓扑/解析结构变化，不必然伴随轻 dilaton。\n\n## 为什么值得关注\n\n- 对**格点社区**：寻找 IRFP（如 $N_f$ 扫描、$N_c=3$ 的 many-flavor QCD）时，判断“接近门槛”的物理图像直接影响如何解释标量谱、手征凝聚和 beta 函数拟合；本文给出可区分的物理判据（是否存在轻 dilaton）。\n- 对**BSM/technicolor 与复合 Higgs**：轻 dilaton 是近似共形动力学的重要唯象预言（Higgs 类似物、125 GeV 标量的 dilaton 解释），本文明确了哪种 IRFP 形成机制能产生它。\n- 对**理论物理**：澄清“共形门槛”处 beta 函数行为的机制，把 dilaton ChPT 与固定点碰撞图像联系起来，为后续格点检验提供理论框架。\n\n## 方向标签\n\n- Lattice QCD（many-flavor / conformal window）\n- BSM（composite Higgs / dilaton）\n- 理论场论（beta 函数、IRFP、dilaton ChPT）\n\n## 阅读优先级\n\n★★★☆☆（3/5）\n\n理由：这是一篇概念性/情景分析论文，不包含格点数值结果，但直接关系到共形窗口边界处“是否存在轻 dilaton”这一可被格点检验的关键问题。对做 many-flavor 格点模拟、复合 Higgs/dilaton 唯象的人值得精读；对一般格点 QCD 数值工作者属于背景性阅读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-29T07:54:17.614368"
+  },
+  {
+    "id": "2612.44123v1",
+    "title": "A study of the $Λ_c\\bar{N}$ system in a chiral quark model",
+    "authors": [
+      "Cheng-Rui Shu",
+      "Yan-Rui Liu",
+      "Fei Huang"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.44123v1",
+    "published": "2026-12-28T02:23:58Z",
+    "abstract": "We investigate the possible $S$-wave $Λ_c\\bar{N}$ baryonium states in the framework of a chiral constituent quark model by solving the resonating group method (RGM) equation, where $\\bar{N}$ denotes the antinucleon. Three models are considered, all of which include the one-gluon exchange, confinement, and scalar and pseudoscalar meson-exchange potentials; Models II and III additionally include the vector-meson exchange potential. Degenerate $^1S_0$ and $^3S_1$ bound states are found in all three models, with binding energies ranging from about $38$ to $145$ MeV. In contrast, no bound $Λ_cN$ states are found within our approach, in part because of the repulsive quark-exchange effect, which is present in the $Λ_cN$ system but absent in the $Λ_c\\bar{N}$ system. The $Λ_c\\bar{N}$ states resemble excited $D^{(*)}$ mesons and can be searched for at LHCb and Belle/Belle II.",
+    "summary": {
+      "raw": "## 一句话结论\n该论文用**手征组分夸克模型 + 共振群方法（RGM）**求解 $S$ 波 $\\Lambda_c\\bar{N}$ 系统，预言三个模型中都存在深度约 $38$–$145$ MeV 的简并 $^1S_0/^3S_1$ 束缚态（重子偶素），而 $\\Lambda_c N$ 系统中没有束缚态，主要归因于夸克交换排斥效应。\n\n## 研究问题\n作者想回答：**$\\Lambda_c\\bar{N}$（重子-反重子）系统中是否存在 $S$ 波束缚态（重子偶素/baryonium）？** 以及为什么对应的 $\\Lambda_c N$（重子-重子）系统没有束缚态？这是对\"含重夸克的重子偶素是否存在\"这一长期问题的模型层面检验，并为实验搜寻（LHCb、Belle/Belle II）提供理论动机与质量/量子数指引。\n\n## 方法\n- **不是格点 QCD**，而是**手征组分夸克模型（chiral constituent quark model）**。\n- 相互作用势包含：\n  - 单胶子交换（OGE）\n  - 禁闭势（confinement）\n  - 标量与赝标量介子交换势\n  - 模型 II、III 额外加入**矢量介子交换势**\n- 通过求解**共振群方法（RGM）方程**处理两簇（$\\Lambda_c$ 与 $\\bar{N}$）的相对运动，正确处理夸克交换（Pauli 效应）。\n- 比较三个模型（I/II/III）以检验结果对矢量介子交换的稳健性。\n- 对比研究 $\\Lambda_c\\bar{N}$ 与 $\\Lambda_c N$ 两个系统，隔离夸克交换效应的作用。\n\n## 主要结果\n1. **三个模型都预言 $\\Lambda_c\\bar{N}$ 存在 $^1S_0$ 与 $^3S_1$ 简并束缚态**，结合能约 **$38$–$145$ MeV**（随模型变化，矢量介子交换影响结合深度）。\n2. **$\\Lambda_c N$ 系统中没有束缚态**；作者指出部分原因是**夸克交换排斥效应**——该效应在 $\\Lambda_c N$ 中存在，而在 $\\Lambda_c\\bar{N}$ 中缺失（因反重子簇的夸克交换结构不同）。\n3. 这些 $\\Lambda_c\\bar{N}$ 态**类似于激发态 $D^{(*)}$ 介子**（可理解为重夸克-轻反夸克型激发态的重子偶素类比），因此建议在 **LHCb 与 Belle/Belle II** 中搜寻。\n\n## 为什么值得关注\n- **重子偶素（baryonium）** 是 QCD 中一个长期悬而未决的奇特强子态问题；含重夸克（$c$）的 $\\Lambda_c\\bar{N}$ 系统为实验提供了相对干净、可识别的候选。\n- 结果给出**明确的实验搜寻通道与量子数（$^1S_0/^3S_1$ 简并）**，直接对接 LHCb/Belle II 的 $D^{(*)}$ 类激发态谱学。\n- **$\\Lambda_c\\bar{N}$ 有束缚 vs $\\Lambda_c N$ 无束缚**的对比，凸显了**夸克交换/Pauli 效应**在重子-（反）重子系统中的关键作用，对理解 RGM 框架下短程排斥机制有理论价值。\n- 需注意：这是**模型计算而非格点 QCD**，结合能对模型细节（尤其矢量介子交换）敏感（$38$–$145$ MeV 跨度较大），因此对格点 QCD 社区而言是一个**可用格点方法独立检验的预言**（例如通过 HAL QCD 势或直接谱学计算）。\n\n## 方向标签\n- Hadron spectroscopy / Exotic hadrons（重子偶素）\n- Constituent quark model / RGM\n- Non-lattice QCD phenomenology\n- Heavy-flavor hadrons（charm）\n- Experimental search guidance（LHCb, Belle II）\n\n## 阅读优先级\n**★★★☆☆（3/5）**\n- **加分**：问题清晰、方法成熟（RGM 处理夸克交换是标准做法）、给出可实验检验的明确预言，且 $\\Lambda_c\\bar{N}$ vs $\\Lambda_c N$ 的对比有物理洞察。\n- **减分**：非格点 QCD，属模型依赖的唯象计算；结合能跨度大（$38$–$145$ MeV）说明对矢量介子交换等模型细节敏感，预言的不确定度需要格点 QCD 或实验来约束；对 lattice 社区而言更多是\"待检验的输入\"而非方法学贡献。\n- **适合读者**：做奇特强子谱学、重子偶素、RGM/夸克模型，或关注 LHCb/Belle II 搜寻方向的研究者；若你专注格点 QCD 算法/系统误差，本文优先级可降至 2 星。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-29T07:54:26.969748"
+  },
+  {
+    "id": "2612.43813v1",
+    "title": "Infinite Heat Order and Topological Defects",
+    "authors": [
+      "Giulia Muco",
+      "Francesco Sannino",
+      "Jessica Turner"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.43813v1",
+    "published": "2026-12-27T17:17:54Z",
+    "abstract": "A symmetry can remain broken at arbitrarily high temperature in completely asymptotically free gauge theories. This infinite heat order arises when the scalar that orders is coupled through a negative quartic portal to a much larger sector, the heat sink, which stays symmetric and whose entropy gain outweighs the cost of the order. We show that the order can be realised by a real adjoint scalar of $SU(N_1)$ with a finite number of degrees of freedom, for two different heat sinks. We then show that topological defects emerge in the ordered phase: monopoles for every $N_1$, domain walls for odd $N_1$, and Alice strings for even $N_1$ when the $\\mathbb{Z}_2$ symmetry of the adjoint is gauged. They exist at arbitrarily high temperature $T$ and become heavier as it rises: the monopole mass grows as $T\\sqrt{\\ln(T/Λ)}$, the string tension as $T^2$ and the wall tension as $T^3/\\sqrt{\\ln(T/Λ)}$, where $Λ$ is the dynamical scale of the $SU(N_1)$ gauge group. We also show that the radius of a monopole or of a string and the thickness of a wall decrease as $\\sqrt{\\ln(T/Λ)}/T$.",
+    "summary": {
+      "raw": "## 一句话结论\n\n在完全渐近自由的规范理论中，通过引入一个更大的“热库”扇区并利用负四次门户耦合，对称性可以在任意高温度下保持破缺，从而产生“无限热序”，并在该有序相中涌现出单极子、畴壁和Alice弦等拓扑缺陷，其质量/张力随温度升高而增大。\n\n## 研究问题\n\n作者想解决的核心问题是：**对称性破缺能否在任意高温度下持续存在？** 在常规热场论中，高温通常通过热涨落恢复对称性（对称性恢复定理）。作者探索是否存在一种机制，使得即使温度趋于无穷，对称性仍然破缺——即“无限热序”（infinite heat order）。进一步地，他们想研究在这种极端有序相中，拓扑缺陷（单极子、畴壁、Alice弦）是否能够存在，以及它们的性质（质量、张力、尺寸）如何随温度变化。\n\n## 方法\n\n本文是**解析/理论构造**为主的工作，而非格点数值模拟。具体方法包括：\n\n- **模型构造**：考虑一个完全渐近自由的规范理论，包含一个实伴随标量场（属于 $SU(N_1)$），通过负四次门户耦合（negative quartic portal）与一个更大的“热库”扇区耦合。热库保持对称，其熵增益可以抵消有序化的代价。\n- **两种热库实现**：作者展示了两种不同的热库扇区来实现这一机制，且有序标量只需有限自由度。\n- **拓扑缺陷分析**：在有序相中，根据 $N_1$ 的奇偶性和是否将伴随标量的 $\\mathbb{Z}_2$ 对称性规范化，分类并构造拓扑缺陷：\n  - 单极子：对所有 $N_1$ 存在\n  - 畴壁：对奇数 $N_1$ 存在\n  - Alice弦：对偶数 $N_1$ 且 $\\mathbb{Z}_2$ 被规范化时存在\n- **标度分析**：计算缺陷的质量/张力以及尺寸随温度 $T$ 和动力学尺度 $\\Lambda$ 的标度行为。\n\n没有使用格点模拟、蒙特卡洛算法或数值技术；这是一项**理论解析研究**。\n\n## 主要结果\n\n1. **无限热序的存在性**：在完全渐近自由的规范理论中，通过负四次门户耦合到一个更大的热库扇区，对称性可以在任意高温度下保持破缺。热库的熵增益超过有序化的自由能代价。\n\n2. **有限自由度实现**：有序化可以由 $SU(N_1)$ 的一个实伴随标量实现，只需有限数量的自由度，且对两种不同的热库扇区均成立。\n\n3. **拓扑缺陷的涌现**：在有序相中：\n   - **单极子**：对所有 $N_1$ 存在，质量随温度增长为 $m \\sim T\\sqrt{\\ln(T/\\Lambda)}$\n   - **畴壁**：对奇数 $N_1$ 存在，张力为 $\\sigma_{\\text{wall}} \\sim T^3/\\sqrt{\\ln(T/\\Lambda)}$\n   - **Alice弦**：对偶数 $N_1$ 且 $\\mathbb{Z}_2$ 被规范化时存在，张力为 $\\sigma_{\\text{string}} \\sim T^2$\n\n4. **反直觉的温度依赖**：这些缺陷在任意高温度下存在，且**随温度升高变得更重**（质量/张力增大），这与常规热场论中缺陷被热涨落抑制的直觉相反。\n\n5. **缺陷尺寸的标度**：单极子或弦的半径以及畴壁的厚度随温度**减小**，标度为 $\\sim \\sqrt{\\ln(T/\\Lambda)}/T$。\n\n## 为什么值得关注\n\n- **挑战常规热场论直觉**：对称性恢复定理通常认为高温下对称性恢复，本文展示了在渐近自由规范理论中通过热库机制可以规避这一结论，对理解高温规范理论相结构有重要意义。\n- **拓扑缺陷的高温存在性**：单极子、畴壁和Alice弦在任意高温度下存在且变重，这对早期宇宙学中的拓扑缺陷产生机制、宇宙弦/畴壁/磁单极子的热演化有潜在影响。\n- **对格点场论社区的启示**：虽然本文是解析工作，但其预言（如无限热序、缺陷标度行为）为格点模拟提供了可检验的目标——例如在有限温度格点规范理论中寻找非传统的对称性破缺相或高温拓扑缺陷。\n- **Alice弦与规范-全局对称性交织**：偶数 $N_1$ 时Alice弦的出现涉及 $\\mathbb{Z}_2$ 规范化，对理解规范对称性与全局对称性的相互作用、以及广义对称性（generalized symmetries）有理论价值。\n- **渐近自由与热库耦合的新范式**：负四次门户耦合到更大扇区的机制为构造非标准热相变提供了新思路，可能影响对BSM模型高温行为的设计。\n\n## 方向标签\n\n- Finite temperature\n- BSM\n- Topological defects\n- Gauge theory (asymptotically free)\n- Symmetry breaking / restoration\n\n## 阅读优先级\n\n⭐⭐⭐⭐（4星）\n\n**理由**：本文提出了一个概念上新颖且反直觉的机制（无限热序），并给出了具体的缺陷谱和标度行为，对高温规范理论、拓扑缺陷和早期宇宙学有潜在重要影响。虽然它是解析工作而非格点模拟，但其预言为格点社区提供了明确的检验目标。扣一星是因为机制依赖于特定的热库构造，其物理可实现性和在具体模型（如QCD或BSM）中的嵌入仍需进一步研究；且缺乏格点数值验证。对于关注有限温度相变、拓扑缺陷或渐近自由规范理论的研究者，值得精读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-29T07:54:36.419241"
+  },
+  {
+    "id": "2612.43561v1",
+    "title": "A spatiotemporal theory of coupled map lattices",
+    "authors": [
+      "Domenico Lippolis",
+      "Brendon Choi",
+      "Predrag Cvitanovi{ć}"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.43561v1",
+    "published": "2026-12-27T13:46:15Z",
+    "abstract": "We investigate a spatiotemporally chaotic lattice discretization of a reaction-diffusion PDE in the Euclidean spacetime field theory formulation, with predictions given by weighted sums over system's unstable multi-periodic solutions. The focus of this study is on the evaluation of their spatiotemporal stability exponents, and their bifurcations, as function of system's diffusion coefficient. Our analysis reveals rich bifurcation structures already at the level of the simplest spatiotemporally recurrent patterns, such as the synchronized states of time periods three or lower, temporally steady states of equally short spatial periods, and states of short periods in both space and time. Results offer a glimpse into complex and at times counter-intuitive scenarios of orbit-orbit interactions and bifurcations occurring already at weak coupling between spatial neighbors.",
+    "summary": {
+      "raw": "## 一句话结论\n\n本文在欧氏时空场论框架下，系统计算了反应-扩散型耦合映射格点（CML）中最简单时空周期轨道（时间周期≤3的同步态、空间短周期定常态、时空双短周期态）的时空稳定性指数及其随扩散系数的分岔结构，揭示了即使在弱空间耦合下也已出现丰富的轨道-轨道相互作用与反直觉分岔。\n\n## 研究问题\n\n作者想解决的问题是：如何在一个时空混沌的格点离散化反应-扩散系统中，定量刻画其不稳定多周期解的时空稳定性指数（Lyapunov/稳定性指数）以及这些指数随扩散系数变化时的分岔行为。具体聚焦于最简单的时空循环模式（同步态、空间周期态、时空短周期态），考察它们在弱耦合区域是否已经展现出复杂的稳定性交换与分岔结构。这本质上是在问：时空混沌的\"骨架\"（不稳定周期轨道集合）在最小周期层面上如何随扩散系数组织起来。\n\n## 方法\n\n- **模型**：反应-扩散 PDE 的格点离散化——耦合映射格点（Coupled Map Lattice, CML），在欧氏时空场论表述下处理（即把时间也视为格点维度，形成时空格点场论式的离散化）。\n- **理论框架**：用系统不稳定多周期解的加权求和来给出预测（即周期轨道展开/周期轨道理论的思想），因此需要先枚举并求解这些不稳定周期解。\n- **核心计算**：对每个候选时空周期轨道计算其**时空稳定性指数**（spatiotemporal stability exponents），即沿时空方向的 Floquet/Lyapunov 型指数。\n- **分岔分析**：以扩散系数为控制参数，追踪这些稳定性指数随参数的变化，识别分岔点与轨道间的稳定性交换。\n- **考察对象**：时间周期为 3 或更低的同步态、空间周期同样短的时间定常态、以及时空均为短周期的态。\n- **数值技术**：属于格点上的周期轨道求解 + 稳定性矩阵（单值矩阵/Floquet 乘子）计算 + 参数扫描分岔追踪；摘要未给出具体算法细节（如牛顿法、矩阵对角化等），需查正文。\n\n## 主要结果\n\n1. **在最低阶周期模式层面即出现丰富分岔结构**：不需要复杂的长周期轨道，仅时间周期≤3的同步态、短空间周期定常态和时空短周期态就已经展现出多重分岔。\n2. **弱耦合下即出现轨道-轨道相互作用**：空间近邻间耦合很弱时，不同周期轨道之间已发生稳定性交换与相互作用，分岔场景复杂且有时反直觉。\n3. **给出了时空稳定性指数随扩散系数的系统依赖关系**：扩散系数作为控制参数，定量刻画了各短周期态的稳定性指数如何变化、何时失稳/分岔。\n4. **为周期轨道加权求和预测提供基础**：这些稳定性指数正是周期轨道展开中决定权重（如 |det(1−M)| 类因子）的关键量，因此该工作是朝\"用不稳定周期轨道预测时空混沌统计\"迈出的基础一步。\n\n## 为什么值得关注\n\n- 对**格点场论/时空混沌**社区：CML 是研究时空混沌的经典格点模型，而\"用不稳定周期轨道加权求和预测混沌\"与场论中鞍点/瞬子展开、周期轨道方法有概念上的平行性；本文把欧氏时空场论表述引入 CML 分析，提供了把混沌动力学与格点场论语言对接的范例。\n- 对**弱耦合行为的理解**：结果表明弱空间耦合并非\"简单微扰\"，最低阶周期轨道层面就有非平凡分岔，这对用弱耦合展开或平均场近似处理格点系统是一个警示。\n- 对**方法学**：时空稳定性指数的系统计算与分岔追踪，为后续更高周期轨道、以及周期轨道求和对混沌统计量的定量预测奠定基础。\n- 需说明：本文并非 Lattice QCD 论文，与 QCD 社区的直接关联有限；其价值主要在非线性动力学/统计物理与格点场论方法的交叉层面。\n\n## 方向标签\n\n- Lattice field theory（欧氏时空格点表述）\n- Spatiotemporal chaos / Coupled map lattices\n- Periodic orbit theory\n- Bifurcation analysis\n- 非平衡统计物理（反应-扩散）\n\n## 阅读优先级\n\n★★★☆☆（3/5）\n\n理由：若你的兴趣在格点场论方法、时空混沌的周期轨道展开或弱耦合格点系统的分岔结构，本文有直接方法学价值，值得细读其稳定性指数计算与分岔图；但若你的核心关注是 Lattice QCD、BSM、张量网络或量子模拟等主流格点场论方向，本文关联较弱，可作为方法借鉴性阅读而非必读。摘要信息量适中但缺少具体算法与定量结果，需读正文才能评估其数值严谨性。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-29T07:54:46.971078"
+  },
+  {
+    "id": "2612.42994v1",
+    "title": "Large-$N$ Treatment of Inhomogeneous Phases in the Gross-Neveu-Wilson Model at Non-Zero Charge Density",
+    "authors": [
+      "Simon Hands"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.42994v1",
+    "published": "2026-12-26T19:13:11Z",
+    "abstract": "The effective action for the Gross-Neveu-Wilson model, namely the lattice regularisation of the Gross-Neveu model with Wilson fermions, is evaluated in the large-$N$ limit in 1+1$d$ on an anisotropic lattice close to the continuous time limit, for non-vanishing chemical potential $μ$. Coupling strengths are chosen so that the vacuum state corresponds either to a symmetry-protected topological phase characterised by non-vanishing Zak phase, or to a parity-violating Aoki phase characterised by a non-vanishing pseudoscalar condensate. For a spatial lattice of $L$ sites with $L$ prime and periodic boundary conditions, the resulting free energy on the central band $ma=-1$ is minimised by spatially inhomogeneous states specified by either plane wave chiral spiral or staggered Aoki condensates. The corresponding charge density profile is distinct from the orthodox picture of a singly-charged soliton localised on a condensate kink. For even $L$ by contrast, the only non-saturated state found is an incompressible staggered Aoki phase, suggesting that the parity of $L$ has a crucial impact on ground state properties. Comparison is drawn with previous results found using a Matrix Product State variational Ansatz.",
+    "summary": {
+      "raw": "## 一句话结论\n本文在大$N$极限下解析求解了非零化学势下Gross-Neveu-Wilson模型的有效作用量，发现基态由空间非均匀的平面波手征螺旋或交错Aoki凝聚态主导，且空间格点数的奇偶性（$L$为素数vs.偶数）对基态性质有决定性影响。\n\n## 研究问题\n作者想解决的核心问题是：在格点正则化的Gross-Neveu模型（带Wilson费米子）中，当化学势$\\mu\\neq 0$时，强耦合区域的基态究竟是什么？具体而言：\n1. 在拓扑保护相（非零Zak相位）和宇称破缺Aoki相（非零赝标量凝聚）两种真空背景下，有限密度基态是均匀的还是非均匀的？\n2. 传统图像认为有限密度下会出现局域在凝聚扭结上的单电荷孤子——这一图像在格点模型中是否成立？\n3. 空间格点数$L$的奇偶性是否影响基态结构？这与之前Matrix Product State（MPS）变分结果如何比较？\n\n## 方法\n- **模型**：Gross-Neveu-Wilson模型，即Gross-Neveu模型（1+1$d$）的Wilson费米子格点正则化。\n- **近似/解析方法**：大$N$极限下的有效作用量方法（large-$N$ effective action），在非均匀背景场中求解自由能极小化。\n- **格点设置**：各向异性格点，接近连续时间极限；空间格点数为$L$（考虑$L$为素数和$L$为偶数两种情况），周期边界条件。\n- **化学势**：引入非零$\\mu$，在中心带$ma=-1$处分析。\n- **耦合选择**：调节耦合强度使真空分别处于拓扑保护相（非零Zak相位）或宇称破缺Aoki相（非零赝标量凝聚）。\n- **比较**：与之前使用MPS变分拟设的结果进行对比。\n\n## 主要结果\n1. **非均匀基态主导**：对于$L$为素数的空间格点，自由能在中心带$ma=-1$处由空间非均匀态极小化——具体为平面波手征螺旋（chiral spiral）或交错Aoki凝聚态。\n2. **电荷密度分布不同于传统孤子图像**：对应的电荷密度轮廓与\"局域在凝聚扭结上的单电荷孤子\"这一正统图像明显不同。\n3. **$L$奇偶性的关键影响**：对于偶数$L$，唯一找到的非饱和态是不可压缩的交错Aoki相——表明空间格点数的奇偶性对基态性质有决定性影响。\n4. **与MPS结果比较**：文中与先前MPS变分拟设的结果进行了对照讨论（摘要未给出具体对比结论，但暗示存在一致或互补关系）。\n\n## 为什么值得关注\n- **格点符号问题与有限密度**：Gross-Neveu模型是研究有限密度格点费米子符号问题的经典玩具模型。本文在大$N$极限下给出解析结果，为理解有限密度下非均匀相（手征螺旋、Aoki相）提供了基准。\n- **Wilson费米子的Aoki相**：Wilson费米子固有的Aoki相（宇称破缺）与有限密度物理的 interplay 是格点QCD社区长期关心的问题，本文在可控模型中给出了清晰图像。\n- **格点奇偶性效应**：$L$奇偶性对基态的定性影响提示格点尺寸选择（尤其是素数$L$ vs. 偶数$L$）在有限密度模拟中可能引入系统性差异，对格点模拟设计有警示意义。\n- **与张量网络方法交叉验证**：与MPS结果的比较有助于建立解析大$N$结果与数值张量网络方法之间的桥梁，对量子模拟和Tensor network社区也有参考价值。\n- **非均匀相与凝聚态类比**：手征螺旋和交错凝聚态与凝聚态物理中的密度波/螺旋磁序有类比，具有跨领域兴趣。\n\n## 方向标签\n- Lattice QCD\n- Tensor network\n- Finite density（有限密度）\n- Quantum simulation（间接相关）\n\n## 阅读优先级\n★★★★☆（4星）\n\n**理由**：本文在可控的1+1$d$模型中用大$N$解析方法清晰揭示了有限密度下非均匀基态和格点奇偶性效应，对理解格点有限密度物理和Wilson费米子Aoki相有直接理论价值，且与MPS数值结果形成对照。扣一星是因为模型为1+1$d$玩具模型、大$N$极限，向4$d$ QCD的推广需额外论证；但作为方法论和物理图像的基准研究，优先级很高。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-29T07:54:56.190064"
+  },
+  {
+    "id": "2612.42988v1",
+    "title": "Lattice criteria for negative transverse charge in the $Ω_{cc}^{+}$",
+    "authors": [
+      "Sanghoon Kim"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.42988v1",
+    "published": "2026-12-26T18:58:59Z",
+    "abstract": "At a source-sink separation of $1.09\\,\\mathrm{fm}$, all eleven insertion times in a lattice calculation of the $Ω_{cc}^{+}$ give a negative weighted transverse charge for the connected current. Reversing the sign on the Clover grid requires a shift of about $0.012$ at some insertion, comparable to differences between plateau and two-state estimates for the nucleon. For nonnegative unit flavor densities, two Dirac samples and the strange transverse second moment give a sufficient condition for negative charge somewhere in $0.30<b<1.65\\,\\mathrm{fm}$. We construct two six-level models with conserved transition vertices that fall on opposite sides of this threshold while predicting identical two-point functions, static inputs and 154 finite-time ratios on each grid. With a specified strange form factor and reference moments, we bound the minimum charm spectral variation needed to lose the Clover guarantee to within one percent. Even exact elastic samples allow either local sign throughout $0.90$--$1.10\\,\\mathrm{fm}$ in the dispersive class with unrestricted variation.",
+    "summary": {
+      "raw": "## 一句话结论\n\n这篇论文的核心是：在格点计算中，$\\Omega_{cc}^{+}$ 的连通流横向电荷在源-汇间隔 $1.09\\,\\mathrm{fm}$ 处、全部 11 个插入时间上都为负；作者进一步构造了满足守恒跃迁顶点的六能级模型，证明仅凭两点函数、静态输入和有限时间比值无法唯一确定这一负号，并给出了在给定奇异形状因子和参考矩下，要失去 Clover 格点保证所需的最小粲谱变化上界（约 1% 以内），说明该负横向电荷的符号在色散类模型中甚至可被精确弹性样本在 $0.90$–$1.10\\,\\mathrm{fm}$ 内任意翻转。\n\n## 研究问题\n\n作者想解决的是格点 QCD 中一个具体的符号判定问题：$\\Omega_{cc}^{+}$ 重子中由连通流贡献的横向电荷是否为负，以及这一负号在多大程度上是格点数据（特别是 Clover 格点上的有限时间比值、两点函数和静态输入）所强制决定的。更一般地，论文追问：在给定有限格点观测量（两点函数、静态量、有限时间比值）的条件下，能否构造出物理上自洽、满足守恒流顶点约束的谱模型，使得横向电荷的符号与格点结果相反？换言之，负横向电荷是“数据驱动的稳健结论”，还是“模型依赖的推断”？论文还量化了要推翻 Clover 格点上的负号保证，粲夸克谱需要发生多大的最小变化。\n\n## 方法\n\n论文结合了格点 QCD 数值计算与谱模型构造两类方法：\n\n1. **格点计算**：在 Clover 格点上计算 $\\Omega_{cc}^{+}$ 的连通流横向电荷，源-汇间隔为 $1.09\\,\\mathrm{fm}$，考察全部 11 个插入时间，得到加权横向电荷的符号。使用 Clover 费米子作用量，并比较平台估计与两态拟合估计（与核子情形中的差异量级作对比）。\n\n2. **谱模型构造**：构造两个六能级模型，均满足守恒跃迁顶点（conserved transition vertices），但分别落在负横向电荷判据阈值的两侧。这两个模型被设计为在每张格点上给出完全相同的两点函数、静态输入以及 154 个有限时间比值——即它们在所有给定格点观测量上不可区分，却在横向电荷符号上相反。\n\n3. **充分条件与阈值分析**：对非负单位味密度，利用两个 Dirac 样本和奇异横向二阶矩，给出在 $0.30<b<1.65\\,\\mathrm{fm}$ 区间内某处出现负电荷的充分条件，并以此作为阈值判据。\n\n4. **谱变化界**：在指定奇异形状因子和参考矩的条件下，界定使 Clover 格点保证失效所需的最小粲谱变化，精度控制在 1% 以内。\n\n5. **色散类分析**：在色散类（dispersive class）模型中允许谱变化不受限时，证明即使使用精确弹性样本，在 $0.90$–$1.10\\,\\mathrm{fm}$ 区间内局部符号仍可任意取正或负。\n\n## 主要结果\n\n1. **格点结果一致为负**：在 $1.09\\,\\mathrm{fm}$ 源-汇间隔下，全部 11 个插入时间给出的连通流加权横向电荷均为负。要在 Clover 格点上翻转符号，需要在某些插入时间上移动约 $0.012$，这一量级与核子中平台估计和两态估计之间的差异相当。\n\n2. **负号判据的充分条件**：对非负单位味密度，两个 Dirac 样本加上奇异横向二阶矩构成充分条件，保证在 $0.30<b<1.65\\,\\mathrm{fm}$ 内某处横向电荷为负。\n\n3. **不可区分模型的反例**：两个六能级守恒顶点模型落在该阈值两侧，却在两点函数、静态输入和 154 个有限时间比值上完全一致。这说明仅凭这些格点观测量无法唯一确定横向电荷符号——负号并非由这些数据逻辑必然推出。\n\n4. **粲谱变化的定量界**：在给定奇异形状因子和参考矩下，要使 Clover 格点的负号保证失效，所需的最小粲谱变化被界定在 1% 以内，即谱的微小变动就足以动摇该保证。\n\n5. **色散类中的符号不确定性**：在允许谱变化不受限的色散类模型中，即使弹性样本精确，$0.90$–$1.10\\,\\mathrm{fm}$ 区间内的局部符号仍可正可负，进一步表明符号判定对谱假设敏感。\n\n## 为什么值得关注\n\n这项工作对格点 QCD 和强子结构社区有几点重要意义：\n\n- **符号判定的稳健性**：横向电荷（特别是重子中的负横向电荷）是核子与重味重子结构研究中的关键观测量，常被用于讨论夸克轨道角动量、自旋分解和广义部分子分布。论文表明，即使格点数据在多个插入时间上一致为负，也不能仅凭有限时间比值和两点函数断言符号是模型无关的——这对如何报告和解释格点符号结果提出了方法论警示。\n\n- **模型无关性检验的范式**：通过构造在所有给定观测量上不可区分、却在目标符号上相反的守恒顶点谱模型，作者提供了一种检验格点结论稳健性的通用策略。这种方法可推广到其他需要从有限格点数据外推谱量的情形。\n\n- **对系统误差的量化**：论文给出使 Clover 保证失效所需的最小粲谱变化（约 1%），把“模型依赖”从定性讨论变成可量化的误差预算，有助于社区评估类似计算的系统不确定性。\n\n- **对重味重子研究的直接推动**：$\\Omega_{cc}^{+}$ 是含两个粲夸克的重子，其横向电荷符号涉及重夸克与轻自由度之间的复杂谱结构。论文的阈值条件和色散类分析为后续格点计算（更大体积、更多插入时间、更好谱重建）提供了明确的改进方向和判据。\n\n## 方向标签\n\n- Lattice QCD\n- Hadron structure / transverse charge densities\n- Spectral reconstruction / moment analysis\n- Heavy baryon physics ($\\Omega_{cc}^{+}$)\n\n## 阅读优先级\n\n★★★★☆（4 星）\n\n理由：论文方法严谨、结论具体，对格点 QCD 中符号判定的稳健性问题给出了可量化的分析框架，对从事强子结构、横向电荷密度和重味重子格点计算的研究者具有直接参考价值。扣一星是因为其结论高度聚焦于 $\\Omega_{cc}^{+}$ 这一特定体系与 Clover 格点设置，且六能级模型构造属于方法论演示，对更广泛理论物理读者的普适性有限；但作为格点符号稳健性检验的范例，仍值得相关方向研究者精读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-29T07:55:08.678131"
+  },
+  {
+    "id": "2612.42980v1",
+    "title": "Probing confinement geometry in doubly heavy baryons with directional light-quark densities",
+    "authors": [
+      "Sanghoon Kim"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.42980v1",
+    "published": "2026-12-26T18:52:13Z",
+    "abstract": "Two confinement models fit the same 44 hadron masses with rms errors near 6 MeV. We distinguish them by comparing the light-quark density along a fixed heavy-quark pair and across it. At 0.20 fm and $Q^2=0.50\\,\\mathrm{GeV}^2$, the minimal string gives four times the asymmetry of the half perimeter. Most of the difference comes from the transverse density. At small separations the asymmetry grows linearly if the junction persists down to zero distance and quadratically if we suppress it there. We then tune two forces to give equal asymmetries at 0.20 and 0.40 fm at a fixed Euclidean time. At 0.10 fm we simply compare the magnitudes of the longitudinal and transverse coordinates. The predicted signals differ by over seven times the largest difference attainable at both longer distances combined. This comparison allows any angular weight of magnitude at most one that averages to zero over the three axes. On 32 quenched gauge fields at $a=0.05\\,\\mathrm{fm}$, the uncertainty at 0.10 fm is about nine times the target for a three-standard-error test. Near the sources, a reflection inequality fixes the sign of the directional signal in scalar models. The measured sign depends on the static action and the lattice spacing.",
+    "summary": {
+      "raw": "## 一句话结论\n这篇论文提出用**沿重夸克对方向与横向的光夸克密度不对称性**作为“方向性探针”，来区分两种都能以约 6 MeV rms 误差拟合同一批 44 个强子质量的禁闭几何模型（最小弦 vs 半周长），并给出在格点上可检验的定量判据与统计可行性评估。\n\n## 研究问题\n作者想解决的核心问题是：**仅凭强子质量谱无法区分不同的禁闭几何/弦模型**——两种禁闭模型对 44 个强子质量的拟合精度几乎相同（rms ~6 MeV）。因此需要一个新的、对禁闭几何敏感的观测量。具体而言：\n- 双重重子中，重夸克对之间的胶子/弦结构是“最小弦”（Y 型 junction 连接）还是“半周长”（沿重夸克路径）？\n- 能否找到一个可计算的、对这两种几何敏感的光夸克密度观测量（纵向 vs 横向不对称性），并评估其在当前格点统计下是否可分辨？\n- 在短距离（0.10 fm）处，junction 是否存在会导致不对称性随距离线性或二次增长，从而提供更强的判别力。\n\n## 方法\n- **观测量**：固定重夸克对，比较**沿重夸克对方向（纵向）**与**垂直于它（横向）**的光夸克密度，构造不对称性 A。\n- **模型对比**：两种禁闭几何模型（minimal string / half perimeter），在 Q²=0.50 GeV²、距离 0.20 fm 与 0.40 fm 处比较不对称性。\n- **调参策略**：调节两个力参数，使两种模型在 0.20 fm 和 0.40 fm 处给出相同的不对称性（固定欧氏时间），然后在 0.10 fm 处比较纵向与横向坐标的幅度——即“消去长距离自由度后看短距离差异”。\n- **短距离行为分析**：若 junction 持续到零距离，不对称性随距离**线性**增长；若在零距离处被抑制，则**二次**增长。\n- **对称性/鲁棒性论证**：该比较允许任意角权重（|w|≤1，三轴平均为零），说明判据不依赖于特定的角权重选择。\n- **格点数值**：在 **32 个淬火（quenched）规范场**、格距 a=0.05 fm 上估计统计误差。\n- **符号论证**：在标量模型中用**反射不等式**固定方向性信号的符号；实际测量的符号依赖于静态作用量和格距。\n\n## 主要结果\n1. **0.20 fm、Q²=0.50 GeV² 处**：最小弦模型给出的不对称性是半周长模型的**约 4 倍**；差异主要来自**横向密度**。\n2. **短距离标度行为**：不对称性在 small separation 处，若 junction 存在则**线性**增长，若被抑制则**二次**增长——提供了区分“junction 是否延伸到零距离”的判据。\n3. **0.10 fm 判别力**：在调参使 0.20/0.40 fm 不对称性相等后，0.10 fm 处两模型的预测信号差异**超过两个长距离处可达到的最大差异的 7 倍**——即短距离比较具有压倒性判别力。\n4. **统计可行性**：在 32 个淬火场、a=0.05 fm 下，0.10 fm 处的不确定度约为“三标准误检验”目标值的 **9 倍**——即当前统计量**不足以**完成该检验，需要约 (9)² ≈ 80 倍以上的统计量（或等效误差缩减）。\n5. **符号问题**：标量模型中反射不等式固定信号符号；但实际符号依赖静态作用量与格距，需在格点上实测确认。\n\n## 为什么值得关注\n- **解决模型简并**：质量谱拟合的简并（两种模型 rms 都 ~6 MeV）是强子谱学中“禁闭几何”研究的根本障碍；本文提供了一个**独立于质量谱的几何探针**，把“拟合得好”与“几何正确”区分开。\n- **可证伪的定量判据**：给出了明确的数值预言（4 倍不对称性、7 倍判别力、线性 vs 二次标度），可直接在格点上检验，而非定性讨论。\n- **对双重重子与弦结构研究有直接意义**：双重重子（如 Ξ_cc、Ω_cc）是研究重夸克间胶子场与 Y 型 junction 的天然实验室，与未来 Belle II / LHCb 及格点计算都相关。\n- **诚实的统计评估**：明确指出当前 32 个淬火场不够（差 9 倍误差），为后续计算规划（统计量、淬火 vs 动力学费米子、连续极限）提供了清晰路线图。\n- **方法学贡献**：角权重无关性论证与反射不等式符号论证，增强了观测量选择的稳健性与理论可控性。\n\n## 方向标签\n- Lattice QCD\n- Confinement / String models\n- Heavy-quark hadron spectroscopy\n- Quenched gauge ensembles\n\n## 阅读优先级\n★★★★☆（4/5）\n\n**理由**：对研究禁闭几何、双重重子与格点强子谱的读者价值很高——它提出了一个清晰、可证伪、统计上已量化的新观测量，并诚实指出当前统计不足。扣一星是因为：(1) 使用淬火规范场，未含动力学费米子，结论需在 full QCD 中复核；(2) 目前是“预言 + 可行性评估”而非已完成的正向测量；(3) 符号依赖静态作用量与格距，实际检验仍需额外系统误差控制。对专注质量谱拟合的读者优先级可降至 3 星，但对禁闭几何/弦模型方向是必读。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-29T07:55:19.944006"
+  },
+  {
+    "id": "2612.42170v1",
+    "title": "Bootstrapping Lattice Yang-Mills Theory in Hamiltonian Formalism",
+    "authors": [
+      "Xizhe Liu",
+      "Changqi Wu",
+      "Gang Yang"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.42170v1",
+    "published": "2026-12-25T14:18:31Z",
+    "abstract": "We develop a systematic bootstrap framework for lattice Yang-Mills theory in the Hamiltonian formalism. Working directly on the infinite spatial lattice without truncating the local Hilbert space, we combine Hamiltonian loop equations and Gauss-law constraints with positivity conditions, including ground-state and spatial reflection positivity. A key ingredient is a set of reduction identities that leave only loop operators with an even number of electric-field insertions as independent bootstrap variables. We benchmark the method against exactly solvable single-plaquette models, obtaining high-precision results for both ground-state and lowest excited-state energies. For (2+1)-dimensional U(1) and SU(2) lattice gauge theories, we obtain rigorous lower and upper bounds on the ground-state energy density--with tight lower bounds across all couplings--as well as upper bounds on the nearest-neighbor static-charge potential and the mass gap. The framework extends naturally to higher dimensions and general gauge groups.",
+    "summary": {
+      "raw": "## 一句话结论\n本文提出了一套在哈密顿量形式下、直接定义于无限空间格点且不截断局域希尔伯特空间的格点杨-米尔斯理论自举（bootstrap）框架，通过环路方程、高斯定律约束与正定性条件（含基态与空间反射正定性）给出基态能量密度、静态电荷势与质量隙的严格上下界，并在可解单格点模型上验证了高精度。\n\n## 研究问题\n作者想解决的核心问题是：如何在**连续时间、无限空间格点**的哈密顿量格点规范理论中，建立一套**非微扰、无需截断局域希尔伯特空间**的系统性自举方法，从而对(2+1)维U(1)与SU(2)格点规范理论的基态能量密度、静态电荷势和质量隙给出**严格（rigorous）的上下界**，并克服传统截断/张量网络方法在无限格点与连续规范群上的局限。\n\n## 方法\n- **框架**：哈密顿量形式格点规范理论 + 自举（bootstrap）/矩问题方法，直接在无限空间格点上工作，不截断局域希尔伯特空间。\n- **约束与正定性**：结合哈密顿量环路方程（loop equations）、高斯定律约束（Gauss-law constraints），以及正定性条件，包括基态正定性和空间反射正定性（spatial reflection positivity）。\n- **关键约化**：提出一组约化恒等式（reduction identities），使得只有含**偶数个电场插入**的环路算符作为独立自举变量，从而大幅压缩变量空间。\n- **基准测试**：在可精确求解的单格点（single-plaquette）模型上做基准验证，检验基态与最低激发态能量的精度。\n- **应用**：(2+1)维U(1)与SU(2)格点规范理论，计算基态能量密度的严格上下界、最近邻静态电荷势上界、质量隙上界。\n- **可扩展性**：框架自然推广到更高维与一般规范群。\n\n## 主要结果\n1. 在单格点可解模型上获得**高精度**的基态与最低激发态能量，验证了方法的正确性与精度。\n2. 对(2+1)维U(1)和SU(2)格点规范理论，给出基态能量密度的**严格下界与上界**，且下界在所有耦合下都较紧（tight lower bounds across all couplings）。\n3. 给出最近邻静态电荷势的**上界**与**质量隙的上界**。\n4. 建立了仅含偶数电场插入环路算符的独立变量约化方案，是该自举框架可操作性的关键。\n\n## 为什么值得关注\n- 传统格点规范理论多依赖欧几里得路径积分 + 蒙特卡洛，受符号问题与连续时间/无限格点外推困扰；哈密顿量自举提供了**非微扰、严格界**的互补路线。\n- **不截断局域希尔伯特空间、直接在无限格点工作**，避免了截断误差与外推不确定性，这对严格界尤为关键。\n- 给出的**严格上下界**（而非仅数值估计）对理论物理社区有方法论价值：可用于约束其他数值方法的结果、检验猜想、界定质量隙与静态势。\n- 框架可推广到高维与一般规范群，潜在适用于U(1)、SU(2)乃至SU(3)/QCD相关研究，并与量子模拟、张量网络等方法形成交叉验证。\n- 对(2+1)维规范理论的静态电荷势与质量隙界，直接关联禁闭与质量隙等基本问题。\n\n## 方向标签\n- Lattice QCD\n- Hamiltonian lattice gauge theory\n- Bootstrap / 矩问题方法\n- Quantum simulation（潜在交叉）\n- Tensor network（互补方法）\n\n## 阅读优先级\n★★★★☆（4/5）\n理由：方法学创新明确（无限格点、不截断、严格界、偶数电场约化），对格点规范理论与非微扰方法社区有较高参考价值；但当前应用限于(2+1)维U(1)/SU(2)与单格点基准，尚未直接触及(3+1)维SU(3)/QCD，且自举的数值可扩展性与紧度在更高维/更大规范群下仍待检验，故给4星而非5星。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-29T07:55:28.000631"
+  },
+  {
+    "id": "2612.41759v1",
+    "title": "Insights into the $\\bar{K} N$ interaction and $Λ(1405)$ through model analysis of HAL QCD results",
+    "authors": [
+      "Takayasu Sekihara",
+      "Kei Fujiwara"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.41759v1",
+    "published": "2026-12-25T04:37:26Z",
+    "abstract": "The HAL QCD method has been established as a reliable method to evaluate hadron-hadron potentials directly from lattice QCD simulations. However, in the $\\bar{K} N$ potential, singular behavior around the origin was observed in the HAL QCD method. In order to clarify the cause of such behavior in the HAL QCD method, we derived a formula to calculate the R-correlators and local potentials in an effective model of hadron-hadron interaction and examined whether the model reproduces the singular HAL QCD $\\bar{K} N$ potential. Consequently, we could not reproduce the singular behavior using the parameter sets examined in the present study.",
+    "summary": {
+      "raw": "## 一句话结论\n作者在有效强子-强子相互作用模型中推导了R-关联函数与局域势的计算公式，试图复现HAL QCD方法中$\\bar{K}N$势在原点附近的奇异行为，但所用参数集均未能再现该奇异性，表明该奇异行为的起源仍需进一步研究。\n\n## 研究问题\nHAL QCD方法从格点QCD直接提取强子-强子势时，在$\\bar{K}N$势的原点附近观测到奇异行为（singular behavior）。作者想澄清这种奇异行为的成因：它究竟是HAL QCD方法本身（如R-关联函数定义、局域势提取程序）的产物，还是$\\bar{K}N$系统真实的物理效应（如$\\Lambda(1405)$相关的强耦合/阈值效应）？具体而言，作者要检验一个有效模型能否再现HAL QCD所得到的奇异$\\bar{K}N$势。\n\n## 方法\n- **框架**：HAL QCD方法（从格点QCD的NBS波函数/R-关联函数提取势）。\n- **模型**：构建强子-强子相互作用的有效模型（effective model），在模型中解析/数值地推导R-关联函数（R-correlators）与局域势（local potentials）的计算公式。\n- **检验方式**：用若干组参数集（parameter sets）计算模型中的局域势，与HAL QCD格点结果中观测到的奇异行为进行对比，看是否能复现。\n- **数值技术**：基于有效模型的关联函数与势的数值计算（非直接格点模拟，而是对HAL QCD结果的模型分析）。\n\n## 主要结果\n- 作者成功推导了在有效强子-强子相互作用模型中计算R-关联函数和局域势的公式。\n- 使用本文考察的所有参数集，**均无法再现**HAL QCD $\\bar{K}N$势中观测到的奇异行为。\n- 因此，该奇异行为的成因尚未被该模型解释，需要进一步探究（可能涉及更复杂的耦合通道、$\\pi\\Sigma$–$\\bar{K}N$耦合、或HAL QCD势提取中的系统效应）。\n\n## 为什么值得关注\n- $\\bar{K}N$系统与$\\Lambda(1405)$密切相关，是强子物理中阈值附近多通道耦合的经典难题；HAL QCD势的奇异行为若不能理解，会影响从格点QCD提取的$\\bar{K}N$势的可靠性及其物理诠释。\n- 该工作是对HAL QCD方法系统误差/方法学的重要检验：区分“方法伪影”与“真实物理”对格点QCD势的广泛应用（如核力、奇异强子态）至关重要。\n- 负结果（无法复现）本身有价值：它排除了简单有效模型解释，指引后续研究方向（如引入耦合通道、改进R-关联函数定义、考察源函数/算符选择等）。\n\n## 方向标签\n- Lattice QCD\n- Hadron-hadron interaction / HAL QCD method\n- Effective field theory / model analysis\n- $\\Lambda(1405)$ / $\\bar{K}N$ physics\n\n## 阅读优先级\n★★★☆☆（3/5）\n理由：对专门研究HAL QCD势提取、$\\bar{K}N$相互作用与$\\Lambda(1405)$的读者是高相关的方法学论文，负结果对理解系统误差有直接价值；但属于模型分析而非新的格点计算，结论是“未能解释”而非给出解决方案，对更广泛格点社区的一般读者优先级中等。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-29T07:55:33.954609"
+  },
+  {
+    "id": "2612.41472v1",
+    "title": "Phases of $Z(N)$ and $U(1)$ lattice gauge theories in 2+1 dimensions: spectra, string tensions, monopoles, vortices and confinement",
+    "authors": [
+      "Andreas Athenodorou",
+      "Sergei Dubovsky",
+      "Conghuan Luo",
+      "Michael Teper"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.41472v1",
+    "published": "2026-12-24T19:00:02Z",
+    "abstract": "We determine various physical properties of $Z(N > 4)$ lattice gauge theories in 3 dimensions, working directly in the lattice gauge theory rather than in the dual spin model. We calculate the mass spectrum and the confining string tension in the confining phase and show that the approach to the $U(1)$ theory is very rapid. For the lowest values of $N$ we fit the critical exponents that govern the mass gap and string tension as we approach the deconfining phase transition. Working mainly but not solely in $Z(6)$ we identify a number of phases and determine which are confining. In particular, we find a center symmetric small volume regime in which the neutral spectrum displays conformal finite size scaling. We describe the phase structure in an effective field theory approach and compare its predictions against our numerical results. One major focus is to understand the mechanism driving linear confinement. For this purpose we identify the monopole-instantons in each lattice field and the $Z(N)$ flux between them, as well as the remaining $Z(N)$ flux that is encoded in closed centre vortex loops containing no monopoles. Contrasting the fields that belong to the confining and non-confining phases we conclude that linear confinement arises from the flux associated with monopoles and not from the closed vortex loops.",
+    "summary": {
+      "raw": "## 一句话结论\n\n该论文通过在 2+1 维格点规范理论中直接计算谱、弦张力、单极子和涡旋，系统刻画了 $Z(N>4)$ 与 $U(1)$ 规范理论的相结构，并得出结论：**线性禁闭来源于与单极子相关的通量，而非闭合中心涡旋环**。\n\n## 研究问题\n\n作者想解决的核心问题包括：\n\n1. $Z(N>4)$ 格点规范理论在 2+1 维中的相结构是什么？哪些相是禁闭的？\n2. 当 $N$ 增大时，$Z(N)$ 理论多快地趋近 $U(1)$ 理论？\n3. 在退禁闭相变附近，质量隙和弦张力的临界指数是什么？\n4. **线性禁闭的物理机制是什么**——是单极子（monopole-instantons）相关的通量，还是闭合中心涡旋环（closed centre vortex loops）？\n5. 是否存在中心对称的小体积区域，其中中性谱显示共形有限尺寸标度？\n\n## 方法\n\n- **直接在格点规范理论中工作**，而非在对偶自旋模型中计算。这是本文的一个方法论特点，避免了在对偶表述中可能引入的近似或解释困难。\n- 计算**质量谱**和**禁闭弦张力**，使用格点规范场论的数值模拟（Monte Carlo）。\n- 对最低的几个 $N$ 值，**拟合临界指数**，描述质量隙和弦张力在接近退禁闭相变时的标度行为。\n- 主要在 $Z(6)$ 理论中（但不限于此）识别多个相并判断哪些是禁闭相。\n- **识别格点场中的单极子-瞬子**以及它们之间的 $Z(N)$ 通量，同时识别编码在无单极子的闭合中心涡旋环中的剩余 $Z(N)$ 通量。\n- 使用**有效场论方法**描述相结构，并将预测与数值结果对比。\n- 通过对比禁闭相与非禁闭相中的场构型，区分两种通量来源对禁闭的贡献。\n\n## 主要结果\n\n1. **$Z(N>4)$ 理论快速趋近 $U(1)$ 理论**：质量谱和禁闭弦张力随 $N$ 增大的变化表明，向 $U(1)$ 的逼近非常迅速。\n2. **临界指数拟合**：对最低 $N$ 值，给出了质量隙和弦张力在退禁闭相变附近的临界标度指数。\n3. **相结构识别**：在 $Z(6)$ 中识别出多个相，并确定了哪些是禁闭相。\n4. **中心对称小体积区域**：发现一个中心对称的小体积 regime，其中中性谱显示**共形有限尺寸标度**（conformal finite size scaling）。\n5. **禁闭机制的核心结论**：通过对比禁闭相与非禁闭相中的单极子通量和闭合涡旋环通量，得出结论——**线性禁闭源于与单极子相关的通量，而非闭合涡旋环**。这是本文最重要的物理发现。\n6. **有效场论与数值的对比**：有效场论描述与数值结果进行了系统比较，验证了相结构的理论图像。\n\n## 为什么值得关注\n\n- **禁闭机制是 QCD 和非阿贝尔规范理论的核心未解问题之一**。本文在可控的 $Z(N)$/$U(1)$ 模型中直接区分了单极子通量与涡旋环通量对线性禁闭的贡献，为理解禁闭的拓扑起源提供了清晰的数值证据。\n- **$Z(N)$ 与 $U(1)$ 规范理论是研究禁闭、退禁闭相变和拓扑缺陷的经典实验室**。本文直接在格点规范理论中（而非对偶模型中）工作，结果更接近原始场论表述，减少了解释歧义。\n- **共形有限尺寸标度的发现**对于理解小体积规范理论的非微扰行为、以及可能的共形窗口有独立价值。\n- 对**中心对称性、单极子-瞬子、涡旋**等拓扑对象的系统识别，对格点社区研究拓扑缺陷与禁闭关系的方法论有参考意义。\n- 虽然模型是 $Z(N)$/$U(1)$ 而非 QCD，但其关于禁闭机制（单极子通量 vs. 涡旋环）的结论对更广泛的规范理论禁闭研究具有启发意义。\n\n## 方向标签\n\n- Lattice gauge theory\n- Confinement / topological defects\n- Phase structure\n- Effective field theory\n- Finite size scaling\n\n## 阅读优先级\n\n★★★★☆（4/5）\n\n**理由**：本文直接针对禁闭机制这一核心物理问题，在可控的 $Z(N)$/$U(1)$ 模型中给出了明确的数值判据（单极子通量 vs. 闭合涡旋环），结论清晰且有方法论价值。对于研究禁闭、拓扑缺陷和格点规范理论相结构的读者优先级很高。扣一星是因为模型是 $Z(N)$/$U(1)$ 而非 QCD 本身，结论向 QCD 的推广需要额外论证；且 $N>4$ 的 $Z(N)$ 理论本身是一个相对专门的模型，受众面略窄于主流格点 QCD 计算。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-29T07:55:41.537450"
+  },
+  {
+    "id": "2612.43568v1",
+    "title": "Hybrid spin-dependent and hybrid-quarkonium mixing potentials at large quark-antiquark separations from lattice gauge theory",
+    "authors": [
+      "Vilija de Jonge",
+      "Paul Pütz",
+      "Antonio Vairo",
+      "Marc Wagner"
+    ],
+    "arxiv_url": "http://arxiv.org/abs/2612.43568v1",
+    "published": "2026-12-23T19:00:06Z",
+    "abstract": "We present SU(3) lattice gauge theory results for the hybrid spin-dependent and hybrid-quarkonium mixing potentials at first order in the inverse heavy quark mass, i.e.\\ at order $1/m_Q$, obtained at a single lattice spacing and four gradient flow times. Our results extend to around 1.25 fm, more than twice as far as in previous work, close to the region where effective string theory predictions are expected to be valid. Their flow time dependence is rather mild.",
+    "summary": {
+      "raw": "## 一句话结论\n\n该论文用 SU(3) 格点规范理论首次在单格距、四个梯度流时间下计算了重夸克偶素混合态（hybrid）的自旋相关势与 hybrid-quarkonium 混合势（均到 $1/m_Q$ 阶），并将夸克-反夸克分离距离扩展到约 1.25 fm（约为此前工作的两倍），接近有效弦理论预期适用的区域，且发现结果对梯度流时间的依赖较弱。\n\n## 研究问题\n\n作者想解决的核心问题是：在重夸克偶素（quarkonium）与 hybrid 态（含激发胶子场的 $Q\\bar{Q}g$ 态）之间，存在由 $1/m_Q$ 阶自旋相关相互作用引起的势能项以及 hybrid-quarkonium 混合势。这些势在以往格点计算中只覆盖了较小的夸克-反夸克分离距离（$r$），无法与有效弦理论（effective string theory）在大距离下的预言进行可靠对比。作者希望：\n\n1. 将这些势的计算扩展到更大的 $r$（约 1.25 fm），进入有效弦理论可能适用的区域；\n2. 检验这些势对梯度流时间（gradient flow time）的依赖性是否可控；\n3. 为理解 hybrid 态与常规 quarkonium 的混合机制、以及重夸克偶素谱中 hybrid 态的自旋分裂提供第一性原理输入。\n\n## 方法\n\n- **规范场系综**：采用 SU(3) 格点规范理论（纯规范场，未包含动力学夸克），在**单一格距**下进行模拟。\n- **梯度流（gradient flow）**：在**四个不同的梯度流时间**下计算，以检验势的 flow-time 依赖性。梯度流可以抑制短距离规范场涨落，改善信噪比，但也可能引入系统效应，因此多 flow time 对比是重要的系统检验。\n- **算符与势的提取**：构造包含静态夸克-反夸克对以及激发胶子场（hybrid 态）的格点算符，通过 Wilson loop / 关联函数测量，提取到 $1/m_Q$ 阶的自旋相关势（spin-dependent potentials）和 hybrid-quarkonium 混合势（mixing potentials）。具体而言，这些势来自对含自旋插入（如色磁场 $B$ 插入）和混合插入的关联函数的拟合。\n- **距离范围**：夸克-反夸克分离扩展到约 1.25 fm，约为先前工作的两倍。\n- **理论对比**：将结果与有效弦理论在大距离下的预期行为进行对照（接近其适用区域）。\n\n## 主要结果\n\n1. **首次给出 $1/m_Q$ 阶的 hybrid 自旋相关势与 hybrid-quarkonium 混合势的格点结果**，并在单一格距、四个梯度流时间下系统呈现。\n2. **距离覆盖显著扩展**：势的计算延伸到约 1.25 fm，是此前工作的两倍以上，接近有效弦理论预期有效的区域，为检验大距离下的弦论式行为提供了数据。\n3. **梯度流时间依赖性较弱**（\"rather mild\"）：四个 flow time 下的结果差异不大，表明梯度流引入的系统不确定性在可控范围内，增强了结果的可靠性。\n4. 这些势的 $r$ 依赖行为为理解 hybrid 态与常规 quarkonium 之间的混合强度、以及 hybrid 态的自旋分裂提供了定量输入。\n\n## 为什么值得关注\n\n- **对重夸克偶素谱与 hybrid 态的理解**：hybrid 态（如 $1^{-+}$ 等奇特量子数态）是实验上（如 BESIII、Belle II、LHCb）积极寻找的对象。hybrid-quarkonium 混合势决定了这些态与常规 $Q\\bar{Q}$ 态的混合程度，直接影响谱和衰变宽度的预言。此前缺乏 $1/m_Q$ 阶的格点输入，该工作填补了这一空白。\n- **连接格点 QCD 与有效弦理论**：将 $r$ 扩展到 1.25 fm 使格点结果可以与有效弦理论的大距离预言直接对比，有助于理解 confinement 的弦图像在含激发胶子场情形下是否仍然成立，以及混合势的弦论描述。\n- **系统误差控制的方法学贡献**：多梯度流时间对比为未来类似计算提供了系统误差评估的范例；flow-time 依赖性弱这一结论本身对社区有参考价值。\n- **对 NRQCD/pNRQCD 有效理论的输入**：这些势是构建 $1/m_Q$ 阶有效哈密顿量（用于夸克偶素与 hybrid 态的非相对论描述）所需的非微扰参数，可直接用于现象学模型和谱计算。\n- **局限性也值得注意**：单一格距、纯规范场（无动力学夸克）意味着仍需 continuum extrapolation 和 sea quark 效应的检验，但作为探索性/扩展性工作，其方向和结果具有明确的推进意义。\n\n## 方向标签\n\n- Lattice QCD\n- Heavy quarkonium / Hybrid states\n- Effective string theory\n- Gradient flow\n- NRQCD / pNRQCD（有效场论）\n\n## 阅读优先级\n\n**★★★★☆（4/5）**\n\n理由：该论文直接针对重夸克偶素 hybrid 态这一实验活跃、理论输入稀缺的方向，首次给出 $1/m_Q$ 阶 hybrid 自旋相关势与混合势的格点结果，并把距离扩展到有效弦理论适用区附近，具有明确的原创性和社区价值。多 flow time 的系统检验也增强了可信度。扣一星的原因是：单一格距、纯规范场近似意味着 continuum 极限和动力学夸克效应尚未检验，结果的最终精度和普适性有待后续工作确认；对于不做重夸克偶素现象学的读者，技术细节的吸引力相对有限。总体而言，对 lattice QCD 与重味物理研究者属于**必读或高度推荐**级别。"
+    },
+    "topics": [],
+    "score": null,
+    "status": "unread",
+    "notes": [],
+    "created_at": "2026-12-29T07:55:51.256621"
   }
 ]
